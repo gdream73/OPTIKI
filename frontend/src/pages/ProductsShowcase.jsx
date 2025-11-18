@@ -479,7 +479,6 @@ const ProductsShowcase = () => {
           </div>
         </section>
       )}
-      </section>
 
       {/* Popular Products Showcase */}
       <section className="py-20 bg-white">
