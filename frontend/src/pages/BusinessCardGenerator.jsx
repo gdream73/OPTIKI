@@ -179,6 +179,21 @@ const BusinessCardGenerator = () => {
                   </li>
                 </ul>
               </Card>
+
+              {/* Products Link */}
+              <Card className="p-6 bg-gradient-to-br from-slate-900 to-blue-900 text-white border-none">
+                <h4 className="font-semibold mb-3">Δείτε τα Προϊόντα μας</h4>
+                <p className="text-sm text-slate-200 mb-4">
+                  Εξερευνήστε τη μεγάλη γκάμα πληροφοριακών πινακίδων και λύσεων σήμανσης
+                </p>
+                <Button
+                  onClick={() => window.location.href = '/products'}
+                  className="w-full bg-white text-slate-900 hover:bg-slate-100"
+                >
+                  Προβολή Καταλόγου
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </Button>
+              </Card>
             </div>
           </div>
         </div>
