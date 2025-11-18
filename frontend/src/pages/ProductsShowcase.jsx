@@ -540,13 +540,25 @@ const ProductsShowcase = () => {
             Επικοινωνήστε μαζί μας για να δημιουργήσουμε την ιδανική λύση σήμανσης για το έργο σας
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button className="bg-white text-blue-600 hover:bg-blue-50 px-8 py-6 text-lg">
+            <Button 
+              className="bg-white text-blue-600 hover:bg-blue-50 px-8 py-6 text-lg"
+              onClick={() => window.location.href = 'mailto:georgiosdimalas@hotmail.gr'}
+            >
               Επικοινωνήστε Μαζί Μας
             </Button>
             <Button
               variant="outline"
               className="border-white text-white hover:bg-white/10 px-8 py-6 text-lg"
+              onClick={() => {
+                const link = document.createElement('a');
+                link.href = '/ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
+                link.download = 'ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+              }}
             >
+              <Download className="mr-2 h-5 w-5" />
               Κατεβάστε Κατάλογο
             </Button>
           </div>
