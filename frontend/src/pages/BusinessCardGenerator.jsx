@@ -45,22 +45,20 @@ const BusinessCardGenerator = () => {
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-slate-100">
       <Toaster />
       
-      {/* Header */}
-      <header className="bg-white border-b border-slate-200 shadow-sm">
-        <div className="container mx-auto px-4 py-6">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center space-x-3">
-              <div className="bg-gradient-to-br from-blue-600 to-blue-700 p-2 rounded-lg shadow-md">
-                <FileText className="h-6 w-6 text-white" />
-              </div>
-              <div>
-                <h1 className="text-2xl font-bold text-slate-900">Ψηφιακή Επαγγελματική Κάρτα</h1>
-                <p className="text-sm text-slate-600">Δημιουργία PDF με QR Code</p>
-              </div>
+      {/* Page Header */}
+      <div className="bg-white border-b border-slate-200">
+        <div className="container mx-auto px-4 py-8">
+          <div className="flex items-center space-x-3">
+            <div className="bg-gradient-to-br from-blue-600 to-blue-700 p-3 rounded-lg shadow-md">
+              <FileText className="h-7 w-7 text-white" />
+            </div>
+            <div>
+              <h1 className="text-3xl font-bold text-slate-900">Ψηφιακή Επαγγελματική Κάρτα</h1>
+              <p className="text-slate-600">Δημιουργία PDF με QR Code</p>
             </div>
           </div>
         </div>
-      </header>
+      </div>
 
       {/* Main Content */}
       <main className="container mx-auto px-4 py-12">
