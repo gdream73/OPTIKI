@@ -88,9 +88,9 @@ export const generatePDF = async (companyData) => {
       </div>
     `;
 
-    // Generate QR code
-    const QRCode = require('qrcode');
-    const qrDataUrl = await QRCode.toDataURL(`https://${companyData.website}`, {
+    // Generate QR code using dynamic import
+    const QRCode = await import('qrcode');
+    const qrDataUrl = await QRCode.default.toDataURL(`https://${companyData.website}`, {
       width: 200,
       margin: 2,
       color: {
