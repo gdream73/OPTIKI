@@ -366,14 +366,27 @@ const ProductsShowcase = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {categories.map((category) => {
             const Icon = category.icon;
+            const isSelected = selectedCategory === category.id;
             return (
               <Card
                 key={category.id}
-                className="group cursor-pointer overflow-hidden border-2 border-slate-200 hover:border-blue-400 transition-all duration-300 hover:shadow-2xl hover:-translate-y-2"
+                onClick={() => {
+                  setSelectedCategory(category.id);
+                  setShowAllProducts(true);
+                  // Scroll to products section
+                  setTimeout(() => {
+                    document.getElementById('products-grid')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                  }, 100);
+                }}
+                className={`group cursor-pointer overflow-hidden border-2 transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 ${
+                  isSelected ? 'border-blue-500 shadow-xl' : 'border-slate-200 hover:border-blue-400'
+                }`}
               >
                 <div className={`h-2 bg-gradient-to-r ${category.color}`} />
                 <div className="p-8">
-                  <div className={`inline-flex p-4 rounded-xl bg-gradient-to-br ${category.color} mb-6 group-hover:scale-110 transition-transform duration-300`}>
+                  <div className={`inline-flex p-4 rounded-xl bg-gradient-to-br ${category.color} mb-6 group-hover:scale-110 transition-transform duration-300 ${
+                    isSelected ? 'scale-110' : ''
+                  }`}>
                     <Icon className="h-8 w-8 text-white" />
                   </div>
                   <h3 className="text-2xl font-bold text-slate-900 mb-3">
@@ -384,7 +397,7 @@ const ProductsShowcase = () => {
                   </p>
                   <div className="flex items-center justify-between pt-4 border-t border-slate-200">
                     <span className="text-sm text-slate-500">
-                      {category.count}+ προϊόντα
+                      {allProducts.filter(p => p.category === category.id).length} προϊόντα
                     </span>
                     <ArrowRight className="h-5 w-5 text-blue-600 group-hover:translate-x-2 transition-transform duration-300" />
                   </div>
@@ -393,6 +406,79 @@ const ProductsShowcase = () => {
             );
           })}
         </div>
+      </section>
+
+      {/* Filtered Products Grid */}
+      {showAllProducts && (
+        <section id="products-grid" className="py-20 bg-slate-50">
+          <div className="container mx-auto px-4">
+            <div className="flex items-center justify-between mb-12">
+              <div>
+                <h2 className="text-4xl font-bold text-slate-900 mb-2">
+                  {selectedCategory === 'all' 
+                    ? 'Όλα τα Προϊόντα' 
+                    : categories.find(c => c.id === selectedCategory)?.name}
+                </h2>
+                <p className="text-slate-600">
+                  {allProducts.filter(p => selectedCategory === 'all' || p.category === selectedCategory).length} προϊόντα διαθέσιμα
+                </p>
+              </div>
+              <Button
+                variant="outline"
+                onClick={() => {
+                  setSelectedCategory('all');
+                  setShowAllProducts(false);
+                }}
+                className="border-slate-300"
+              >
+                Επιστροφή
+              </Button>
+            </div>
+
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+              {allProducts
+                .filter(product => selectedCategory === 'all' || product.category === selectedCategory)
+                .map((product) => (
+                  <Card
+                    key={product.id}
+                    className="overflow-hidden border border-slate-200 hover:shadow-xl transition-all duration-300 group"
+                  >
+                    <div className="h-48 overflow-hidden bg-slate-100">
+                      <img
+                        src={product.image}
+                        alt={product.title}
+                        className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                      />
+                    </div>
+                    <div className="p-5">
+                      <Badge className="mb-3 bg-slate-100 text-slate-700 text-xs">
+                        {product.categoryName}
+                      </Badge>
+                      <h3 className="text-lg font-bold text-slate-900 mb-2">
+                        {product.title}
+                      </h3>
+                      <p className="text-slate-600 mb-3 text-sm leading-relaxed line-clamp-2">
+                        {product.description}
+                      </p>
+                      <div className="pt-3 border-t border-slate-200">
+                        <p className="text-xs text-slate-500 mb-3">
+                          <span className="font-semibold">Προδιαγραφές:</span> {product.specs}
+                        </p>
+                        <Button
+                          variant="outline"
+                          size="sm"
+                          className="w-full border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white"
+                        >
+                          Ζητήστε Προσφορά
+                        </Button>
+                      </div>
+                    </div>
+                  </Card>
+                ))}
+            </div>
+          </div>
+        </section>
+      )}
       </section>
 
       {/* Popular Products Showcase */}
