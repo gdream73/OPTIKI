@@ -1,6 +1,6 @@
 import React, { useRef } from 'react';
 import { Card } from './ui/card';
-import QRCode from 'qrcode.react';
+import { QRCodeCanvas } from 'qrcode.react';
 import { Mail, Phone, Globe } from 'lucide-react';
 
 const BusinessCardPreview = ({ data }) => {
