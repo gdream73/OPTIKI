@@ -184,13 +184,30 @@ const BusinessCardGenerator = () => {
                 <p className="text-sm text-slate-200 mb-4">
                   Εξερευνήστε τη μεγάλη γκάμα πληροφοριακών πινακίδων και λύσεων σήμανσης
                 </p>
-                <Button
-                  onClick={() => window.location.href = '/products'}
-                  className="w-full bg-white text-slate-900 hover:bg-slate-100"
-                >
-                  Προβολή Καταλόγου
-                  <ArrowRight className="ml-2 h-4 w-4" />
-                </Button>
+                <div className="space-y-2">
+                  <Button
+                    onClick={() => window.location.href = '/products'}
+                    className="w-full bg-white text-slate-900 hover:bg-slate-100"
+                  >
+                    Προβολή Καταλόγου
+                    <ArrowRight className="ml-2 h-4 w-4" />
+                  </Button>
+                  <Button
+                    onClick={() => {
+                      const link = document.createElement('a');
+                      link.href = '/ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
+                      link.download = 'ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
+                      document.body.appendChild(link);
+                      link.click();
+                      document.body.removeChild(link);
+                    }}
+                    variant="outline"
+                    className="w-full border-white text-white hover:bg-white/10"
+                  >
+                    <Download className="mr-2 h-4 w-4" />
+                    Λήψη PDF Καταλόγου
+                  </Button>
+                </div>
               </Card>
             </div>
           </div>
