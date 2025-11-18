@@ -19,19 +19,10 @@ const BusinessCardPreview = ({ data }) => {
           <div className="absolute bottom-0 left-0 w-48 h-48 bg-blue-900 rounded-full opacity-10 -ml-24 -mb-24" />
           
           <div className="relative z-10">
-            {/* Logo placeholder - will be replaced with actual logo */}
+            {/* Logo */}
             <div className="bg-white rounded-lg p-4 inline-block shadow-lg mb-4">
-              <img 
-                src="/optiki_logo.svg" 
-                alt="Optiki Logo" 
-                className="h-12 w-auto"
-                onError={(e) => {
-                  e.target.style.display = 'none';
-                  e.target.nextSibling.style.display = 'block';
-                }}
-              />
-              <div style={{ display: 'none' }} className="text-blue-600 font-bold text-2xl">
-                Optiki
+              <div className="text-blue-600 font-bold text-2xl px-2">
+                optiki
               </div>
             </div>
             
