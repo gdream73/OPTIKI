@@ -93,7 +93,7 @@ const BusinessCardPreview = ({ data }) => {
             {/* Right side - QR Code */}
             <div className="flex flex-col items-center justify-center">
               <div className="bg-white p-6 rounded-xl shadow-lg border-2 border-slate-100">
-                <QRCode 
+                <QRCodeCanvas 
                   value={`https://${data.website}`}
                   size={180}
                   level="H"
