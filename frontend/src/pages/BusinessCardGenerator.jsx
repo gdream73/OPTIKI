@@ -16,7 +16,7 @@ const BusinessCardGenerator = () => {
     description: 'Εφαρμογές Πληροφοριακών Πινακίδων',
     fullDescription: 'Μελέτη, Σχεδιασμός και Κατασκευή πληροφοριακών πινακίδων και επιγραφών κτιριακών εγκαταστάσεων και αστικών εφαρμογών.',
     email: 'georgiosdimalas@hotmail.gr',
-    phone: '2441 302 711',
+    phone: '6938750171',
     website: 'www.optiki.eu',
     logo: '/optiki_logo.svg'
   };
