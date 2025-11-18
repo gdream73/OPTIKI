@@ -97,51 +97,170 @@ const ProductsShowcase = () => {
     }
   ];
 
-  // Popular Products
-  const popularProducts = [
+  // All Products
+  const allProducts = [
+    // Οδική Σήμανση
     {
       id: 11,
       title: 'Πινακίδες STOP',
-      category: 'Οδική Σήμανση',
+      category: 'road',
+      categoryName: 'Οδική Σήμανση',
       description: 'Ρυθμιστικές πινακίδες υψηλής ποιότητας',
-      specs: 'Αντανακλαστικότητα τύπου I, II, III'
+      specs: 'Αντανακλαστικότητα τύπου I, II, III',
+      image: 'https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=400&h=300&fit=crop'
     },
     {
       id: 12,
       title: 'Πινακίδες Κατεύθυνσης',
-      category: 'Οδική Σήμανση',
+      category: 'road',
+      categoryName: 'Οδική Σήμανση',
       description: 'Για πόλεις, οικισμούς και αξιοθέατα',
-      specs: 'Προσαρμόσιμες διαστάσεις'
+      specs: 'Προσαρμόσιμες διαστάσεις',
+      image: 'https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=400&h=300&fit=crop'
     },
+    {
+      id: 21,
+      title: 'Πινακίδες Ορίων Ταχύτητας',
+      category: 'road',
+      categoryName: 'Οδική Σήμανση',
+      description: 'Ρυθμιστικές πινακίδες 30, 50, 80 km/h',
+      specs: 'Διαστάσεις 45cm, 60cm, 90cm',
+      image: 'https://images.unsplash.com/photo-1502444330042-d1a1ddf9bb5b?w=400&h=300&fit=crop'
+    },
+    {
+      id: 22,
+      title: 'Πινακίδες Αναγγελίας Κινδύνου',
+      category: 'road',
+      categoryName: 'Οδική Σήμανση',
+      description: 'Προειδοποίηση για επικίνδυνες στροφές, πεζούς',
+      specs: 'Τριγωνικές με αντανακλαστικό',
+      image: 'https://images.unsplash.com/photo-1569163139394-de4798aa62b6?w=400&h=300&fit=crop'
+    },
+    {
+      id: 23,
+      title: 'Πινακίδες Πληροφοριακές',
+      category: 'road',
+      categoryName: 'Οδική Σήμανση',
+      description: 'Για αεροδρόμια, νοσοκομεία, χώρους στάθμευσης',
+      specs: 'Μπλε φόντο με λευκά γράμματα',
+      image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&h=300&fit=crop'
+    },
+    // Κτηριακή Σήμανση
     {
       id: 13,
       title: 'Αριθμοθεσία Δωματίων',
-      category: 'Κτηριακή Σήμανση',
+      category: 'building',
+      categoryName: 'Κτηριακή Σήμανση',
       description: 'Σήμανση για ξενοδοχεία και γραφεία',
-      specs: 'Braille & αντανακλαστικό'
+      specs: 'Braille & αντανακλαστικό',
+      image: 'https://images.unsplash.com/photo-1582719471137-c3967ffb1c42?w=400&h=300&fit=crop'
     },
     {
       id: 14,
       title: 'Πινακίδες WC',
-      category: 'Κτηριακή Σήμανση',
+      category: 'building',
+      categoryName: 'Κτηριακή Σήμανση',
       description: 'Σαφείς και λειτουργικές πινακίδες',
-      specs: 'Αλουμίνιο & plexi glass'
+      specs: 'Αλουμίνιο & plexi glass',
+      image: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=400&h=300&fit=crop'
     },
     {
-      id: 15,
-      title: 'Στάσεις Λεωφορείων',
-      category: 'Μέσα Μεταφοράς',
-      description: 'Πινακίδες με δρομολόγια και QR codes',
-      specs: 'Φωτοβολταϊκή επιλογή'
+      id: 31,
+      title: 'Πινακίδες Κατεύθυνσης Εσωτερικών Χώρων',
+      category: 'building',
+      categoryName: 'Κτηριακή Σήμανση',
+      description: 'Για νοσοκομεία, πανεπιστήμια, δημόσια κτίρια',
+      specs: 'Modular σύστημα',
+      image: 'https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=400&h=300&fit=crop'
     },
+    {
+      id: 32,
+      title: 'Πινακίδες Ασφαλείας',
+      category: 'building',
+      categoryName: 'Κτηριακή Σήμανση',
+      description: 'Έξοδοι κινδύνου, πυροσβεστήρες',
+      specs: 'Φωσφορούχα υλικά',
+      image: 'https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=400&h=300&fit=crop'
+    },
+    // Ειδικές Κατασκευές
     {
       id: 16,
       title: 'Πινακίδες Πάρκων',
-      category: 'Ειδικές Κατασκευές',
+      category: 'special',
+      categoryName: 'Ειδικές Κατασκευές',
       description: 'Ξύλινες κατασκευές για φυσικούς χώρους',
-      specs: 'Οικολογικά υλικά'
+      specs: 'Οικολογικά υλικά',
+      image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop'
+    },
+    {
+      id: 41,
+      title: 'Γραφικά Οδοστρώματος',
+      category: 'special',
+      categoryName: 'Ειδικές Κατασκευές',
+      description: 'Θέσεις στάθμευσης, ποδηλατόδρομοι',
+      specs: 'Ανθεκτικά χρώματα',
+      image: 'https://images.unsplash.com/photo-1569437061241-a848be43cc82?w=400&h=300&fit=crop'
+    },
+    {
+      id: 42,
+      title: 'Πινακίδες Τουριστικών Αξιοθέατων',
+      category: 'special',
+      categoryName: 'Ειδικές Κατασκευές',
+      description: 'Με QR codes για ιστορικές πληροφορίες',
+      specs: 'Προσαρμοσμένο design',
+      image: 'https://images.unsplash.com/photo-1529260830199-42c24126f198?w=400&h=300&fit=crop'
+    },
+    // Μέσα Μεταφοράς
+    {
+      id: 15,
+      title: 'Στάσεις Λεωφορείων',
+      category: 'transport',
+      categoryName: 'Μέσα Μεταφοράς',
+      description: 'Πινακίδες με δρομολόγια και QR codes',
+      specs: 'Φωτοβολταϊκή επιλογή',
+      image: 'https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=400&h=300&fit=crop'
+    },
+    {
+      id: 51,
+      title: 'Στάσεις Ταξί',
+      category: 'transport',
+      categoryName: 'Μέσα Μεταφοράς',
+      description: 'Σαφής σήμανση για taxi stands',
+      specs: 'Φωτιζόμενες επιλογές',
+      image: 'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=400&h=300&fit=crop'
+    },
+    // Πινακίδες & Επιγραφές
+    {
+      id: 61,
+      title: 'Επιγραφές Δήμων',
+      category: 'signs',
+      categoryName: 'Πινακίδες & Επιγραφές',
+      description: 'Για δημαρχεία και δημόσιες υπηρεσίες',
+      specs: 'Κομψό και επίσημο design',
+      image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&h=300&fit=crop'
+    },
+    {
+      id: 62,
+      title: 'Επιγραφές Σχολείων',
+      category: 'signs',
+      categoryName: 'Πινακίδες & Επιγραφές',
+      description: 'Για δημοτικά, νηπιαγωγεία, γυμνάσια',
+      specs: 'Χρωματιστές και ελκυστικές',
+      image: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&h=300&fit=crop'
+    },
+    {
+      id: 63,
+      title: 'Επιγραφές Μουσείων',
+      category: 'signs',
+      categoryName: 'Πινακίδες & Επιγραφές',
+      description: 'Για πολιτιστικούς χώρους και μνημεία',
+      specs: 'Κλασικό ή σύγχρονο στυλ',
+      image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=400&h=300&fit=crop'
     }
   ];
+
+  // Popular Products (subset)
+  const popularProducts = allProducts.slice(0, 6);
 
   // Auto-advance slider
   useEffect(() => {
