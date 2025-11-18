@@ -539,28 +539,33 @@ const ProductsShowcase = () => {
           <p className="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
             Επικοινωνήστε μαζί μας για να δημιουργήσουμε την ιδανική λύση σήμανσης για το έργο σας
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <Button 
-              className="bg-white text-blue-600 hover:bg-blue-50 px-8 py-6 text-lg"
+              className="bg-white text-blue-600 hover:bg-blue-50 px-8 py-6 text-lg shadow-xl"
               onClick={() => window.location.href = 'mailto:georgiosdimalas@hotmail.gr'}
             >
               Επικοινωνήστε Μαζί Μας
             </Button>
-            <Button
-              variant="outline"
-              className="border-white text-white hover:bg-white/10 px-8 py-6 text-lg"
-              onClick={() => {
-                const link = document.createElement('a');
-                link.href = '/ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
-                link.download = 'ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
-                document.body.appendChild(link);
-                link.click();
-                document.body.removeChild(link);
-              }}
-            >
-              <Download className="mr-2 h-5 w-5" />
-              Κατεβάστε Κατάλογο
-            </Button>
+            <div className="text-center">
+              <Button
+                className="bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white px-8 py-6 text-lg shadow-2xl hover:shadow-green-500/50 transition-all duration-300 font-semibold"
+                onClick={() => {
+                  const link = document.createElement('a');
+                  link.href = '/ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
+                  link.download = 'ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
+                  document.body.appendChild(link);
+                  link.click();
+                  document.body.removeChild(link);
+                }}
+              >
+                <Download className="mr-2 h-6 w-6 animate-bounce" />
+                Κατεβάστε Κατάλογο
+              </Button>
+              <p className="text-sm text-blue-100 mt-3 flex items-center justify-center">
+                <span className="inline-block w-2 h-2 bg-green-400 rounded-full mr-2 animate-pulse"></span>
+                Πλήρης κατάλογος προϊόντων σε PDF (20.8 MB)
+              </p>
+            </div>
           </div>
         </div>
       </section>
