@@ -184,7 +184,7 @@ const BusinessCardGenerator = () => {
                 <p className="text-sm text-slate-200 mb-4">
                   Εξερευνήστε τη μεγάλη γκάμα πληροφοριακών πινακίδων και λύσεων σήμανσης
                 </p>
-                <div className="space-y-2">
+                <div className="space-y-3">
                   <Button
                     onClick={() => window.location.href = '/products'}
                     className="w-full bg-white text-slate-900 hover:bg-slate-100"
@@ -192,21 +192,27 @@ const BusinessCardGenerator = () => {
                     Προβολή Καταλόγου
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Button>
-                  <Button
-                    onClick={() => {
-                      const link = document.createElement('a');
-                      link.href = '/ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
-                      link.download = 'ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
-                      document.body.appendChild(link);
-                      link.click();
-                      document.body.removeChild(link);
-                    }}
-                    variant="outline"
-                    className="w-full border-white text-white hover:bg-white/10"
-                  >
-                    <Download className="mr-2 h-4 w-4" />
-                    Λήψη PDF Καταλόγου
-                  </Button>
+                  
+                  <div className="pt-3 border-t border-white/20">
+                    <Button
+                      onClick={() => {
+                        const link = document.createElement('a');
+                        link.href = '/ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
+                        link.download = 'ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
+                        document.body.appendChild(link);
+                        link.click();
+                        document.body.removeChild(link);
+                      }}
+                      className="w-full bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white shadow-lg hover:shadow-xl transition-all duration-200 font-semibold"
+                    >
+                      <Download className="mr-2 h-5 w-5 animate-bounce" />
+                      Λήψη PDF Καταλόγου
+                    </Button>
+                    <p className="text-xs text-green-200 mt-2 text-center flex items-center justify-center">
+                      <span className="inline-block w-2 h-2 bg-green-400 rounded-full mr-2 animate-pulse"></span>
+                      Κατεβάστε τον πλήρη κατάλογο προϊόντων (20.8 MB)
+                    </p>
+                  </div>
                 </div>
               </Card>
             </div>
