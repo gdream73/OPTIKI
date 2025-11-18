@@ -7,6 +7,7 @@ import { Badge } from '../components/ui/badge';
 const ProductsShowcase = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [selectedCategory, setSelectedCategory] = useState('all');
+  const [showAllProducts, setShowAllProducts] = useState(false);
 
   // Featured Products για το slider
   const featuredProducts = [
