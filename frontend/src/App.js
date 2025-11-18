@@ -2,6 +2,7 @@ import React from 'react';
 import './App.css';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import BusinessCardGenerator from './pages/BusinessCardGenerator';
+import ProductsShowcase from './pages/ProductsShowcase';
 
 function App() {
   return (
@@ -9,6 +10,7 @@ function App() {
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<BusinessCardGenerator />} />
+          <Route path="/products" element={<ProductsShowcase />} />
         </Routes>
       </BrowserRouter>
     </div>
