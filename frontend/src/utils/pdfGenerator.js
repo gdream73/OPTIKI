@@ -3,26 +3,44 @@ import html2canvas from 'html2canvas';
 
 export const generatePDF = async (companyData) => {
   try {
+    // Load the logo first
+    const logoImg = new Image();
+    logoImg.crossOrigin = 'anonymous';
+    
+    // Try to load the logo
+    await new Promise((resolve) => {
+      logoImg.onload = resolve;
+      logoImg.onerror = resolve; // Continue even if logo fails
+      logoImg.src = '/optiki_logo.svg';
+    });
+
     // Create a temporary container for the PDF content
     const container = document.createElement('div');
     container.style.position = 'absolute';
     container.style.left = '-9999px';
     container.style.width = '210mm'; // A4 width
-    container.style.padding = '20mm';
+    container.style.padding = '15mm';
     container.style.background = 'white';
     document.body.appendChild(container);
 
-    // Create the content
+    // Create the content with better design
     container.innerHTML = `
       <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
-        <!-- Header with gradient -->
-        <div style="background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 50%, #1e40af 100%); padding: 40px; border-radius: 12px; margin-bottom: 30px; position: relative; overflow: hidden;">
+        <!-- Elegant Header with gradient and decorative elements -->
+        <div style="background: linear-gradient(135deg, #1e40af 0%, #2563eb 50%, #3b82f6 100%); padding: 45px 40px; border-radius: 16px; margin-bottom: 35px; position: relative; overflow: hidden; box-shadow: 0 10px 30px rgba(37, 99, 235, 0.3);">
+          <!-- Decorative circles -->
+          <div style="position: absolute; top: -50px; right: -50px; width: 200px; height: 200px; background: rgba(255, 255, 255, 0.08); border-radius: 50%;"></div>
+          <div style="position: absolute; bottom: -30px; left: -30px; width: 150px; height: 150px; background: rgba(255, 255, 255, 0.06); border-radius: 50%;"></div>
+          
           <div style="position: relative; z-index: 10;">
-            <div style="background: white; padding: 20px; display: inline-block; border-radius: 8px; margin-bottom: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
-              <div style="color: #2563eb; font-weight: bold; font-size: 32px; font-family: Arial, sans-serif;">Optiki</div>
+            <!-- Logo Container -->
+            <div style="background: white; padding: 18px 28px; display: inline-block; border-radius: 12px; margin-bottom: 25px; box-shadow: 0 8px 16px rgba(0,0,0,0.15);">
+              <div id="logo-container" style="height: 50px; display: flex; align-items: center;">
+                <div style="color: #2563eb; font-weight: 900; font-size: 38px; font-family: Arial, sans-serif; letter-spacing: -1px;">optiki</div>
+              </div>
             </div>
-            <h1 style="color: white; font-size: 42px; font-weight: bold; margin: 0 0 10px 0;">${companyData.name}</h1>
-            <p style="color: #bfdbfe; font-size: 22px; margin: 0; font-weight: 500;">${companyData.description}</p>
+            <h1 style="color: white; font-size: 46px; font-weight: 800; margin: 0 0 12px 0; letter-spacing: -0.5px; text-shadow: 0 2px 4px rgba(0,0,0,0.1);">${companyData.name}</h1>
+            <p style="color: #dbeafe; font-size: 20px; margin: 0; font-weight: 500; letter-spacing: 0.3px;">${companyData.description}</p>
           </div>
         </div>
 
