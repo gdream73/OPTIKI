@@ -15,11 +15,11 @@ const BusinessCardGenerator = () => {
     name: 'Optiki.eu',
     description: 'Εφαρμογές Πληροφοριακών Πινακίδων',
     fullDescription: 'Μελέτη, Σχεδιασμός και Κατασκευή πληροφοριακών πινακίδων και επιγραφών κτιριακών εγκαταστάσεων και αστικών εφαρμογών.',
-    email: 'georgiosdimalas@hotmail.gr',
+    email: 'georgiosdrimalas@hotmail.gr',
     phone: '6938750171',
     website: 'www.optiki.eu',
     qrCodeUrl: 'https://elegant-pdf-qr.preview.emergentagent.com/ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf', // QR code κατεβάζει απευθείας το PDF!
-    logo: '/optiki_logo.svg'
+    logo: '/optiki_logo.png'
   };
 
   const handleGeneratePDF = async () => {
