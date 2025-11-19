@@ -45,8 +45,8 @@ export const generatePDF = async (companyData) => {
           <div style="position: relative; z-index: 10;">
             <!-- Logo Container -->
             <div style="background: white; padding: 18px 28px; display: inline-block; border-radius: 12px; margin-bottom: 25px; box-shadow: 0 8px 16px rgba(0,0,0,0.15);">
-              <div id="logo-container" style="height: 50px; display: flex; align-items: center;">
-                <div style="color: #2563eb; font-weight: 900; font-size: 38px; font-family: Arial, sans-serif; letter-spacing: -1px;">optiki</div>
+              <div id="logo-container" style="height: 50px; display: flex; align-items: center; justify-content: center;">
+                ${logoDataUrl ? `<img src="${logoDataUrl}" style="height: 50px; width: auto; max-width: 200px;" alt="Optiki Logo" />` : '<div style="color: #2563eb; font-weight: 900; font-size: 38px; font-family: Arial, sans-serif; letter-spacing: -1px;">optiki</div>'}
               </div>
             </div>
             <h1 style="color: white; font-size: 46px; font-weight: 800; margin: 0 0 12px 0; letter-spacing: -0.5px; text-shadow: 0 2px 4px rgba(0,0,0,0.1);">${companyData.name}</h1>
