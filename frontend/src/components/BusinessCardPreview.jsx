@@ -21,7 +21,16 @@ const BusinessCardPreview = ({ data }) => {
           <div className="relative z-10">
             {/* Logo */}
             <div className="bg-white rounded-lg p-4 inline-block shadow-lg mb-4">
-              <div className="text-blue-600 font-bold text-2xl px-2">
+              <img 
+                src={data.logo || '/optiki_logo.png'} 
+                alt="Optiki Logo" 
+                className="h-12 w-auto"
+                onError={(e) => {
+                  e.target.style.display = 'none';
+                  e.target.nextSibling.style.display = 'block';
+                }}
+              />
+              <div className="text-blue-600 font-bold text-2xl px-2" style={{ display: 'none' }}>
                 optiki
               </div>
             </div>
