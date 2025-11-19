@@ -35,10 +35,7 @@ const BusinessCardPreview = ({ data }) => {
               </div>
             </div>
             
-            <h1 className="text-3xl font-bold text-white mb-2">
-              {data.name}
-            </h1>
-            <p className="text-blue-100 text-lg font-medium">
+            <p className="text-blue-100 text-xl font-semibold">
               {data.description}
             </p>
           </div>
