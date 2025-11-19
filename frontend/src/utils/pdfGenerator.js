@@ -94,20 +94,28 @@ export const generatePDF = async (companyData) => {
             </div>
           </div>
 
-          <!-- Right Column - QR Code -->
+          <!-- Right Column - QR Code with elegant design -->
           <div style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
-            <div id="qr-code-container" style="background: white; padding: 25px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border: 2px solid #f1f5f9;">
-              <div id="qr-placeholder" style="width: 200px; height: 200px; background: white;"></div>
+            <div style="background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%); padding: 30px; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.12); border: 3px solid #e0e7ff;">
+              <div id="qr-code-container" style="background: white; padding: 15px; border-radius: 12px;">
+                <div id="qr-placeholder" style="width: 200px; height: 200px; background: white;"></div>
+              </div>
             </div>
-            <p style="color: #1e40af; font-size: 13px; margin-top: 15px; text-align: center; line-height: 1.5; font-weight: 600;">
-              Σαρώστε για λήψη<br />του καταλόγου PDF
+            <div style="margin-top: 20px; text-align: center; background: linear-gradient(135deg, #10b981 0%, #059669 100%); padding: 12px 20px; border-radius: 8px; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);">
+              <p style="color: white; font-size: 14px; margin: 0; line-height: 1.6; font-weight: 700;">
+                📥 Σαρώστε για λήψη<br />του καταλόγου PDF
+              </p>
+            </div>
+            <p style="color: #64748b; font-size: 11px; margin-top: 12px; text-align: center; line-height: 1.4;">
+              Πλήρης κατάλογος προϊόντων<br />σε ψηφιακή μορφή
             </p>
           </div>
         </div>
 
-        <!-- Footer -->
-        <div style="background: #f8fafc; padding: 20px; border-radius: 8px; border-top: 2px solid #e2e8f0; text-align: center;">
-          <p style="color: #64748b; font-size: 12px; margin: 0;">Κτηριακές & Αστικές Εφαρμογές Πληροφοριακών Πινακίδων</p>
+        <!-- Elegant Footer with branding -->
+        <div style="background: linear-gradient(135deg, #1e40af 0%, #2563eb 100%); padding: 25px; border-radius: 12px; text-align: center; margin-top: 20px; box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);">
+          <p style="color: #dbeafe; font-size: 13px; margin: 0 0 8px 0; font-weight: 500; letter-spacing: 0.5px;">🏛️ Κτηριακές & Αστικές Εφαρμογές Πληροφοριακών Πινακίδων</p>
+          <p style="color: #93c5fd; font-size: 11px; margin: 0;">© 2025 Optiki.eu - Μελέτη, Σχεδιασμός & Κατασκευή</p>
         </div>
       </div>
     `;
