@@ -76,7 +76,7 @@ export const generatePDF = async (companyData) => {
               <div id="qr-placeholder" style="width: 200px; height: 200px; background: white;"></div>
             </div>
             <p style="color: #1e40af; font-size: 13px; margin-top: 15px; text-align: center; line-height: 1.5; font-weight: 600;">
-              Σαρώστε για να δείτε<br />τον κατάλογο προϊόντων
+              Σαρώστε για λήψη<br />του καταλόγου PDF
             </p>
           </div>
         </div>
