@@ -44,47 +44,53 @@ export const generatePDF = async (companyData) => {
           </div>
         </div>
 
-        <!-- Content Grid -->
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-bottom: 30px;">
-          <!-- Left Column - Contact Info -->
+        <!-- Content Grid with modern design -->
+        <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 45px; margin-bottom: 35px;">
+          <!-- Left Column - Contact Info with cards -->
           <div>
-            <h3 style="color: #64748b; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px;">Στοιχεία Επικοινωνίας</h3>
-            
-            <div style="margin-bottom: 20px;">
-              <div style="display: flex; align-items: flex-start; margin-bottom: 15px;">
-                <div style="background: #eff6ff; padding: 8px; border-radius: 6px; margin-right: 12px;">
-                  <span style="color: #2563eb; font-size: 18px;">✉</span>
-                </div>
-                <div>
-                  <p style="color: #64748b; font-size: 12px; margin: 0 0 4px 0;">Email</p>
-                  <p style="color: #0f172a; font-size: 15px; font-weight: 500; margin: 0;">${companyData.email}</p>
-                </div>
-              </div>
-
-              <div style="display: flex; align-items: flex-start; margin-bottom: 15px;">
-                <div style="background: #eff6ff; padding: 8px; border-radius: 6px; margin-right: 12px;">
-                  <span style="color: #2563eb; font-size: 18px;">☎</span>
-                </div>
-                <div>
-                  <p style="color: #64748b; font-size: 12px; margin: 0 0 4px 0;">Τηλέφωνο</p>
-                  <p style="color: #0f172a; font-size: 15px; font-weight: 500; margin: 0;">${companyData.phone}</p>
+            <div style="background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%); padding: 25px; border-radius: 12px; border-left: 4px solid #2563eb; margin-bottom: 25px;">
+              <h3 style="color: #1e40af; font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.2px; margin: 0 0 20px 0;">📞 Στοιχεία Επικοινωνίας</h3>
+              
+              <div style="margin-bottom: 18px; padding: 12px; background: white; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+                <div style="display: flex; align-items: center;">
+                  <div style="background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%); padding: 10px; border-radius: 8px; margin-right: 14px; min-width: 40px; text-align: center;">
+                    <span style="color: white; font-size: 20px;">✉</span>
+                  </div>
+                  <div>
+                    <p style="color: #64748b; font-size: 11px; margin: 0 0 3px 0; text-transform: uppercase; letter-spacing: 0.5px;">Email</p>
+                    <p style="color: #0f172a; font-size: 16px; font-weight: 600; margin: 0;">${companyData.email}</p>
+                  </div>
                 </div>
               </div>
 
-              <div style="display: flex; align-items: flex-start;">
-                <div style="background: #eff6ff; padding: 8px; border-radius: 6px; margin-right: 12px;">
-                  <span style="color: #2563eb; font-size: 18px;">🌐</span>
+              <div style="margin-bottom: 18px; padding: 12px; background: white; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+                <div style="display: flex; align-items: center;">
+                  <div style="background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%); padding: 10px; border-radius: 8px; margin-right: 14px; min-width: 40px; text-align: center;">
+                    <span style="color: white; font-size: 20px;">☎</span>
+                  </div>
+                  <div>
+                    <p style="color: #64748b; font-size: 11px; margin: 0 0 3px 0; text-transform: uppercase; letter-spacing: 0.5px;">Τηλέφωνο</p>
+                    <p style="color: #0f172a; font-size: 16px; font-weight: 600; margin: 0;">${companyData.phone}</p>
+                  </div>
                 </div>
-                <div>
-                  <p style="color: #64748b; font-size: 12px; margin: 0 0 4px 0;">Website</p>
-                  <p style="color: #0f172a; font-size: 15px; font-weight: 500; margin: 0;">${companyData.website}</p>
+              </div>
+
+              <div style="padding: 12px; background: white; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+                <div style="display: flex; align-items: center;">
+                  <div style="background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%); padding: 10px; border-radius: 8px; margin-right: 14px; min-width: 40px; text-align: center;">
+                    <span style="color: white; font-size: 20px;">🌐</span>
+                  </div>
+                  <div>
+                    <p style="color: #64748b; font-size: 11px; margin: 0 0 3px 0; text-transform: uppercase; letter-spacing: 0.5px;">Website</p>
+                    <p style="color: #0f172a; font-size: 16px; font-weight: 600; margin: 0;">${companyData.website}</p>
+                  </div>
                 </div>
               </div>
             </div>
 
-            <div style="padding-top: 20px; border-top: 2px solid #e2e8f0; margin-top: 20px;">
-              <h3 style="color: #64748b; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 15px;">Υπηρεσίες</h3>
-              <p style="color: #334155; font-size: 14px; line-height: 1.6; margin: 0;">${companyData.fullDescription}</p>
+            <div style="background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%); padding: 25px; border-radius: 12px; border-left: 4px solid #10b981;">
+              <h3 style="color: #0f766e; font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.2px; margin: 0 0 15px 0;">🏢 Υπηρεσίες</h3>
+              <p style="color: #1e293b; font-size: 15px; line-height: 1.8; margin: 0; font-weight: 400;">${companyData.fullDescription}</p>
             </div>
           </div>
 
