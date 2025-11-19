@@ -542,7 +542,7 @@ const ProductsShowcase = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <Button 
               className="bg-white text-blue-600 hover:bg-blue-50 px-8 py-6 text-lg shadow-xl"
-              onClick={() => window.location.href = 'mailto:georgiosdimalas@hotmail.gr'}
+              onClick={() => window.location.href = 'mailto:georgiosdrimalas@hotmail.gr'}
             >
               Επικοινωνήστε Μαζί Μας
             </Button>
