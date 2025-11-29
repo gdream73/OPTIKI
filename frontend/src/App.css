@@ -44,3 +44,32 @@ input[type='number']::-webkit-outer-spin-button {
 input[type='number'] {
   -moz-appearance: textfield;
 }
+
+/* Print styles - only show business card */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  
+  #business-card,
+  #business-card * {
+    visibility: visible;
+  }
+  
+  #business-card {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    box-shadow: none !important;
+  }
+  
+  /* Hide buttons and unnecessary elements */
+  button,
+  header,
+  footer,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+}
