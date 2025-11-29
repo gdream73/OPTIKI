@@ -76,107 +76,29 @@ const BusinessCardGenerator = () => {
               <BusinessCardPreview data={companyData} />
             </div>
 
-            {/* Right Side - Info & Actions */}
+            {/* Right Side - Actions */}
             <div className="space-y-6">
               <Card className="p-8 shadow-lg border-slate-200">
-                <div className="space-y-6">
-                  <div>
-                    <h3 className="text-lg font-semibold text-slate-900 mb-4">Περιεχόμενα Κάρτας</h3>
-                    <div className="space-y-4">
-                      <div className="flex items-start space-x-3">
-                        <div className="bg-blue-100 p-2 rounded-lg mt-0.5">
-                          <div className="h-4 w-4 bg-blue-600 rounded-full" />
-                        </div>
-                        <div>
-                          <p className="font-medium text-slate-900">Λογότυπο & Επωνυμία</p>
-                          <p className="text-sm text-slate-600">Optiki.eu με το επίσημο λογότυπο</p>
-                        </div>
-                      </div>
-
-                      <div className="flex items-start space-x-3">
-                        <div className="bg-blue-100 p-2 rounded-lg mt-0.5">
-                          <div className="h-4 w-4 bg-blue-600 rounded-full" />
-                        </div>
-                        <div>
-                          <p className="font-medium text-slate-900">Στοιχεία Επικοινωνίας</p>
-                          <p className="text-sm text-slate-600">
-                            Email, τηλέφωνο και website
-                          </p>
-                        </div>
-                      </div>
-
-                      <div className="flex items-start space-x-3">
-                        <div className="bg-blue-100 p-2 rounded-lg mt-0.5">
-                          <div className="h-4 w-4 bg-blue-600 rounded-full" />
-                        </div>
-                        <div>
-                          <p className="font-medium text-slate-900">Περιγραφή Υπηρεσιών</p>
-                          <p className="text-sm text-slate-600">
-                            Εφαρμογές Πληροφοριακών Πινακίδων
-                          </p>
-                        </div>
-                      </div>
-
-                      <div className="flex items-start space-x-3">
-                        <div className="bg-gradient-to-br from-blue-600 to-purple-600 p-2 rounded-lg mt-0.5">
-                          <div className="h-4 w-4 bg-white rounded-sm" />
-                        </div>
-                        <div>
-                          <p className="font-medium text-slate-900">QR Code</p>
-                          <p className="text-sm text-slate-600">
-                            Απευθείας σύνδεση στο www.optiki.eu
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="pt-6 border-t border-slate-200">
-                    <Button
-                      onClick={handleGeneratePDF}
-                      disabled={isGenerating}
-                      className="w-full bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-medium py-6 text-base shadow-lg transition-all duration-200 hover:shadow-xl"
-                    >
-                      {isGenerating ? (
-                        <>
-                          <div className="animate-spin rounded-full h-5 w-5 border-2 border-white border-t-transparent mr-3" />
-                          Δημιουργία PDF...
-                        </>
-                      ) : (
-                        <>
-                          <Download className="mr-2 h-5 w-5" />
-                          Λήψη PDF
-                        </>
-                      )}
-                    </Button>
-                    <p className="text-xs text-slate-500 mt-3 text-center">
-                      Κατάλληλο για εκτύπωση και ψηφιακή χρήση
-                    </p>
-                  </div>
-                </div>
-              </Card>
-
-              {/* Features */}
-              <Card className="p-6 bg-gradient-to-br from-blue-50 to-slate-50 border-blue-100">
-                <h4 className="font-semibold text-slate-900 mb-3">Χαρακτηριστικά</h4>
-                <ul className="space-y-2 text-sm text-slate-700">
-                  <li className="flex items-center">
-                    <span className="text-blue-600 mr-2">✓</span>
-                    Καθαρό επαγγελματικό design
-                  </li>
-                  <li className="flex items-center">
-                    <span className="text-blue-600 mr-2">✓</span>
-                    Υψηλής ποιότητας QR Code
-                  </li>
-                  <li className="flex items-center">
-                    <span className="text-blue-600 mr-2">✓</span>
-                    Συμβατό για εκτύπωση
-                  </li>
-                  <li className="flex items-center">
-                    <span className="text-blue-600 mr-2">✓</span>
-                    Έτοιμο για ψηφιακή χρήση
-                  </li>
-                </ul>
+                <Button
+                  onClick={handleGeneratePDF}
+                  disabled={isGenerating}
+                  className="w-full bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-medium py-6 text-base shadow-lg transition-all duration-200 hover:shadow-xl"
+                >
+                  {isGenerating ? (
+                    <>
+                      <div className="animate-spin rounded-full h-5 w-5 border-2 border-white border-t-transparent mr-3" />
+                      Δημιουργία PDF...
+                    </>
+                  ) : (
+                    <>
+                      <Download className="mr-2 h-5 w-5" />
+                      Λήψη Επαγγελματικής Κάρτας PDF
+                    </>
+                  )}
+                </Button>
+                <p className="text-xs text-slate-500 mt-3 text-center">
+                  Κατάλληλο για εκτύπωση και ψηφιακή χρήση
+                </p>
               </Card>
 
               {/* Products Link */}
