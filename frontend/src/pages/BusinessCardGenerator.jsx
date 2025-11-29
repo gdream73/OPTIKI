@@ -140,10 +140,6 @@ const BusinessCardGenerator = () => {
                     </p>
                     <div className="mt-4 inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-amber-50 to-green-50 rounded-full border border-amber-200/50">
                       <span className="text-sm font-medium" style={{ color: '#6B7F39' }}>Μαζί για έναν καλύτερο κόσμο</span>
-                      <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="#6B7F39" strokeWidth="2.5">
-                        <path d="M12 2C12 2 8 6 8 10C8 13 10 15 12 15C14 15 16 13 16 10C16 6 12 2 12 2Z" strokeLinecap="round" strokeLinejoin="round"/>
-                        <path d="M12 15V22" strokeLinecap="round"/>
-                      </svg>
                     </div>
                   </div>
                 </div>
