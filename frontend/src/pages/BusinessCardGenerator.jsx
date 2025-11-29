@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Button } from '../components/ui/button';
 import { Card } from '../components/ui/card';
 import { Badge } from '../components/ui/badge';
@@ -7,10 +7,20 @@ import BusinessCardPreview from '../components/BusinessCardPreview';
 import { generatePDF } from '../utils/pdfGenerator';
 import { useToast } from '../hooks/use-toast';
 import { Toaster } from '../components/ui/toaster';
+import IntroAnimation from '../components/IntroAnimation';
 
 const BusinessCardGenerator = () => {
   const { toast } = useToast();
   const [isGenerating, setIsGenerating] = useState(false);
+  const [showIntro, setShowIntro] = useState(true);
+
+  // Check if user has seen intro before
+  useEffect(() => {
+    const hasSeenIntro = sessionStorage.getItem('hasSeenIntro');
+    if (hasSeenIntro) {
+      setShowIntro(false);
+    }
+  }, []);
 
   const companyData = {
     name: 'Optiki.eu',
