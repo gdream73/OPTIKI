@@ -61,7 +61,7 @@ const PrintableCard = ({ data }) => {
             <div className="print-qr-box">
               <QRCodeCanvas 
                 value={data.qrCodeUrl || `https://${data.website}`}
-                size={250}
+                size={180}
                 level="H"
                 includeMargin={false}
               />
