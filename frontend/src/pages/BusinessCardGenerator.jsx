@@ -76,66 +76,95 @@ const BusinessCardGenerator = () => {
               <BusinessCardPreview data={companyData} />
             </div>
 
-            {/* Right Side - Actions */}
+            {/* Right Side - Modern Action Cards */}
             <div className="space-y-6">
-              <Card className="p-8 shadow-lg border-slate-200">
-                <Button
-                  onClick={handleGeneratePDF}
-                  disabled={isGenerating}
-                  className="w-full bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-medium py-6 text-base shadow-lg transition-all duration-200 hover:shadow-xl"
-                >
-                  {isGenerating ? (
-                    <>
-                      <div className="animate-spin rounded-full h-5 w-5 border-2 border-white border-t-transparent mr-3" />
-                      Δημιουργία PDF...
-                    </>
-                  ) : (
-                    <>
-                      <Download className="mr-2 h-5 w-5" />
-                      Λήψη Επαγγελματικής Κάρτας PDF
-                    </>
-                  )}
-                </Button>
-                <p className="text-xs text-slate-500 mt-3 text-center">
-                  Κατάλληλο για εκτύπωση και ψηφιακή χρήση
-                </p>
+              {/* Business Card Download */}
+              <Card className="group overflow-hidden border-2 border-blue-200 hover:border-blue-400 transition-all duration-300 hover:shadow-2xl">
+                <div className="bg-gradient-to-br from-blue-600 via-blue-700 to-blue-800 p-6">
+                  <div className="flex items-center justify-between mb-4">
+                    <div className="bg-white/20 backdrop-blur-sm p-3 rounded-lg">
+                      <FileText className="h-8 w-8 text-white" />
+                    </div>
+                    <Badge className="bg-white/90 text-blue-800 font-semibold">PDF</Badge>
+                  </div>
+                  <h3 className="text-white font-bold text-xl mb-2">Επαγγελματική Κάρτα</h3>
+                  <p className="text-blue-100 text-sm">
+                    Κάρτα με στοιχεία επικοινωνίας και QR code
+                  </p>
+                </div>
+                <div className="p-6 bg-white">
+                  <Button
+                    onClick={handleGeneratePDF}
+                    disabled={isGenerating}
+                    className="w-full bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-semibold py-6 text-base shadow-lg transition-all duration-200 hover:shadow-xl group-hover:scale-105"
+                  >
+                    {isGenerating ? (
+                      <>
+                        <div className="animate-spin rounded-full h-5 w-5 border-2 border-white border-t-transparent mr-3" />
+                        Δημιουργία...
+                      </>
+                    ) : (
+                      <>
+                        <Download className="mr-2 h-5 w-5" />
+                        Λήψη PDF
+                      </>
+                    )}
+                  </Button>
+                </div>
               </Card>
 
-              {/* Products Link */}
-              <Card className="p-6 bg-gradient-to-br from-slate-900 to-blue-900 text-white border-none">
-                <h4 className="font-semibold mb-3">Δείτε τα Προϊόντα μας</h4>
-                <p className="text-sm text-slate-200 mb-4">
-                  Εξερευνήστε τη μεγάλη γκάμα πληροφοριακών πινακίδων και λύσεων σήμανσης
-                </p>
-                <div className="space-y-3">
+              {/* Catalog Download */}
+              <Card className="group overflow-hidden border-2 border-green-200 hover:border-green-400 transition-all duration-300 hover:shadow-2xl">
+                <div className="bg-gradient-to-br from-green-500 via-green-600 to-green-700 p-6">
+                  <div className="flex items-center justify-between mb-4">
+                    <div className="bg-white/20 backdrop-blur-sm p-3 rounded-lg">
+                      <Package className="h-8 w-8 text-white" />
+                    </div>
+                    <Badge className="bg-white/90 text-green-800 font-semibold">20.8 MB</Badge>
+                  </div>
+                  <h3 className="text-white font-bold text-xl mb-2">Κατάλογος Προϊόντων</h3>
+                  <p className="text-green-100 text-sm">
+                    Πλήρης κατάλογος πληροφοριακών πινακίδων
+                  </p>
+                </div>
+                <div className="p-6 bg-white">
+                  <Button
+                    onClick={() => {
+                      const link = document.createElement('a');
+                      link.href = '/ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
+                      link.download = 'ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
+                      document.body.appendChild(link);
+                      link.click();
+                      document.body.removeChild(link);
+                    }}
+                    className="w-full bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white font-semibold py-6 text-base shadow-lg hover:shadow-xl transition-all duration-200 group-hover:scale-105"
+                  >
+                    <Download className="mr-2 h-5 w-5" />
+                    Λήψη Καταλόγου
+                  </Button>
+                </div>
+              </Card>
+
+              {/* Browse Products Link */}
+              <Card className="group overflow-hidden border-2 border-slate-200 hover:border-blue-300 transition-all duration-300 hover:shadow-xl bg-gradient-to-br from-slate-50 to-blue-50">
+                <div className="p-6">
+                  <div className="flex items-center justify-between mb-4">
+                    <div className="bg-blue-100 p-3 rounded-lg group-hover:bg-blue-200 transition-colors">
+                      <ArrowRight className="h-6 w-6 text-blue-600" />
+                    </div>
+                  </div>
+                  <h3 className="text-slate-900 font-bold text-lg mb-2">Δείτε Online</h3>
+                  <p className="text-slate-600 text-sm mb-4">
+                    Περιηγηθείτε στον διαδικτυακό κατάλογο
+                  </p>
                   <Button
                     onClick={() => window.location.href = '/products'}
-                    className="w-full bg-white text-slate-900 hover:bg-slate-100"
+                    variant="outline"
+                    className="w-full border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white font-semibold transition-all"
                   >
-                    Προβολή Καταλόγου
+                    Προβολή Προϊόντων
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Button>
-                  
-                  <div className="pt-3 border-t border-white/20">
-                    <Button
-                      onClick={() => {
-                        const link = document.createElement('a');
-                        link.href = '/ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
-                        link.download = 'ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
-                        document.body.appendChild(link);
-                        link.click();
-                        document.body.removeChild(link);
-                      }}
-                      className="w-full bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white shadow-lg hover:shadow-xl transition-all duration-200 font-semibold"
-                    >
-                      <Download className="mr-2 h-5 w-5 animate-bounce" />
-                      Λήψη PDF Καταλόγου
-                    </Button>
-                    <p className="text-xs text-green-200 mt-2 text-center flex items-center justify-center">
-                      <span className="inline-block w-2 h-2 bg-green-400 rounded-full mr-2 animate-pulse"></span>
-                      Κατεβάστε τον πλήρη κατάλογο προϊόντων (20.8 MB)
-                    </p>
-                  </div>
                 </div>
               </Card>
             </div>
