@@ -121,7 +121,7 @@ export const generatePDF = async (companyData) => {
             </div>
             <div style="margin-top: 20px; text-align: center; background: linear-gradient(135deg, #10b981 0%, #059669 100%); padding: 12px 20px; border-radius: 8px; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);">
               <p style="color: white; font-size: 14px; margin: 0; line-height: 1.6; font-weight: 700;">
-                📥 Σαρώστε για λήψη<br />του καταλόγου PDF
+                📥 Σαρώστε για να δείτε<br />την ψηφιακή μας κάρτα
               </p>
             </div>
             <p style="color: #64748b; font-size: 11px; margin-top: 12px; text-align: center; line-height: 1.4;">
