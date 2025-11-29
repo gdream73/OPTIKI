@@ -159,8 +159,9 @@ export const generatePDF = async (companyData) => {
     qrPlaceholder.innerHTML = '';
     qrPlaceholder.appendChild(qrImg);
 
-    // Wait for images to load
-    await new Promise(resolve => setTimeout(resolve, 500));
+    // Wait for images to load (increased timeout for logo)
+    console.log('Waiting for images to load...');
+    await new Promise(resolve => setTimeout(resolve, 2000));
 
     // Convert to canvas
     const canvas = await html2canvas(container, {
