@@ -36,8 +36,24 @@ const IntroAnimation = ({ onComplete }) => {
         background: 'linear-gradient(135deg, #1e40af 0%, #2563eb 50%, #3b82f6 100%)',
       }}
     >
-      {/* Animated background circles */}
+      {/* Background Image Overlay */}
       <div className="absolute inset-0 overflow-hidden">
+        <div 
+          className={`absolute inset-0 bg-cover bg-center transition-opacity duration-1000 ${
+            imageLoaded ? 'opacity-30' : 'opacity-0'
+          }`}
+          style={{
+            backgroundImage: 'url(/ΡΟΔΟΣ_1.jpg)',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+          }}
+        />
+        <img 
+          src="/ΡΟΔΟΣ_1.jpg" 
+          alt="" 
+          className="hidden"
+          onLoad={() => setImageLoaded(true)}
+        />
         <div className="absolute top-0 right-0 w-96 h-96 bg-white/5 rounded-full animate-pulse-slow -mr-48 -mt-48" />
         <div className="absolute bottom-0 left-0 w-80 h-80 bg-white/5 rounded-full animate-pulse-slower -ml-40 -mb-40" />
         <div className="absolute top-1/2 left-1/2 w-64 h-64 bg-white/5 rounded-full animate-pulse -translate-x-1/2 -translate-y-1/2" />
