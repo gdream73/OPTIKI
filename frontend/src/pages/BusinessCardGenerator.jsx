@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import { Button } from '../components/ui/button';
 import { Card } from '../components/ui/card';
-import { Download, FileText, ArrowRight } from 'lucide-react';
+import { Badge } from '../components/ui/badge';
+import { Download, FileText, ArrowRight, Package } from 'lucide-react';
 import BusinessCardPreview from '../components/BusinessCardPreview';
 import { generatePDF } from '../utils/pdfGenerator';
 import { useToast } from '../hooks/use-toast';
