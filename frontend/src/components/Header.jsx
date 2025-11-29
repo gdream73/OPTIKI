@@ -28,20 +28,12 @@ const Header = () => {
           {/* Navigation */}
           <nav className="flex space-x-2">
             <Button
-              variant={location.pathname === '/' ? 'default' : 'ghost'}
+              variant="ghost"
               onClick={() => navigate('/')}
-              className={location.pathname === '/' ? 'bg-blue-600 text-white' : ''}
+              className="text-slate-700 hover:text-blue-600"
             >
               <Home className="mr-2 h-4 w-4" />
               Αρχική
-            </Button>
-            <Button
-              variant={location.pathname === '/products' ? 'default' : 'ghost'}
-              onClick={() => navigate('/products')}
-              className={location.pathname === '/products' ? 'bg-blue-600 text-white' : ''}
-            >
-              <Package className="mr-2 h-4 w-4" />
-              Προϊόντα
             </Button>
           </nav>
         </div>
