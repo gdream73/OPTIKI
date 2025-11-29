@@ -101,7 +101,7 @@ const BusinessCardGenerator = () => {
         <div className="max-w-6xl mx-auto">
           <div className="max-w-4xl mx-auto">
             {/* Business Card Preview with Actions */}
-            <div className="space-y-6">
+            <div className="space-y-6 mb-16">
               <BusinessCardPreview data={companyData} />
               
               {/* Action Buttons */}
@@ -138,15 +138,9 @@ const BusinessCardGenerator = () => {
                 </div>
               </div>
             </div>
-          </div>
-        </div>
-      </main>
 
-      {/* Catalog & Contact Section */}
-      <section className="py-20 bg-gradient-to-br from-slate-50 to-blue-50">
-        <div className="container mx-auto px-4">
-          {/* Catalog Actions */}
-          <div className="max-w-4xl mx-auto mb-20">
+            {/* Catalog Section - Moved Higher */}
+            <div className="max-w-4xl mx-auto mb-20">
             <div className="text-center mb-12">
               <h2 className="text-4xl font-bold text-slate-900 mb-4">
                 Ο Κατάλογός μας
