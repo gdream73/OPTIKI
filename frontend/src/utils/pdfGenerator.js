@@ -4,25 +4,21 @@ import html2canvas from 'html2canvas';
 export const generatePDF = async (companyData) => {
   try {
     // Load the logo first
-    const logoImg = new Image();
-    logoImg.crossOrigin = 'anonymous';
-    
     let logoDataUrl = '';
-    // Try to load the logo
-    await new Promise((resolve) => {
-      logoImg.onload = () => {
-        // Convert to data URL
-        const canvas = document.createElement('canvas');
-        canvas.width = logoImg.width;
-        canvas.height = logoImg.height;
-        const ctx = canvas.getContext('2d');
-        ctx.drawImage(logoImg, 0, 0);
-        logoDataUrl = canvas.toDataURL('image/png');
-        resolve();
-      };
-      logoImg.onerror = resolve; // Continue even if logo fails
-      logoImg.src = companyData.logo || '/optiki_logo.png';
-    });
+    
+    try {
+      const response = await fetch('/optiki_logo.png');
+      const blob = await response.blob();
+      
+      // Convert blob to base64
+      logoDataUrl = await new Promise((resolve) => {
+        const reader = new FileReader();
+        reader.onloadend = () => resolve(reader.result);
+        reader.readAsDataURL(blob);
+      });
+    } catch (error) {
+      console.warn('Failed to load logo:', error);
+    }
 
     // Create a temporary container for the PDF content
     const container = document.createElement('div');
