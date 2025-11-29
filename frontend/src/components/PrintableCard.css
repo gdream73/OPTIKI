@@ -106,11 +106,13 @@
   position: relative;
   overflow: hidden;
   background: white;
+  box-sizing: border-box;
 }
 
 @media print {
   .printable-card {
     display: block !important;
+    overflow: visible !important;
   }
 }
 
