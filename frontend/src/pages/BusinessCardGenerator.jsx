@@ -202,7 +202,7 @@ const BusinessCardGenerator = () => {
                   </div>
                   <h3 className="text-white font-bold text-xl mb-2">Κατεβάστε τον Κατάλογο</h3>
                   <p className="text-green-100 text-sm">
-                    Λήψη πλήρους καταλόγου σε PDF
+                    Αποθηκεύστε τον κατάλογο στη συσκευή σας
                   </p>
                 </div>
                 <div className="p-6 bg-white">
@@ -217,8 +217,8 @@ const BusinessCardGenerator = () => {
                     }}
                     className="w-full bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white font-semibold py-6 text-base shadow-lg hover:shadow-xl transition-all duration-200 group-hover:scale-105"
                   >
-                    <Download className="mr-2 h-5 w-5" />
-                    Λήψη PDF
+                    <Download className="mr-2 h-5 w-5 animate-bounce" />
+                    Κατέβασμα
                   </Button>
                 </div>
               </Card>
