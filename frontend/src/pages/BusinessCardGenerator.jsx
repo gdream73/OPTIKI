@@ -146,32 +146,104 @@ const BusinessCardGenerator = () => {
                 </div>
               </Card>
 
-              {/* Browse Products Link */}
-              <Card className="group overflow-hidden border-2 border-slate-200 hover:border-blue-300 transition-all duration-300 hover:shadow-xl bg-gradient-to-br from-slate-50 to-blue-50">
-                <div className="p-6">
-                  <div className="flex items-center justify-between mb-4">
-                    <div className="bg-blue-100 p-3 rounded-lg group-hover:bg-blue-200 transition-colors">
-                      <ArrowRight className="h-6 w-6 text-blue-600" />
-                    </div>
-                  </div>
-                  <h3 className="text-slate-900 font-bold text-lg mb-2">Δείτε Online</h3>
-                  <p className="text-slate-600 text-sm mb-4">
-                    Περιηγηθείτε στον διαδικτυακό κατάλογο
-                  </p>
-                  <Button
-                    onClick={() => window.location.href = '/products'}
-                    variant="outline"
-                    className="w-full border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white font-semibold transition-all"
-                  >
-                    Προβολή Προϊόντων
-                    <ArrowRight className="ml-2 h-4 w-4" />
-                  </Button>
-                </div>
-              </Card>
             </div>
           </div>
         </div>
       </main>
+
+      {/* Products Catalog Section */}
+      <section className="py-20 container mx-auto px-4">
+        <div className="text-center mb-16">
+          <Badge className="mb-4 bg-blue-100 text-blue-700">Κατάλογος Προϊόντων</Badge>
+          <h2 className="text-4xl font-bold text-slate-900 mb-4">
+            Τα Προϊόντα μας
+          </h2>
+          <p className="text-xl text-slate-600 max-w-2xl mx-auto">
+            Εξερευνήστε τη μεγάλη γκάμα λύσεων σήμανσης που προσφέρουμε
+          </p>
+        </div>
+
+        {/* Categories Grid */}
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+          <Card className="group cursor-pointer overflow-hidden border-2 border-slate-200 hover:border-blue-400 transition-all duration-300 hover:shadow-2xl hover:-translate-y-2">
+            <div className="h-2 bg-gradient-to-r from-blue-500 to-blue-600" />
+            <div className="p-8">
+              <div className="inline-flex p-4 rounded-xl bg-gradient-to-br from-blue-500 to-blue-600 mb-6 group-hover:scale-110 transition-transform duration-300">
+                <MapPin className="h-8 w-8 text-white" />
+              </div>
+              <h3 className="text-2xl font-bold text-slate-900 mb-3">
+                Οδική Σήμανση
+              </h3>
+              <p className="text-slate-600 mb-4 leading-relaxed">
+                Πινακίδες για ασφαλή και οργανωμένη κυκλοφορία
+              </p>
+              <div className="flex items-center justify-between pt-4 border-t border-slate-200">
+                <span className="text-sm text-slate-500">5 προϊόντα</span>
+              </div>
+            </div>
+          </Card>
+
+          <Card className="group cursor-pointer overflow-hidden border-2 border-slate-200 hover:border-blue-400 transition-all duration-300 hover:shadow-2xl hover:-translate-y-2">
+            <div className="h-2 bg-gradient-to-r from-purple-500 to-purple-600" />
+            <div className="p-8">
+              <div className="inline-flex p-4 rounded-xl bg-gradient-to-br from-purple-500 to-purple-600 mb-6 group-hover:scale-110 transition-transform duration-300">
+                <Building className="h-8 w-8 text-white" />
+              </div>
+              <h3 className="text-2xl font-bold text-slate-900 mb-3">
+                Κτηριακή Σήμανση
+              </h3>
+              <p className="text-slate-600 mb-4 leading-relaxed">
+                Καθοδήγηση και οργάνωση εντός κτιρίων
+              </p>
+              <div className="flex items-center justify-between pt-4 border-t border-slate-200">
+                <span className="text-sm text-slate-500">4 προϊόντα</span>
+              </div>
+            </div>
+          </Card>
+
+          <Card className="group cursor-pointer overflow-hidden border-2 border-slate-200 hover:border-blue-400 transition-all duration-300 hover:shadow-2xl hover:-translate-y-2">
+            <div className="h-2 bg-gradient-to-r from-green-500 to-green-600" />
+            <div className="p-8">
+              <div className="inline-flex p-4 rounded-xl bg-gradient-to-br from-green-500 to-green-600 mb-6 group-hover:scale-110 transition-transform duration-300">
+                <Package className="h-8 w-8 text-white" />
+              </div>
+              <h3 className="text-2xl font-bold text-slate-900 mb-3">
+                Ειδικές Κατασκευές
+              </h3>
+              <p className="text-slate-600 mb-4 leading-relaxed">
+                Μοναδικές λύσεις για κάθε ανάγκη
+              </p>
+              <div className="flex items-center justify-between pt-4 border-t border-slate-200">
+                <span className="text-sm text-slate-500">3 προϊόντα</span>
+              </div>
+            </div>
+          </Card>
+        </div>
+
+        {/* CTA for Full Catalog */}
+        <div className="text-center">
+          <Card className="inline-block p-8 bg-gradient-to-br from-slate-900 to-blue-900 text-white border-none shadow-2xl">
+            <h3 className="text-2xl font-bold mb-4">Δείτε Ολόκληρο τον Κατάλογο</h3>
+            <p className="text-blue-100 mb-6 max-w-md">
+              Κατεβάστε τον πλήρη κατάλογο με όλα τα προϊόντα, τεχνικές προδιαγραφές και τιμές
+            </p>
+            <Button
+              onClick={() => {
+                const link = document.createElement('a');
+                link.href = '/ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
+                link.download = 'ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+              }}
+              className="bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white px-8 py-6 text-lg shadow-xl hover:shadow-2xl transition-all duration-200 font-semibold"
+            >
+              <Download className="mr-2 h-6 w-6 animate-bounce" />
+              Λήψη PDF Καταλόγου (20.8 MB)
+            </Button>
+          </Card>
+        </div>
+      </section>
 
       {/* Footer */}
       <footer className="bg-white border-t border-slate-200 mt-20">
