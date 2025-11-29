@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Button } from '../components/ui/button';
 import { Card } from '../components/ui/card';
 import { Badge } from '../components/ui/badge';
-import { Download, FileText, Package, MapPin, Building } from 'lucide-react';
+import { Download, FileText, Package, Globe, Mail } from 'lucide-react';
 import BusinessCardPreview from '../components/BusinessCardPreview';
 import { generatePDF } from '../utils/pdfGenerator';
 import { useToast } from '../hooks/use-toast';
