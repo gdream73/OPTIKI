@@ -99,7 +99,7 @@ const BusinessCardPreview = ({ data }) => {
                 />
               </div>
               <p className="text-xs text-slate-500 mt-4 text-center font-semibold">
-                Σαρώστε για να δείτε<br />την ψηφιακή μας κάρτα
+                Σαρώστε για στοιχεία επικοινωνίας,<br />κατάλογο προϊόντων & περισσότερα
               </p>
             </div>
           </div>
