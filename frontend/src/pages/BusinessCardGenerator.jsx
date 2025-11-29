@@ -73,10 +73,6 @@ const BusinessCardGenerator = () => {
           <div className="max-w-4xl mx-auto">
             {/* Business Card Preview with Actions */}
             <div className="space-y-6">
-              <div className="text-center">
-                <h2 className="text-3xl font-bold text-slate-900 mb-2">Επαγγελματική Κάρτα</h2>
-              </div>
-              
               <BusinessCardPreview data={companyData} />
               
               {/* Action Buttons */}
