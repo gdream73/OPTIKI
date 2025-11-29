@@ -127,25 +127,60 @@ const BusinessCardGenerator = () => {
               </p>
             </div>
 
-            <div className="flex justify-center">
-              {/* View Online Only */}
-              <Card className="group overflow-hidden border-2 border-blue-200 hover:border-blue-400 transition-all duration-300 hover:shadow-2xl max-w-md w-full">
-                <div className="bg-gradient-to-br from-blue-600 via-blue-700 to-blue-800 p-8">
+            <div className="grid md:grid-cols-2 gap-8">
+              {/* View Online */}
+              <Card className="group overflow-hidden border-2 border-blue-200 hover:border-blue-400 transition-all duration-300 hover:shadow-2xl">
+                <div className="bg-gradient-to-br from-blue-600 via-blue-700 to-blue-800 p-6">
                   <div className="flex items-center justify-between mb-4">
-                    <div className="bg-white/20 backdrop-blur-sm p-4 rounded-lg">
-                      <FileText className="h-10 w-10 text-white" />
+                    <div className="bg-white/20 backdrop-blur-sm p-3 rounded-lg">
+                      <FileText className="h-8 w-8 text-white" />
                     </div>
-                    <Badge className="bg-white/90 text-blue-800 font-semibold text-base px-4 py-2">PDF Online</Badge>
+                    <Badge className="bg-white/90 text-blue-800 font-semibold">PDF Online</Badge>
                   </div>
-                  <h3 className="text-white font-bold text-2xl mb-2">Δείτε τον Κατάλογο μας</h3>
+                  <h3 className="text-white font-bold text-xl mb-2">Δείτε τον Κατάλογο μας</h3>
+                  <p className="text-blue-100 text-sm">
+                    Ανοίξτε τον κατάλογο στον browser
+                  </p>
                 </div>
-                <div className="p-8 bg-white">
+                <div className="p-6 bg-white">
                   <Button
                     onClick={() => window.open('/ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf', '_blank')}
-                    className="w-full bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-semibold py-6 text-lg shadow-lg transition-all duration-200 hover:shadow-xl group-hover:scale-105"
+                    className="w-full bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-semibold py-6 text-base shadow-lg transition-all duration-200 hover:shadow-xl group-hover:scale-105"
                   >
-                    <FileText className="mr-2 h-6 w-6" />
+                    <FileText className="mr-2 h-5 w-5" />
                     Άνοιγμα PDF
+                  </Button>
+                </div>
+              </Card>
+
+              {/* Download PDF */}
+              <Card className="group overflow-hidden border-2 border-green-200 hover:border-green-400 transition-all duration-300 hover:shadow-2xl">
+                <div className="bg-gradient-to-br from-green-500 via-green-600 to-green-700 p-6">
+                  <div className="flex items-center justify-between mb-4">
+                    <div className="bg-white/20 backdrop-blur-sm p-3 rounded-lg">
+                      <Download className="h-8 w-8 text-white" />
+                    </div>
+                    <Badge className="bg-white/90 text-green-800 font-semibold">20.8 MB</Badge>
+                  </div>
+                  <h3 className="text-white font-bold text-xl mb-2">Κατεβάστε τον Κατάλογο</h3>
+                  <p className="text-green-100 text-sm">
+                    Αποθηκεύστε τον κατάλογο στη συσκευή σας
+                  </p>
+                </div>
+                <div className="p-6 bg-white">
+                  <Button
+                    onClick={() => {
+                      const link = document.createElement('a');
+                      link.href = '/ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
+                      link.download = 'ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
+                      document.body.appendChild(link);
+                      link.click();
+                      document.body.removeChild(link);
+                    }}
+                    className="w-full bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white font-semibold py-6 text-base shadow-lg hover:shadow-xl transition-all duration-200 group-hover:scale-105"
+                  >
+                    <Download className="mr-2 h-5 w-5 animate-bounce" />
+                    Κατέβασμα
                   </Button>
                 </div>
               </Card>
