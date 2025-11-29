@@ -161,14 +161,44 @@ export const generatePDF = async (companyData) => {
 
     // Wait for images to load (increased timeout for logo)
     console.log('Waiting for images to load...');
-    await new Promise(resolve => setTimeout(resolve, 2000));
+    await new Promise(resolve => setTimeout(resolve, 1500));
 
-    // Convert to canvas
+    // Convert to canvas with onclone callback to ensure images are loaded
     const canvas = await html2canvas(container, {
       scale: 2,
       useCORS: true,
+      allowTaint: true,
       backgroundColor: '#ffffff',
-      logging: false
+      logging: true,
+      onclone: (clonedDoc) => {
+        console.log('Cloned document for rendering');
+        
+        // Find logo container in cloned document
+        const logoContainer = clonedDoc.querySelector('#logo-container');
+        if (logoContainer) {
+          const img = logoContainer.querySelector('img');
+          if (img && img.src) {
+            console.log('Logo image found in cloned doc, src length:', img.src.length);
+            // Force the image to be visible
+            img.style.display = 'block';
+            img.style.opacity = '1';
+          } else {
+            console.log('Logo image not found in cloned doc, using text fallback');
+            // If image failed, ensure text fallback is visible
+            logoContainer.innerHTML = '<div style="color: #2563eb; font-weight: 900; font-size: 38px; font-family: Arial, sans-serif; letter-spacing: -1px;">optiki.eu</div>';
+          }
+        }
+        
+        // Ensure QR code is visible
+        const qrContainer = clonedDoc.querySelector('#qr-placeholder');
+        if (qrContainer) {
+          const qrImg = qrContainer.querySelector('img');
+          if (qrImg) {
+            console.log('QR code found in cloned doc');
+            qrImg.style.display = 'block';
+          }
+        }
+      }
     });
 
     // Create PDF
