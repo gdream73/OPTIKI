@@ -91,7 +91,7 @@ const IntroAnimation = ({ onComplete }) => {
               phase === 'logo' ? 'translate-y-10 opacity-0' : 'translate-y-0 opacity-100'
             }`}
           >
-            <h1 className="text-6xl font-black text-white mb-2 tracking-tight">
+            <h1 className="text-7xl font-black text-white mb-2 tracking-tight" style={{ fontFamily: "'Playfair Display', 'Georgia', serif" }}>
               Optiki.eu
             </h1>
           </div>
@@ -102,7 +102,7 @@ const IntroAnimation = ({ onComplete }) => {
               phase === 'logo' ? 'translate-y-10 opacity-0' : 'translate-y-0 opacity-100'
             }`}
           >
-            <p className="text-2xl text-blue-100 font-medium tracking-wide">
+            <p className="text-2xl text-blue-100 font-light tracking-wider" style={{ fontFamily: "'Montserrat', 'Arial', sans-serif" }}>
               Εφαρμογές Πληροφοριακών Πινακίδων
             </p>
           </div>
@@ -113,7 +113,7 @@ const IntroAnimation = ({ onComplete }) => {
               phase === 'logo' ? 'scale-x-0 opacity-0' : 'scale-x-100 opacity-100'
             }`}
           >
-            <div className="h-1 w-32 bg-gradient-to-r from-transparent via-white to-transparent mx-auto rounded-full" />
+            <div className="h-1 w-40 bg-gradient-to-r from-transparent via-white to-transparent mx-auto rounded-full shadow-lg" />
           </div>
 
           {/* Tagline */}
@@ -122,7 +122,7 @@ const IntroAnimation = ({ onComplete }) => {
               phase === 'logo' ? 'translate-y-10 opacity-0' : 'translate-y-0 opacity-100'
             }`}
           >
-            <p className="text-lg text-blue-200 font-light italic">
+            <p className="text-xl text-blue-200 font-light tracking-widest" style={{ fontFamily: "'Lato', 'Helvetica', sans-serif" }}>
               Μελέτη • Σχεδιασμός • Κατασκευή
             </p>
           </div>
