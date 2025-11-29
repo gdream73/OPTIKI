@@ -106,29 +106,10 @@ const BusinessCardGenerator = () => {
               
               {/* Action Buttons */}
               <div className="space-y-4">
-                <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                  <Button
-                    onClick={handleGeneratePDF}
-                    disabled={isGenerating}
-                    className="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-semibold px-8 py-6 text-lg shadow-lg hover:shadow-xl transition-all duration-200"
-                  >
-                    {isGenerating ? (
-                      <>
-                        <div className="animate-spin rounded-full h-5 w-5 border-2 border-white border-t-transparent mr-3" />
-                        Δημιουργία PDF...
-                      </>
-                    ) : (
-                      <>
-                        <Download className="mr-2 h-6 w-6" />
-                        Λήψη PDF
-                      </>
-                    )}
-                  </Button>
-                  
+                <div className="flex justify-center">
                   <Button
                     onClick={() => window.print()}
-                    variant="outline"
-                    className="border-2 border-slate-300 text-slate-700 hover:bg-slate-50 font-semibold px-8 py-6 text-lg transition-all duration-200"
+                    className="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-semibold px-8 py-6 text-lg shadow-lg hover:shadow-xl transition-all duration-200"
                   >
                     <Printer className="mr-2 h-6 w-6" />
                     Εκτύπωση
