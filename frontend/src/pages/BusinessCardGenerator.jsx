@@ -232,8 +232,12 @@ const BusinessCardGenerator = () => {
               </Card>
             </div>
           </div>
+        </div>
+      </main>
 
-          {/* Contact Form */}
+      {/* Contact Section */}
+      <section className="py-20 bg-gradient-to-br from-slate-50 to-blue-50">
+        <div className="container mx-auto px-4">
           <div className="max-w-2xl mx-auto">
             <Card className="p-8 shadow-2xl border-2 border-slate-200">
               <div className="text-center mb-8">
