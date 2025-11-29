@@ -16,7 +16,16 @@ const Header = () => {
             className="flex items-center space-x-3 cursor-pointer"
             onClick={() => navigate('/')}
           >
-            <div className="bg-gradient-to-br from-blue-600 to-blue-700 p-2 rounded-lg shadow-md">
+            <img 
+              src="/optiki_logo.png" 
+              alt="Optiki Logo" 
+              className="h-12 w-auto"
+              onError={(e) => {
+                e.target.style.display = 'none';
+                e.target.nextElementSibling.style.display = 'flex';
+              }}
+            />
+            <div className="bg-gradient-to-br from-blue-600 to-blue-700 p-2 rounded-lg shadow-md" style={{ display: 'none' }}>
               <div className="text-white font-bold text-xl">O</div>
             </div>
             <div>
