@@ -151,97 +151,168 @@ const BusinessCardGenerator = () => {
         </div>
       </main>
 
-      {/* Products Catalog Section */}
-      <section className="py-20 container mx-auto px-4">
-        <div className="text-center mb-16">
-          <Badge className="mb-4 bg-blue-100 text-blue-700">Κατάλογος Προϊόντων</Badge>
-          <h2 className="text-4xl font-bold text-slate-900 mb-4">
-            Τα Προϊόντα μας
-          </h2>
-          <p className="text-xl text-slate-600 max-w-2xl mx-auto">
-            Εξερευνήστε τη μεγάλη γκάμα λύσεων σήμανσης που προσφέρουμε
-          </p>
-        </div>
-
-        {/* Categories Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
-          <Card className="group cursor-pointer overflow-hidden border-2 border-slate-200 hover:border-blue-400 transition-all duration-300 hover:shadow-2xl hover:-translate-y-2">
-            <div className="h-2 bg-gradient-to-r from-blue-500 to-blue-600" />
-            <div className="p-8">
-              <div className="inline-flex p-4 rounded-xl bg-gradient-to-br from-blue-500 to-blue-600 mb-6 group-hover:scale-110 transition-transform duration-300">
-                <MapPin className="h-8 w-8 text-white" />
-              </div>
-              <h3 className="text-2xl font-bold text-slate-900 mb-3">
-                Οδική Σήμανση
-              </h3>
-              <p className="text-slate-600 mb-4 leading-relaxed">
-                Πινακίδες για ασφαλή και οργανωμένη κυκλοφορία
+      {/* Catalog & Contact Section */}
+      <section className="py-20 bg-gradient-to-br from-slate-50 to-blue-50">
+        <div className="container mx-auto px-4">
+          {/* Catalog Actions */}
+          <div className="max-w-4xl mx-auto mb-20">
+            <div className="text-center mb-12">
+              <h2 className="text-4xl font-bold text-slate-900 mb-4">
+                Ο Κατάλογός μας
+              </h2>
+              <p className="text-xl text-slate-600">
+                Εξερευνήστε online ή κατεβάστε τον πλήρη κατάλογο προϊόντων
               </p>
-              <div className="flex items-center justify-between pt-4 border-t border-slate-200">
-                <span className="text-sm text-slate-500">5 προϊόντα</span>
-              </div>
             </div>
-          </Card>
 
-          <Card className="group cursor-pointer overflow-hidden border-2 border-slate-200 hover:border-blue-400 transition-all duration-300 hover:shadow-2xl hover:-translate-y-2">
-            <div className="h-2 bg-gradient-to-r from-purple-500 to-purple-600" />
-            <div className="p-8">
-              <div className="inline-flex p-4 rounded-xl bg-gradient-to-br from-purple-500 to-purple-600 mb-6 group-hover:scale-110 transition-transform duration-300">
-                <Building className="h-8 w-8 text-white" />
-              </div>
-              <h3 className="text-2xl font-bold text-slate-900 mb-3">
-                Κτηριακή Σήμανση
-              </h3>
-              <p className="text-slate-600 mb-4 leading-relaxed">
-                Καθοδήγηση και οργάνωση εντός κτιρίων
-              </p>
-              <div className="flex items-center justify-between pt-4 border-t border-slate-200">
-                <span className="text-sm text-slate-500">4 προϊόντα</span>
-              </div>
+            <div className="grid md:grid-cols-2 gap-8">
+              {/* View Online */}
+              <Card className="group overflow-hidden border-2 border-blue-200 hover:border-blue-400 transition-all duration-300 hover:shadow-2xl">
+                <div className="bg-gradient-to-br from-blue-600 via-blue-700 to-blue-800 p-6">
+                  <div className="flex items-center justify-between mb-4">
+                    <div className="bg-white/20 backdrop-blur-sm p-3 rounded-lg">
+                      <Globe className="h-8 w-8 text-white" />
+                    </div>
+                    <Badge className="bg-white/90 text-blue-800 font-semibold">Online</Badge>
+                  </div>
+                  <h3 className="text-white font-bold text-xl mb-2">Δείτε τον Κατάλογο μας</h3>
+                  <p className="text-blue-100 text-sm">
+                    Περιηγηθείτε στα προϊόντα μας online
+                  </p>
+                </div>
+                <div className="p-6 bg-white">
+                  <Button
+                    onClick={() => window.location.href = '/products'}
+                    className="w-full bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-semibold py-6 text-base shadow-lg transition-all duration-200 hover:shadow-xl group-hover:scale-105"
+                  >
+                    <Globe className="mr-2 h-5 w-5" />
+                    Προβολή Online
+                  </Button>
+                </div>
+              </Card>
+
+              {/* Download PDF */}
+              <Card className="group overflow-hidden border-2 border-green-200 hover:border-green-400 transition-all duration-300 hover:shadow-2xl">
+                <div className="bg-gradient-to-br from-green-500 via-green-600 to-green-700 p-6">
+                  <div className="flex items-center justify-between mb-4">
+                    <div className="bg-white/20 backdrop-blur-sm p-3 rounded-lg">
+                      <Download className="h-8 w-8 text-white" />
+                    </div>
+                    <Badge className="bg-white/90 text-green-800 font-semibold">20.8 MB</Badge>
+                  </div>
+                  <h3 className="text-white font-bold text-xl mb-2">Κατεβάστε τον Κατάλογο</h3>
+                  <p className="text-green-100 text-sm">
+                    Λήψη πλήρους καταλόγου σε PDF
+                  </p>
+                </div>
+                <div className="p-6 bg-white">
+                  <Button
+                    onClick={() => {
+                      const link = document.createElement('a');
+                      link.href = '/ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
+                      link.download = 'ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
+                      document.body.appendChild(link);
+                      link.click();
+                      document.body.removeChild(link);
+                    }}
+                    className="w-full bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white font-semibold py-6 text-base shadow-lg hover:shadow-xl transition-all duration-200 group-hover:scale-105"
+                  >
+                    <Download className="mr-2 h-5 w-5" />
+                    Λήψη PDF
+                  </Button>
+                </div>
+              </Card>
             </div>
-          </Card>
+          </div>
 
-          <Card className="group cursor-pointer overflow-hidden border-2 border-slate-200 hover:border-blue-400 transition-all duration-300 hover:shadow-2xl hover:-translate-y-2">
-            <div className="h-2 bg-gradient-to-r from-green-500 to-green-600" />
-            <div className="p-8">
-              <div className="inline-flex p-4 rounded-xl bg-gradient-to-br from-green-500 to-green-600 mb-6 group-hover:scale-110 transition-transform duration-300">
-                <Package className="h-8 w-8 text-white" />
+          {/* Contact Form */}
+          <div className="max-w-2xl mx-auto">
+            <Card className="p-8 shadow-2xl border-2 border-slate-200">
+              <div className="text-center mb-8">
+                <div className="inline-flex p-4 bg-blue-100 rounded-full mb-4">
+                  <Mail className="h-8 w-8 text-blue-600" />
+                </div>
+                <h2 className="text-3xl font-bold text-slate-900 mb-2">
+                  Επικοινωνήστε μαζί μας
+                </h2>
+                <p className="text-slate-600">
+                  Στείλτε μας το μήνυμά σας και θα επικοινωνήσουμε το συντομότερο
+                </p>
               </div>
-              <h3 className="text-2xl font-bold text-slate-900 mb-3">
-                Ειδικές Κατασκευές
-              </h3>
-              <p className="text-slate-600 mb-4 leading-relaxed">
-                Μοναδικές λύσεις για κάθε ανάγκη
-              </p>
-              <div className="flex items-center justify-between pt-4 border-t border-slate-200">
-                <span className="text-sm text-slate-500">3 προϊόντα</span>
-              </div>
-            </div>
-          </Card>
-        </div>
 
-        {/* CTA for Full Catalog */}
-        <div className="text-center">
-          <Card className="inline-block p-8 bg-gradient-to-br from-slate-900 to-blue-900 text-white border-none shadow-2xl">
-            <h3 className="text-2xl font-bold mb-4">Δείτε Ολόκληρο τον Κατάλογο</h3>
-            <p className="text-blue-100 mb-6 max-w-md">
-              Κατεβάστε τον πλήρη κατάλογο με όλα τα προϊόντα, τεχνικές προδιαγραφές και τιμές
-            </p>
-            <Button
-              onClick={() => {
-                const link = document.createElement('a');
-                link.href = '/ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
-                link.download = 'ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf';
-                document.body.appendChild(link);
-                link.click();
-                document.body.removeChild(link);
-              }}
-              className="bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white px-8 py-6 text-lg shadow-xl hover:shadow-2xl transition-all duration-200 font-semibold"
-            >
-              <Download className="mr-2 h-6 w-6 animate-bounce" />
-              Λήψη PDF Καταλόγου (20.8 MB)
-            </Button>
-          </Card>
+              <form className="space-y-6">
+                <div className="grid md:grid-cols-2 gap-6">
+                  <div>
+                    <label className="block text-sm font-semibold text-slate-700 mb-2">
+                      Ονοματεπώνυμο *
+                    </label>
+                    <input
+                      type="text"
+                      required
+                      className="w-full px-4 py-3 border-2 border-slate-200 rounded-lg focus:border-blue-500 focus:outline-none transition-colors"
+                      placeholder="Το όνομά σας"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-sm font-semibold text-slate-700 mb-2">
+                      Τηλέφωνο
+                    </label>
+                    <input
+                      type="tel"
+                      className="w-full px-4 py-3 border-2 border-slate-200 rounded-lg focus:border-blue-500 focus:outline-none transition-colors"
+                      placeholder="Το τηλέφωνό σας"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label className="block text-sm font-semibold text-slate-700 mb-2">
+                    Email *
+                  </label>
+                  <input
+                    type="email"
+                    required
+                    className="w-full px-4 py-3 border-2 border-slate-200 rounded-lg focus:border-blue-500 focus:outline-none transition-colors"
+                    placeholder="email@example.com"
+                  />
+                </div>
+
+                <div>
+                  <label className="block text-sm font-semibold text-slate-700 mb-2">
+                    Μήνυμα *
+                  </label>
+                  <textarea
+                    required
+                    rows="5"
+                    className="w-full px-4 py-3 border-2 border-slate-200 rounded-lg focus:border-blue-500 focus:outline-none transition-colors resize-none"
+                    placeholder="Πείτε μας πώς μπορούμε να σας βοηθήσουμε..."
+                  ></textarea>
+                </div>
+
+                <Button
+                  type="submit"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    window.location.href = 'mailto:georgiosdrimalas@hotmail.gr';
+                  }}
+                  className="w-full bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-semibold py-4 text-lg shadow-lg hover:shadow-xl transition-all duration-200"
+                >
+                  <Mail className="mr-2 h-5 w-5" />
+                  Αποστολή Μηνύματος
+                </Button>
+
+                <p className="text-center text-sm text-slate-500">
+                  Ή στείλτε μας email στο:{' '}
+                  <a
+                    href="mailto:georgiosdrimalas@hotmail.gr"
+                    className="text-blue-600 hover:text-blue-700 font-semibold"
+                  >
+                    georgiosdrimalas@hotmail.gr
+                  </a>
+                </p>
+              </form>
+            </Card>
+          </div>
         </div>
       </section>
 
