@@ -171,9 +171,9 @@ const BusinessCardGenerator = () => {
                   </div>
                 </div>
               </div>
-            </div>
+              </div>
 
-            <div className="grid md:grid-cols-2 gap-8">
+              <div className="grid md:grid-cols-2 gap-8">
               {/* View Online */}
               <Card className="group overflow-hidden border-2 border-blue-200 hover:border-blue-400 transition-all duration-300 hover:shadow-2xl">
                 <div className="bg-gradient-to-br from-blue-600 via-blue-700 to-blue-800 p-6">
