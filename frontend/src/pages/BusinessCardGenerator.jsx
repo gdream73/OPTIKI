@@ -56,6 +56,16 @@ const BusinessCardGenerator = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-slate-100">
       <Toaster />
+      
+      {/* Intro Animation */}
+      {showIntro && (
+        <IntroAnimation
+          onComplete={() => {
+            setShowIntro(false);
+            sessionStorage.setItem('hasSeenIntro', 'true');
+          }}
+        />
+      )}
 
       {/* Main Content */}
       <main className="container mx-auto px-4 py-12">
