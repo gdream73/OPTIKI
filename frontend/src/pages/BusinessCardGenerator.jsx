@@ -171,22 +171,22 @@ const BusinessCardGenerator = () => {
                 <div className="bg-gradient-to-br from-blue-600 via-blue-700 to-blue-800 p-6">
                   <div className="flex items-center justify-between mb-4">
                     <div className="bg-white/20 backdrop-blur-sm p-3 rounded-lg">
-                      <Globe className="h-8 w-8 text-white" />
+                      <FileText className="h-8 w-8 text-white" />
                     </div>
-                    <Badge className="bg-white/90 text-blue-800 font-semibold">Online</Badge>
+                    <Badge className="bg-white/90 text-blue-800 font-semibold">PDF Online</Badge>
                   </div>
                   <h3 className="text-white font-bold text-xl mb-2">Δείτε τον Κατάλογο μας</h3>
                   <p className="text-blue-100 text-sm">
-                    Περιηγηθείτε στα προϊόντα μας online
+                    Ανοίξτε τον κατάλογο στον browser
                   </p>
                 </div>
                 <div className="p-6 bg-white">
                   <Button
-                    onClick={() => window.location.href = '/products'}
+                    onClick={() => window.open('/ΚΑΤΑΛΟΓΟΣ_OPTIKI_2025.pdf', '_blank')}
                     className="w-full bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-semibold py-6 text-base shadow-lg transition-all duration-200 hover:shadow-xl group-hover:scale-105"
                   >
-                    <Globe className="mr-2 h-5 w-5" />
-                    Προβολή Online
+                    <FileText className="mr-2 h-5 w-5" />
+                    Άνοιγμα PDF
                   </Button>
                 </div>
               </Card>
