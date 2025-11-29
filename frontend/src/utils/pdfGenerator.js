@@ -132,42 +132,26 @@ export const generatePDF = async (companyData) => {
     qrPlaceholder.innerHTML = '';
     qrPlaceholder.appendChild(qrImg);
 
-    // Wait for images to load (increased timeout for logo)
-    console.log('Waiting for images to load...');
-    await new Promise(resolve => setTimeout(resolve, 1500));
+    // Wait for QR code to render
+    console.log('Waiting for content to render...');
+    await new Promise(resolve => setTimeout(resolve, 1000));
 
-    // Convert to canvas with onclone callback to ensure images are loaded
+    // Convert to canvas with simplified configuration
     const canvas = await html2canvas(container, {
       scale: 2,
       useCORS: true,
       allowTaint: true,
       backgroundColor: '#ffffff',
-      logging: true,
+      logging: false,
       onclone: (clonedDoc) => {
-        console.log('Cloned document for rendering');
-        
-        // Find logo container in cloned document
-        const logoContainer = clonedDoc.querySelector('#logo-container');
-        if (logoContainer) {
-          const img = logoContainer.querySelector('img');
-          if (img && img.src) {
-            console.log('Logo image found in cloned doc, src length:', img.src.length);
-            // Force the image to be visible
-            img.style.display = 'block';
-            img.style.opacity = '1';
-          } else {
-            console.log('Logo image not found in cloned doc, using text fallback');
-            // If image failed, ensure text fallback is visible
-            logoContainer.innerHTML = '<div style="color: #2563eb; font-weight: 900; font-size: 38px; font-family: Arial, sans-serif; letter-spacing: -1px;">optiki.eu</div>';
-          }
-        }
+        console.log('Cloned document for PDF rendering');
         
         // Ensure QR code is visible
         const qrContainer = clonedDoc.querySelector('#qr-placeholder');
         if (qrContainer) {
           const qrImg = qrContainer.querySelector('img');
           if (qrImg) {
-            console.log('QR code found in cloned doc');
+            console.log('QR code verified in cloned doc');
             qrImg.style.display = 'block';
           }
         }
