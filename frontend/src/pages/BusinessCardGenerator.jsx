@@ -65,53 +65,47 @@ const BusinessCardGenerator = () => {
       {/* Main Content */}
       <main className="container mx-auto px-4 py-12">
         <div className="max-w-6xl mx-auto">
-          <div className="grid lg:grid-cols-2 gap-8 items-start">
-            {/* Left Side - Preview */}
+          <div className="max-w-4xl mx-auto">
+            {/* Business Card Preview with Actions */}
             <div className="space-y-6">
-              <div>
-                <h2 className="text-xl font-semibold text-slate-900 mb-2">Προεπισκόπηση</h2>
-                <p className="text-slate-600 text-sm mb-6">
-                  Δείτε πώς θα φαίνεται η επαγγελματική σας κάρτα
+              <div className="text-center">
+                <h2 className="text-3xl font-bold text-slate-900 mb-2">Επαγγελματική Κάρτα</h2>
+                <p className="text-slate-600">
+                  Η ψηφιακή σας κάρτα με QR code για τον κατάλογο
                 </p>
               </div>
+              
               <BusinessCardPreview data={companyData} />
-            </div>
-
-            {/* Right Side - Business Card Download */}
-            <div className="space-y-6">
-              <Card className="group overflow-hidden border-2 border-blue-200 hover:border-blue-400 transition-all duration-300 hover:shadow-2xl">
-                <div className="bg-gradient-to-br from-blue-600 via-blue-700 to-blue-800 p-6">
-                  <div className="flex items-center justify-between mb-4">
-                    <div className="bg-white/20 backdrop-blur-sm p-3 rounded-lg">
-                      <FileText className="h-8 w-8 text-white" />
-                    </div>
-                    <Badge className="bg-white/90 text-blue-800 font-semibold">PDF</Badge>
-                  </div>
-                  <h3 className="text-white font-bold text-xl mb-2">Επαγγελματική Κάρτα</h3>
-                  <p className="text-blue-100 text-sm">
-                    Κάρτα με στοιχεία επικοινωνίας και QR code
-                  </p>
-                </div>
-                <div className="p-6 bg-white">
-                  <Button
-                    onClick={handleGeneratePDF}
-                    disabled={isGenerating}
-                    className="w-full bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-semibold py-6 text-base shadow-lg transition-all duration-200 hover:shadow-xl group-hover:scale-105"
-                  >
-                    {isGenerating ? (
-                      <>
-                        <div className="animate-spin rounded-full h-5 w-5 border-2 border-white border-t-transparent mr-3" />
-                        Δημιουργία...
-                      </>
-                    ) : (
-                      <>
-                        <Download className="mr-2 h-5 w-5" />
-                        Λήψη PDF
-                      </>
-                    )}
-                  </Button>
-                </div>
-              </Card>
+              
+              {/* Action Buttons */}
+              <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                <Button
+                  onClick={handleGeneratePDF}
+                  disabled={isGenerating}
+                  className="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-semibold px-8 py-6 text-lg shadow-lg hover:shadow-xl transition-all duration-200"
+                >
+                  {isGenerating ? (
+                    <>
+                      <div className="animate-spin rounded-full h-5 w-5 border-2 border-white border-t-transparent mr-3" />
+                      Δημιουργία PDF...
+                    </>
+                  ) : (
+                    <>
+                      <Download className="mr-2 h-6 w-6" />
+                      Λήψη PDF
+                    </>
+                  )}
+                </Button>
+                
+                <Button
+                  onClick={() => window.print()}
+                  variant="outline"
+                  className="border-2 border-slate-300 text-slate-700 hover:bg-slate-50 font-semibold px-8 py-6 text-lg transition-all duration-200"
+                >
+                  <Printer className="mr-2 h-6 w-6" />
+                  Εκτύπωση
+                </Button>
+              </div>
             </div>
           </div>
         </div>
