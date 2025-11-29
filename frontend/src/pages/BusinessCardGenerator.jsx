@@ -140,8 +140,8 @@ const BusinessCardGenerator = () => {
             </div>
 
             {/* Catalog Section - Moved Higher */}
-            <div className="max-w-4xl mx-auto mb-20">
-            <div className="text-center mb-12">
+            <div className="mb-20">
+              <div className="text-center mb-12">
               <h2 className="text-4xl font-bold text-slate-900 mb-4">
                 Ο Κατάλογός μας
               </h2>
