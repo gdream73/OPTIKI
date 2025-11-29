@@ -13,24 +13,20 @@ const Header = () => {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <div 
-            className="flex items-center space-x-3 cursor-pointer"
+            className="cursor-pointer"
             onClick={() => navigate('/')}
           >
             <img 
               src="/optiki_logo.png" 
               alt="Optiki Logo" 
-              className="h-12 w-auto"
+              className="h-14 w-auto"
               onError={(e) => {
                 e.target.style.display = 'none';
                 e.target.nextElementSibling.style.display = 'flex';
               }}
             />
             <div className="bg-gradient-to-br from-blue-600 to-blue-700 p-2 rounded-lg shadow-md" style={{ display: 'none' }}>
-              <div className="text-white font-bold text-xl">O</div>
-            </div>
-            <div>
-              <h1 className="text-xl font-bold text-slate-900">Optiki.eu</h1>
-              <p className="text-xs text-slate-600">Πληροφοριακές Πινακίδες</p>
+              <div className="text-white font-bold text-xl">Optiki</div>
             </div>
           </div>
 
