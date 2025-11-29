@@ -53,6 +53,35 @@ const BusinessCardGenerator = () => {
     }
   };
 
+  const handleDownloadQR = () => {
+    // Get QR code canvas
+    const canvas = document.querySelector('canvas');
+    if (canvas) {
+      // Convert to image
+      const url = canvas.toDataURL('image/png');
+      const link = document.createElement('a');
+      link.download = 'Optiki_QR_Code.png';
+      link.href = url;
+      link.click();
+      
+      toast({
+        title: 'Επιτυχία!',
+        description: 'Το QR code κατέβηκε επιτυχώς',
+      });
+    }
+  };
+
+  const handleEmailQR = () => {
+    const canvas = document.querySelector('canvas');
+    if (canvas) {
+      const qrDataUrl = canvas.toDataURL('image/png');
+      const subject = 'QR Code - Optiki.eu';
+      const body = `Σκανάρετε το QR code για να δείτε την ψηφιακή μας κάρτα!\n\nOptiki.eu - Εφαρμογές Πληροφοριακών Πινακίδων\n\n${companyData.qrCodeUrl}`;
+      
+      window.location.href = `mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    }
+  };
+
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-slate-100">
       <Toaster />
