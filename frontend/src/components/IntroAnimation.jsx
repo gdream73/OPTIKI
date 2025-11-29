@@ -1,0 +1,139 @@
+import React, { useEffect, useState } from 'react';
+
+const IntroAnimation = ({ onComplete }) => {
+  const [phase, setPhase] = useState('logo'); // logo, text, fadeout
+
+  useEffect(() => {
+    // Logo animation phase
+    const logoTimer = setTimeout(() => {
+      setPhase('text');
+    }, 1500);
+
+    // Text animation phase
+    const textTimer = setTimeout(() => {
+      setPhase('fadeout');
+    }, 3000);
+
+    // Complete animation
+    const completeTimer = setTimeout(() => {
+      onComplete();
+    }, 3800);
+
+    return () => {
+      clearTimeout(logoTimer);
+      clearTimeout(textTimer);
+      clearTimeout(completeTimer);
+    };
+  }, [onComplete]);
+
+  return (
+    <div
+      className={`fixed inset-0 z-50 flex items-center justify-center transition-opacity duration-700 ${
+        phase === 'fadeout' ? 'opacity-0' : 'opacity-100'
+      }`}
+      style={{
+        background: 'linear-gradient(135deg, #1e40af 0%, #2563eb 50%, #3b82f6 100%)',
+      }}
+    >
+      {/* Animated background circles */}
+      <div className="absolute inset-0 overflow-hidden">
+        <div className="absolute top-0 right-0 w-96 h-96 bg-white/5 rounded-full animate-pulse-slow -mr-48 -mt-48" />
+        <div className="absolute bottom-0 left-0 w-80 h-80 bg-white/5 rounded-full animate-pulse-slower -ml-40 -mb-40" />
+        <div className="absolute top-1/2 left-1/2 w-64 h-64 bg-white/5 rounded-full animate-pulse -translate-x-1/2 -translate-y-1/2" />
+      </div>
+
+      {/* Main content */}
+      <div className="relative z-10 text-center">
+        {/* Logo animation */}
+        <div
+          className={`mb-8 transform transition-all duration-1000 ${
+            phase === 'logo' ? 'scale-0 rotate-180 opacity-0' : 'scale-100 rotate-0 opacity-100'
+          }`}
+        >
+          <div className="bg-white rounded-3xl p-8 shadow-2xl inline-block">
+            <img
+              src="/optiki_logo.png"
+              alt="Optiki Logo"
+              className="h-24 w-auto"
+              onError={(e) => {
+                e.target.style.display = 'none';
+                e.target.nextElementSibling.style.display = 'block';
+              }}
+            />
+            <div style={{ display: 'none' }} className="text-blue-600 font-black text-6xl">
+              optiki
+            </div>
+          </div>
+        </div>
+
+        {/* Text animations */}
+        <div className="space-y-4">
+          {/* Company name */}
+          <div
+            className={`transform transition-all duration-700 delay-300 ${
+              phase === 'logo' ? 'translate-y-10 opacity-0' : 'translate-y-0 opacity-100'
+            }`}
+          >
+            <h1 className="text-6xl font-black text-white mb-2 tracking-tight">
+              Optiki.eu
+            </h1>
+          </div>
+
+          {/* Description */}
+          <div
+            className={`transform transition-all duration-700 delay-500 ${
+              phase === 'logo' ? 'translate-y-10 opacity-0' : 'translate-y-0 opacity-100'
+            }`}
+          >
+            <p className="text-2xl text-blue-100 font-medium tracking-wide">
+              Εφαρμογές Πληροφοριακών Πινακίδων
+            </p>
+          </div>
+
+          {/* Decorative line */}
+          <div
+            className={`transform transition-all duration-700 delay-700 ${
+              phase === 'logo' ? 'scale-x-0 opacity-0' : 'scale-x-100 opacity-100'
+            }`}
+          >
+            <div className="h-1 w-32 bg-gradient-to-r from-transparent via-white to-transparent mx-auto rounded-full" />
+          </div>
+
+          {/* Tagline */}
+          <div
+            className={`transform transition-all duration-700 delay-900 ${
+              phase === 'logo' ? 'translate-y-10 opacity-0' : 'translate-y-0 opacity-100'
+            }`}
+          >
+            <p className="text-lg text-blue-200 font-light italic">
+              Μελέτη • Σχεδιασμός • Κατασκευή
+            </p>
+          </div>
+        </div>
+
+        {/* Loading dots */}
+        <div
+          className={`mt-12 flex justify-center space-x-2 transition-opacity duration-500 ${
+            phase === 'fadeout' ? 'opacity-0' : 'opacity-100'
+          }`}
+        >
+          <div className="w-3 h-3 bg-white rounded-full animate-bounce" style={{ animationDelay: '0ms' }} />
+          <div className="w-3 h-3 bg-white rounded-full animate-bounce" style={{ animationDelay: '150ms' }} />
+          <div className="w-3 h-3 bg-white rounded-full animate-bounce" style={{ animationDelay: '300ms' }} />
+        </div>
+      </div>
+
+      {/* Shine effect */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <div className="absolute top-0 left-0 w-full h-full">
+          <div
+            className="absolute top-0 left-0 w-1/3 h-full bg-gradient-to-r from-transparent via-white/10 to-transparent transform -skew-x-12 animate-shine"
+            style={{ animation: 'shine 3s ease-in-out infinite' }}
+          />
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default IntroAnimation;
