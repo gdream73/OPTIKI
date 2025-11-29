@@ -105,33 +105,56 @@ const BusinessCardGenerator = () => {
               <BusinessCardPreview data={companyData} />
               
               {/* Action Buttons */}
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button
-                  onClick={handleGeneratePDF}
-                  disabled={isGenerating}
-                  className="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-semibold px-8 py-6 text-lg shadow-lg hover:shadow-xl transition-all duration-200"
-                >
-                  {isGenerating ? (
-                    <>
-                      <div className="animate-spin rounded-full h-5 w-5 border-2 border-white border-t-transparent mr-3" />
-                      Δημιουργία PDF...
-                    </>
-                  ) : (
-                    <>
-                      <Download className="mr-2 h-6 w-6" />
-                      Λήψη PDF
-                    </>
-                  )}
-                </Button>
-                
-                <Button
-                  onClick={() => window.print()}
-                  variant="outline"
-                  className="border-2 border-slate-300 text-slate-700 hover:bg-slate-50 font-semibold px-8 py-6 text-lg transition-all duration-200"
-                >
-                  <Printer className="mr-2 h-6 w-6" />
-                  Εκτύπωση
-                </Button>
+              <div className="space-y-4">
+                <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                  <Button
+                    onClick={handleGeneratePDF}
+                    disabled={isGenerating}
+                    className="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-semibold px-8 py-6 text-lg shadow-lg hover:shadow-xl transition-all duration-200"
+                  >
+                    {isGenerating ? (
+                      <>
+                        <div className="animate-spin rounded-full h-5 w-5 border-2 border-white border-t-transparent mr-3" />
+                        Δημιουργία PDF...
+                      </>
+                    ) : (
+                      <>
+                        <Download className="mr-2 h-6 w-6" />
+                        Λήψη PDF
+                      </>
+                    )}
+                  </Button>
+                  
+                  <Button
+                    onClick={() => window.print()}
+                    variant="outline"
+                    className="border-2 border-slate-300 text-slate-700 hover:bg-slate-50 font-semibold px-8 py-6 text-lg transition-all duration-200"
+                  >
+                    <Printer className="mr-2 h-6 w-6" />
+                    Εκτύπωση
+                  </Button>
+                </div>
+
+                {/* QR Code Actions */}
+                <div className="flex flex-col sm:flex-row gap-3 justify-center">
+                  <Button
+                    onClick={handleDownloadQR}
+                    variant="outline"
+                    className="border-2 border-green-300 text-green-700 hover:bg-green-50 font-semibold px-6 py-3 text-base transition-all duration-200"
+                  >
+                    <Download className="mr-2 h-5 w-5" />
+                    Κατέβασμα QR Code
+                  </Button>
+                  
+                  <Button
+                    onClick={handleEmailQR}
+                    variant="outline"
+                    className="border-2 border-purple-300 text-purple-700 hover:bg-purple-50 font-semibold px-6 py-3 text-base transition-all duration-200"
+                  >
+                    <Mail className="mr-2 h-5 w-5" />
+                    Αποστολή QR με Email
+                  </Button>
+                </div>
               </div>
             </div>
           </div>
