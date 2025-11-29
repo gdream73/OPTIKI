@@ -118,9 +118,31 @@ const BusinessCardGenerator = () => {
               <h2 className="text-4xl font-bold text-slate-900 mb-4">
                 Ο Κατάλογός μας
               </h2>
-              <p className="text-xl text-slate-600">
+              <p className="text-xl text-slate-600 mb-6">
                 Εξερευνήστε online ή κατεβάστε τον πλήρη κατάλογο προϊόντων
               </p>
+              
+              {/* Eco-friendly Message */}
+              <div className="max-w-3xl mx-auto bg-gradient-to-r from-green-50 via-emerald-50 to-green-50 border-2 border-green-200 rounded-xl p-6 shadow-lg">
+                <div className="flex items-center justify-center gap-4 mb-3">
+                  <div className="bg-green-500 rounded-full p-3 shadow-lg">
+                    <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7" />
+                    </svg>
+                  </div>
+                  <h3 className="text-2xl font-bold text-green-800">🌱 Οικολογική Επιλογή</h3>
+                </div>
+                <p className="text-green-900 text-base leading-relaxed font-medium">
+                  Ο κατάλογος διατίθεται <span className="font-bold">μόνο σε ηλεκτρονική μορφή</span>. 
+                  Το κόστος εκτύπωσης διατέθηκε σε <span className="font-bold text-green-700">φιλανθρωπικό σκοπό</span>, 
+                  προστατεύοντας συγχρόνως και το <span className="font-bold text-green-700">περιβάλλον</span>.
+                </p>
+                <div className="mt-4 flex items-center justify-center gap-3 text-green-700">
+                  <span className="text-2xl">🌍</span>
+                  <span className="text-sm font-semibold">Μαζί για έναν καλύτερο κόσμο</span>
+                  <span className="text-2xl">💚</span>
+                </div>
+              </div>
             </div>
 
             <div className="grid md:grid-cols-2 gap-8">
