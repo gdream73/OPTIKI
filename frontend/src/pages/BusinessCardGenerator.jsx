@@ -230,6 +230,7 @@ const BusinessCardGenerator = () => {
                   </Button>
                 </div>
               </Card>
+              </div>
             </div>
           </div>
         </div>
