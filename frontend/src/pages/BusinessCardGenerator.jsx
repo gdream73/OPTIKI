@@ -122,25 +122,27 @@ const BusinessCardGenerator = () => {
                 Εξερευνήστε online ή κατεβάστε τον πλήρη κατάλογο προϊόντων
               </p>
               
-              {/* Eco-friendly Message */}
-              <div className="max-w-3xl mx-auto bg-gradient-to-r from-green-50 via-emerald-50 to-green-50 border-2 border-green-200 rounded-xl p-6 shadow-lg">
-                <div className="flex items-center justify-center gap-4 mb-3">
-                  <div className="bg-green-500 rounded-full p-3 shadow-lg">
-                    <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7" />
-                    </svg>
+              {/* Eco-friendly Message - Elegant Version */}
+              <div className="max-w-3xl mx-auto bg-white border border-slate-200 rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow duration-300">
+                <div className="flex items-start gap-5">
+                  <div className="flex-shrink-0 mt-1">
+                    <div className="w-12 h-12 rounded-full bg-emerald-100 flex items-center justify-center">
+                      <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 text-emerald-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                      </svg>
+                    </div>
                   </div>
-                  <h3 className="text-2xl font-bold text-green-800">🌱 Οικολογική Επιλογή</h3>
-                </div>
-                <p className="text-green-900 text-base leading-relaxed font-medium">
-                  Ο κατάλογος διατίθεται <span className="font-bold">μόνο σε ηλεκτρονική μορφή</span>. 
-                  Το κόστος εκτύπωσης διατέθηκε σε <span className="font-bold text-green-700">φιλανθρωπικό σκοπό</span>, 
-                  προστατεύοντας συγχρόνως και το <span className="font-bold text-green-700">περιβάλλον</span>.
-                </p>
-                <div className="mt-4 flex items-center justify-center gap-3 text-green-700">
-                  <span className="text-2xl">🌍</span>
-                  <span className="text-sm font-semibold">Μαζί για έναν καλύτερο κόσμο</span>
-                  <span className="text-2xl">💚</span>
+                  <div className="flex-1">
+                    <p className="text-slate-700 text-base leading-relaxed">
+                      Ο κατάλογος διατίθεται <span className="font-semibold text-slate-900">μόνο σε ηλεκτρονική μορφή</span>. 
+                      Το κόστος εκτύπωσης διατέθηκε σε φιλανθρωπικό σκοπό, 
+                      προστατεύοντας συγχρόνως και το περιβάλλον.
+                    </p>
+                    <div className="mt-4 inline-flex items-center gap-2 px-3 py-1.5 bg-emerald-50 rounded-full">
+                      <span className="text-sm text-emerald-700 font-medium">Μαζί για έναν καλύτερο κόσμο</span>
+                      <span className="text-emerald-600">🌿</span>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
