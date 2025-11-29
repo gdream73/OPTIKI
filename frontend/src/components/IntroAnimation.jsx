@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 
 const IntroAnimation = ({ onComplete }) => {
   const [phase, setPhase] = useState('logo'); // logo, text, fadeout
+  const [imageLoaded, setImageLoaded] = useState(false);
 
   useEffect(() => {
     // Logo animation phase
@@ -12,12 +13,12 @@ const IntroAnimation = ({ onComplete }) => {
     // Text animation phase
     const textTimer = setTimeout(() => {
       setPhase('fadeout');
-    }, 3000);
+    }, 3500);
 
     // Complete animation
     const completeTimer = setTimeout(() => {
       onComplete();
-    }, 3800);
+    }, 4300);
 
     return () => {
       clearTimeout(logoTimer);
