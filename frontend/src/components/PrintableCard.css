@@ -148,6 +148,7 @@
   display: none; /* Hidden on screen, shown only when printing */
   width: 210mm;
   height: 297mm;
+  max-height: 297mm;
   position: relative;
   overflow: hidden;
   background: white;
@@ -157,7 +158,8 @@
 @media print {
   .printable-card {
     display: block !important;
-    overflow: visible !important;
+    overflow: hidden !important;
+    max-height: 297mm !important;
   }
 }
 
