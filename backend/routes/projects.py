@@ -1,7 +1,6 @@
 from fastapi import APIRouter, HTTPException, Depends, UploadFile, File
 from typing import List, Optional
 from models import Project, ProjectCreate, ProjectUpdate
-from motor.motor_asyncio import AsyncIOMotorClient
 import os
 from datetime import datetime, timezone
 import base64
@@ -9,10 +8,10 @@ import uuid
 
 router = APIRouter(prefix="/projects", tags=["projects"])
 
-# MongoDB connection
-mongo_url = os.environ['MONGO_URL']
-client = AsyncIOMotorClient(mongo_url)
-db = client[os.environ['DB_NAME']]
+# DB will be injected from server.py
+def get_db():
+    from server import db
+    return db
 
 # Get all projects (public)
 @router.get("/", response_model=List[Project])
