@@ -45,37 +45,30 @@ input[type='number'] {
   -moz-appearance: textfield;
 }
 
-/* Simple Print styles - just print the business card */
+/* Dynamic Print Card */
 @media print {
-  /* Hide everything except business card */
   body * {
-    visibility: hidden;
+    visibility: hidden !important;
   }
   
-  #business-card,
-  #business-card * {
-    visibility: visible;
+  #simple-print-card,
+  #simple-print-card * {
+    visibility: visible !important;
   }
   
-  #business-card {
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%, -50%);
-    box-shadow: none !important;
-    page-break-inside: avoid;
-  }
-  
-  /* Hide buttons and header */
-  button,
-  header,
-  nav {
-    display: none !important;
+  #simple-print-card {
+    display: block !important;
+    position: fixed !important;
+    left: 0 !important;
+    top: 0 !important;
+    margin: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
   }
   
   @page {
     size: A4;
-    margin: 20mm;
+    margin: 0;
   }
 }
 
