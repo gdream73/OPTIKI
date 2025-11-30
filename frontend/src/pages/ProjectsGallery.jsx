@@ -69,7 +69,7 @@ const ProjectsGallery = () => {
               <h1 className="text-4xl font-bold text-slate-900">Τα Έργα μας</h1>
               <p className="text-slate-600 mt-2">Εξερευνήστε το portfolio μας</p>
             </div>
-            <Button onClick={() => window.location.href = '/'} variant="outline">
+            <Button onClick={() => navigate('/')} variant="outline">
               ← Επιστροφή
             </Button>
           </div>
