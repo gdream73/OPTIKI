@@ -18,18 +18,18 @@ const SimplePrintCard = ({ data }) => {
       {/* Logo */}
       <div style={{
         textAlign: 'center',
-        marginBottom: '40px'
+        marginBottom: '25px'
       }}>
         <div style={{
           background: 'white',
           display: 'inline-block',
-          padding: '20px 35px',
-          borderRadius: '15px',
-          boxShadow: '0 10px 30px rgba(0,0,0,0.2)'
+          padding: '15px 30px',
+          borderRadius: '12px',
+          boxShadow: '0 8px 20px rgba(0,0,0,0.2)'
         }}>
           <div style={{
             color: '#1e40af',
-            fontSize: '48px',
+            fontSize: '36px',
             fontWeight: '900',
             fontFamily: 'Georgia, serif'
           }}>
@@ -38,8 +38,8 @@ const SimplePrintCard = ({ data }) => {
         </div>
         <div style={{
           color: 'white',
-          fontSize: '22px',
-          marginTop: '15px',
+          fontSize: '18px',
+          marginTop: '12px',
           fontWeight: '600'
         }}>
           {data.description}
