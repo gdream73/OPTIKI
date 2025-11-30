@@ -90,10 +90,6 @@ const BusinessCardGenerator = () => {
   const handlePrintToPDF = async () => {
     setIsGenerating(true);
     try {
-      // Import html2canvas and jsPDF dynamically
-      const html2canvas = (await import('html2canvas')).default;
-      const { jsPDF } = await import('jspdf');
-      
       // Get the print card element
       const printCard = document.getElementById('simple-print-card');
       if (!printCard) {
