@@ -36,18 +36,6 @@ const webpackConfig = {
     },
     configure: (webpackConfig) => {
 
-      // Fix for html2canvas and jsPDF in production builds
-      webpackConfig.resolve = {
-        ...webpackConfig.resolve,
-        fallback: {
-          ...webpackConfig.resolve.fallback,
-          "canvas": false,
-          "fs": false,
-          "path": false,
-          "stream": false,
-        },
-      };
-
       // Disable hot reload completely if environment variable is set
       if (config.disableHotReload) {
         // Remove hot reload related plugins
