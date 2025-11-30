@@ -13,6 +13,7 @@ import IntroAnimation from '../components/IntroAnimation';
 
 const BusinessCardGenerator = () => {
   const { toast } = useToast();
+  const navigate = useNavigate();
   const [isGenerating, setIsGenerating] = useState(false);
   const [showIntro, setShowIntro] = useState(true);
 
