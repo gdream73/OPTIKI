@@ -27,6 +27,7 @@ async def get_projects(category: Optional[str] = None):
 # Get single project (public)
 @router.get("/{project_id}", response_model=Project)
 async def get_project(project_id: str):
+    db = get_db()
     project = await db.projects.find_one({"id": project_id}, {"_id": 0})
     if not project:
         raise HTTPException(status_code=404, detail="Project not found")
@@ -35,6 +36,7 @@ async def get_project(project_id: str):
 # Get categories (public)
 @router.get("/categories/list")
 async def get_categories():
+    db = get_db()
     projects = await db.projects.find({}, {"_id": 0, "category": 1}).to_list(1000)
     categories = list(set([p["category"] for p in projects if "category" in p]))
     return {"categories": sorted(categories)}
@@ -42,6 +44,7 @@ async def get_categories():
 # Create project (admin only - will add auth later)
 @router.post("/", response_model=Project)
 async def create_project(project_data: ProjectCreate):
+    db = get_db()
     project_dict = project_data.model_dump()
     project = Project(**project_dict)
     
@@ -54,6 +57,7 @@ async def create_project(project_data: ProjectCreate):
 # Update project (admin only)
 @router.put("/{project_id}", response_model=Project)
 async def update_project(project_id: str, project_data: ProjectUpdate):
+    db = get_db()
     update_data = {k: v for k, v in project_data.model_dump().items() if v is not None}
     
     if not update_data:
@@ -73,6 +77,7 @@ async def update_project(project_id: str, project_data: ProjectUpdate):
 # Delete project (admin only)
 @router.delete("/{project_id}")
 async def delete_project(project_id: str):
+    db = get_db()
     result = await db.projects.delete_one({"id": project_id})
     
     if result.deleted_count == 0:
