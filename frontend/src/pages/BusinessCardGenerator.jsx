@@ -102,12 +102,24 @@ const BusinessCardGenerator = () => {
       printCard.style.display = 'block';
       printCard.style.position = 'relative';
       
-      // Wait for all images and QR code to load
+      // Convert QR code canvas to image to ensure it's captured properly
+      const qrCanvas = printCard.querySelector('canvas');
+      if (qrCanvas) {
+        const qrDataUrl = qrCanvas.toDataURL('image/png');
+        const qrImg = document.createElement('img');
+        qrImg.src = qrDataUrl;
+        qrImg.style.width = qrCanvas.style.width || '120px';
+        qrImg.style.height = qrCanvas.style.height || '120px';
+        qrImg.className = 'qr-replacement';
+        
+        // Replace canvas with image
+        qrCanvas.style.display = 'none';
+        qrCanvas.parentNode.appendChild(qrImg);
+      }
+      
+      // Wait for all images to load
       const waitForImages = (element) => {
         const images = element.querySelectorAll('img');
-        const canvases = element.querySelectorAll('canvas');
-        const allElements = [...images, ...canvases];
-        
         const promises = Array.from(images).map(img => {
           if (img.complete) return Promise.resolve();
           return new Promise(resolve => {
@@ -115,26 +127,34 @@ const BusinessCardGenerator = () => {
             img.onerror = resolve;
           });
         });
-        
         return Promise.all(promises);
       };
       
       // Wait for all content to be ready
       await waitForImages(printCard);
       
-      // Additional wait for React rendering and QR code generation
-      await new Promise(resolve => setTimeout(resolve, 1000));
+      // Additional wait for rendering
+      await new Promise(resolve => setTimeout(resolve, 1500));
       
       // Convert to canvas with higher scale for better quality
       const canvas = await html2canvas(printCard, {
         scale: 3,
         useCORS: true,
-        allowTaint: true,
+        allowTaint: false,
         backgroundColor: '#ffffff',
         logging: false,
-        width: 794,  // A4 width in pixels at 96 DPI
-        height: 1123  // A4 height in pixels
+        width: 794,
+        height: 1123
       });
+      
+      // Clean up - remove replacement image and show canvas again
+      const qrReplacement = printCard.querySelector('.qr-replacement');
+      if (qrReplacement) {
+        qrReplacement.remove();
+      }
+      if (qrCanvas) {
+        qrCanvas.style.display = '';
+      }
       
       // Hide it again
       printCard.style.display = 'none';
