@@ -5,7 +5,6 @@ import { Card } from '../components/ui/card';
 import { Badge } from '../components/ui/badge';
 import { Download, FileText, Globe, Mail, Printer } from 'lucide-react';
 import BusinessCardPreview from '../components/BusinessCardPreview';
-import PrintableCard from '../components/PrintableCard';
 import { generatePDF } from '../utils/pdfGenerator';
 import { useToast } from '../hooks/use-toast';
 import { Toaster } from '../components/ui/toaster';
