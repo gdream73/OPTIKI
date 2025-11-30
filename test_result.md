@@ -109,7 +109,7 @@ frontend:
     implemented: true
     working: false
     file: "/app/frontend/src/pages/BusinessCardGenerator.jsx"
-    stuck_count: 1
+    stuck_count: 2
     priority: "high"
     needs_retesting: false
     status_history:
@@ -125,6 +125,9 @@ frontend:
       - working: false
         agent: "testing"
         comment: "⚠️ COMPREHENSIVE E2E TESTING REVEALS PDF ISSUES: While print button is found and clickable, testing shows: 1) Loading state 'Δημιουργία PDF...' not detected immediately after click, 2) Toast notification not found after PDF generation attempt, 3) PDF download timeout issues persist (30s timeout exceeded), 4) Button returns to normal state but success indicators missing. The handlePrintToPDF function may be executing but user feedback mechanisms (loading state, toast) are not working reliably. This affects user experience even if PDF generation works in background."
+      - working: false
+        agent: "testing"
+        comment: "❌ CRITICAL ROOT CAUSE IDENTIFIED: PDF download functionality completely broken due to dynamic import failures. Comprehensive testing reveals: 1) ✅ All PDF elements present (SimplePrintCard with logo and QR code), 2) ✅ Print button clickable and responsive, 3) ❌ CRITICAL: Dynamic imports fail with 'Failed to resolve module specifier' errors for both html2canvas and jsPDF libraries, 4) ❌ No loading state or toast notifications appear because function fails immediately on import, 5) ❌ PDF generation never starts due to import failures. The handlePrintToPDF function uses dynamic imports (await import('html2canvas')) which don't work in production React builds. Libraries are installed but need to be imported at component level, not dynamically. This is a code architecture issue requiring main agent to fix import statements."
 
   - task: "SPA Routing and Refresh Functionality"
     implemented: true
