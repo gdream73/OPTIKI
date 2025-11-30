@@ -16,6 +16,7 @@ def get_db():
 # Get all projects (public)
 @router.get("/", response_model=List[Project])
 async def get_projects(category: Optional[str] = None):
+    db = get_db()
     query = {}
     if category:
         query["category"] = category
