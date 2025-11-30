@@ -9,11 +9,13 @@ from pydantic import BaseModel, Field, ConfigDict
 from typing import List
 import uuid
 from datetime import datetime, timezone
-from routes import projects, auth
 
-
+# Load environment variables FIRST before importing routes
 ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / '.env')
+
+# Now import routes after env vars are loaded
+from routes import projects, auth
 
 # MongoDB connection
 mongo_url = os.environ['MONGO_URL']
