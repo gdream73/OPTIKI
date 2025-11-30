@@ -66,7 +66,7 @@ const AdminPanel = () => {
 
   const fetchProjects = async () => {
     try {
-      const response = await fetch(`${API_URL}/api/projects`);
+      const response = await fetch(`${API_URL}/api/projects/`);
       const data = await response.json();
       setProjects(data);
     } catch (error) {
