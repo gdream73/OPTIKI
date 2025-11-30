@@ -18,26 +18,41 @@
     top: 0 !important;
     width: 210mm !important;
     height: 297mm !important;
+    max-height: 297mm !important;
     page-break-after: avoid !important;
     page-break-before: avoid !important;
     page-break-inside: avoid !important;
     margin: 0 !important;
+    overflow: hidden !important;
   }
   
-  /* Force single page */
+  /* Force single page - STRICT */
   @page {
     size: A4 portrait;
+    margin: 0;
+  }
+  
+  @page :first {
     margin: 0;
   }
   
   body {
     margin: 0 !important;
     padding: 0 !important;
+    max-height: 297mm !important;
+    overflow: hidden !important;
   }
   
   html, body {
     height: 297mm !important;
+    max-height: 297mm !important;
     overflow: hidden !important;
+  }
+  
+  /* Hide any overflow that would create second page */
+  * {
+    page-break-after: avoid !important;
+    page-break-before: avoid !important;
   }
   
   /* Force background colors and gradients to print */
