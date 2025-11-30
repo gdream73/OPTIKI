@@ -6,6 +6,7 @@ import { Badge } from '../components/ui/badge';
 import { X } from 'lucide-react';
 
 const ProjectsGallery = () => {
+  const navigate = useNavigate();
   const [projects, setProjects] = useState([]);
   const [categories, setCategories] = useState([]);
   const [selectedCategory, setSelectedCategory] = useState('all');
