@@ -10,6 +10,7 @@ import { useToast } from '../hooks/use-toast';
 import { Toaster } from '../components/ui/toaster';
 
 const AdminPanel = () => {
+  const navigate = useNavigate();
   const [isLoggedIn, setIsLoggedIn] = useState(false);
   const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
