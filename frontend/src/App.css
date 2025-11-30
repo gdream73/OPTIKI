@@ -45,7 +45,7 @@ input[type='number'] {
   -moz-appearance: textfield;
 }
 
-/* Dynamic Print Card */
+/* Dynamic Print Card - STRICT 1 PAGE */
 @media print {
   body * {
     visibility: hidden !important;
@@ -62,13 +62,23 @@ input[type='number'] {
     left: 0 !important;
     top: 0 !important;
     margin: 0 !important;
+    max-height: 297mm !important;
+    overflow: hidden !important;
+    page-break-after: avoid !important;
+    page-break-inside: avoid !important;
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
+    color-adjust: exact !important;
   }
   
   @page {
-    size: A4;
+    size: A4 portrait;
     margin: 0;
+  }
+  
+  html, body {
+    height: 297mm !important;
+    overflow: hidden !important;
   }
 }
 
