@@ -210,9 +210,14 @@ metadata:
   test_sequence: 2
 
 test_plan:
-  current_focus: []
-  stuck_tasks: []
-  test_all: false
+  current_focus:
+    - "Projects Gallery Navigation and Display"
+    - "PDF Download Functionality"
+    - "Admin Panel Access and Authentication"
+  stuck_tasks:
+    - "Projects Gallery Navigation and Display"
+    - "Admin Panel Access and Authentication"
+  test_all: true
   test_priority: "high_first"
 
 agent_communication:
