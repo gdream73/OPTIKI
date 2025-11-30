@@ -216,7 +216,7 @@ const AdminPanel = () => {
           <div className="flex items-center justify-between">
             <h1 className="text-3xl font-bold text-slate-900">Admin Panel - Διαχείριση Έργων</h1>
             <div className="flex gap-3">
-              <Button onClick={() => window.location.href = '/'} variant="outline">
+              <Button onClick={() => navigate('/')} variant="outline">
                 Προβολή Site
               </Button>
               <Button onClick={handleLogout} variant="destructive">
