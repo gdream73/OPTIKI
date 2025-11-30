@@ -71,8 +71,8 @@ async def get_status_checks():
 app.include_router(api_router)
 
 # Include project routes
-api_router.include_router(projects.router)
-api_router.include_router(auth.router)
+api_router.include_router(projects.router, prefix="/projects")
+api_router.include_router(auth.router, prefix="/auth")
 
 app.add_middleware(
     CORSMiddleware,
