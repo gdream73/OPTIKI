@@ -27,14 +27,15 @@ const SimplePrintCard = ({ data }) => {
           borderRadius: '12px',
           boxShadow: '0 8px 20px rgba(0,0,0,0.2)'
         }}>
-          <div style={{
-            color: '#1e40af',
-            fontSize: '36px',
-            fontWeight: '900',
-            fontFamily: 'Georgia, serif'
-          }}>
-            optiki.eu
-          </div>
+          <img 
+            src="/optiki_logo.png" 
+            alt="Optiki Logo" 
+            style={{
+              width: '200px',
+              height: 'auto',
+              display: 'block'
+            }}
+          />
         </div>
         <div style={{
           color: 'white',
