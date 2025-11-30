@@ -87,103 +87,8 @@ const BusinessCardGenerator = () => {
     }
   };
 
-  const handlePrintToPDF = async () => {
-    setIsGenerating(true);
-    try {
-      // Get the print card element
-      const printCard = document.getElementById('simple-print-card');
-      if (!printCard) {
-        throw new Error('Print card not found');
-      }
-      
-      // Make it visible temporarily
-      printCard.style.display = 'block';
-      printCard.style.position = 'relative';
-      
-      // Convert QR code canvas to image to ensure it's captured properly
-      const qrCanvas = printCard.querySelector('canvas');
-      if (qrCanvas) {
-        const qrDataUrl = qrCanvas.toDataURL('image/png');
-        const qrImg = document.createElement('img');
-        qrImg.src = qrDataUrl;
-        qrImg.style.width = qrCanvas.style.width || '120px';
-        qrImg.style.height = qrCanvas.style.height || '120px';
-        qrImg.className = 'qr-replacement';
-        
-        // Replace canvas with image
-        qrCanvas.style.display = 'none';
-        qrCanvas.parentNode.appendChild(qrImg);
-      }
-      
-      // Wait for all images to load
-      const waitForImages = (element) => {
-        const images = element.querySelectorAll('img');
-        const promises = Array.from(images).map(img => {
-          if (img.complete) return Promise.resolve();
-          return new Promise(resolve => {
-            img.onload = resolve;
-            img.onerror = resolve;
-          });
-        });
-        return Promise.all(promises);
-      };
-      
-      // Wait for all content to be ready
-      await waitForImages(printCard);
-      
-      // Additional wait for rendering
-      await new Promise(resolve => setTimeout(resolve, 1500));
-      
-      // Convert to canvas with higher scale for better quality
-      const canvas = await html2canvas(printCard, {
-        scale: 3,
-        useCORS: true,
-        allowTaint: false,
-        backgroundColor: '#ffffff',
-        logging: false,
-        width: 794,
-        height: 1123
-      });
-      
-      // Clean up - remove replacement image and show canvas again
-      const qrReplacement = printCard.querySelector('.qr-replacement');
-      if (qrReplacement) {
-        qrReplacement.remove();
-      }
-      if (qrCanvas) {
-        qrCanvas.style.display = '';
-      }
-      
-      // Hide it again
-      printCard.style.display = 'none';
-      
-      // Create PDF
-      const pdf = new jsPDF({
-        orientation: 'portrait',
-        unit: 'mm',
-        format: 'a4'
-      });
-      
-      const imgData = canvas.toDataURL('image/png');
-      pdf.addImage(imgData, 'PNG', 0, 0, 210, 297);
-      
-      // Download
-      pdf.save('Optiki_Business_Card.pdf');
-      
-      toast({
-        title: 'Επιτυχία!',
-        description: 'Η κάρτα κατέβηκε ως PDF',
-      });
-    } catch (error) {
-      console.error('Error generating PDF:', error);
-      toast({
-        title: 'Σφάλμα',
-        description: 'Παρουσιάστηκε πρόβλημα κατά τη δημιουργία του PDF',
-        variant: 'destructive',
-      });
-    } finally {
-      setIsGenerating(false);
-    }
+  const handlePrintToPDF = () => {
+    window.print();
   };
 
   return (
@@ -258,7 +163,7 @@ const BusinessCardGenerator = () => {
                 <div className="flex justify-center mt-6">
                   <Button
                     onClick={() => navigate('/projects')}
-                    className="bg-gradient-to-r from-teal-600 to-cyan-600 hover:from-teal-700 hover:to-cyan-700 text-white font-semibold px-8 py-4 text-lg shadow-lg hover:shadow-xl transition-all duration-200"
+                    className="bg-[#FFC107] hover:bg-[#FFB300] text-gray-900 font-semibold px-8 py-4 text-lg shadow-lg hover:shadow-xl transition-all duration-200"
                   >
                     ➡️ Γνωρίστε τη δουλειά μας
                   </Button>
