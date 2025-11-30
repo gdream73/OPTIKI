@@ -85,6 +85,69 @@ const BusinessCardGenerator = () => {
     }
   };
 
+  const handlePrintToPDF = async () => {
+    setIsGenerating(true);
+    try {
+      // Import html2canvas and jsPDF dynamically
+      const html2canvas = (await import('html2canvas')).default;
+      const { jsPDF } = await import('jspdf');
+      
+      // Get the print card element
+      const printCard = document.getElementById('simple-print-card');
+      if (!printCard) {
+        throw new Error('Print card not found');
+      }
+      
+      // Make it visible temporarily
+      printCard.style.display = 'block';
+      printCard.style.position = 'relative';
+      
+      // Wait a bit for rendering
+      await new Promise(resolve => setTimeout(resolve, 500));
+      
+      // Convert to canvas
+      const canvas = await html2canvas(printCard, {
+        scale: 2,
+        useCORS: true,
+        allowTaint: true,
+        backgroundColor: null,
+        logging: false,
+        width: 794,  // A4 width in pixels at 96 DPI
+        height: 1123  // A4 height in pixels
+      });
+      
+      // Hide it again
+      printCard.style.display = 'none';
+      
+      // Create PDF
+      const pdf = new jsPDF({
+        orientation: 'portrait',
+        unit: 'mm',
+        format: 'a4'
+      });
+      
+      const imgData = canvas.toDataURL('image/png');
+      pdf.addImage(imgData, 'PNG', 0, 0, 210, 297);
+      
+      // Download
+      pdf.save('Optiki_Business_Card.pdf');
+      
+      toast({
+        title: 'Επιτυχία!',
+        description: 'Η κάρτα κατέβηκε ως PDF',
+      });
+    } catch (error) {
+      console.error('Error generating PDF:', error);
+      toast({
+        title: 'Σφάλμα',
+        description: 'Παρουσιάστηκε πρόβλημα',
+        variant: 'destructive',
+      });
+    } finally {
+      setIsGenerating(false);
+    }
+  };
+
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-slate-100">
       <Toaster />
