@@ -85,37 +85,37 @@ const SimplePrintCard = ({ data }) => {
         {/* QR */}
         <div style={{
           background: 'rgba(255,255,255,0.95)',
-          padding: '30px',
-          borderRadius: '15px',
+          padding: '20px',
+          borderRadius: '12px',
           textAlign: 'center',
-          boxShadow: '0 10px 25px rgba(0,0,0,0.15)'
+          boxShadow: '0 8px 20px rgba(0,0,0,0.15)'
         }}>
           <div style={{
             background: 'white',
-            padding: '20px',
-            borderRadius: '12px',
+            padding: '15px',
+            borderRadius: '10px',
             display: 'inline-block',
-            marginBottom: '15px'
+            marginBottom: '10px'
           }}>
             <QRCodeCanvas 
               value={data.qrCodeUrl}
-              size={140}
+              size={120}
               level="H"
             />
           </div>
           <div style={{
             color: '#1e40af',
-            fontSize: '16px',
+            fontSize: '14px',
             fontWeight: '700',
-            marginTop: '10px'
+            marginTop: '8px'
           }}>
             Σκανάρετε εδώ!
           </div>
           <div style={{
             color: '#64748b',
-            fontSize: '12px',
-            marginTop: '8px',
-            lineHeight: '1.5'
+            fontSize: '11px',
+            marginTop: '6px',
+            lineHeight: '1.4'
           }}>
             Στοιχεία επικοινωνίας,<br/>
             κατάλογο προϊόντων<br/>
