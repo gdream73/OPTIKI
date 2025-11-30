@@ -24,7 +24,7 @@ const ProjectsGallery = () => {
 
   const fetchCategories = async () => {
     try {
-      const response = await fetch(`${API_URL}/api/projects/categories/list`);
+      const response = await fetch(`${API_URL}/api/projects/categories/list/`);
       const data = await response.json();
       setCategories(data.categories || []);
     } catch (error) {
