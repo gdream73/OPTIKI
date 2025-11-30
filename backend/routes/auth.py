@@ -5,7 +5,7 @@ import os
 import jwt
 from datetime import datetime, timedelta, timezone
 
-router = APIRouter(prefix="/auth", tags=["auth"])
+router = APIRouter(tags=["auth"])
 
 security = HTTPBearer()
 
