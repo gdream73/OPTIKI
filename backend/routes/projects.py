@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 import base64
 import uuid
 
-router = APIRouter(prefix="/projects", tags=["projects"])
+router = APIRouter(tags=["projects"])
 
 # DB will be injected from server.py
 def get_db():
