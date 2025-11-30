@@ -107,15 +107,18 @@ user_problem_statement: "Δοκιμή λειτουργίας 'Εκτύπωση' 
 frontend:
   - task: "PDF Download Functionality"
     implemented: true
-    working: "NA"
+    working: false
     file: "/app/frontend/src/pages/BusinessCardGenerator.jsx"
-    stuck_count: 0
+    stuck_count: 1
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: "NA"
         agent: "testing"
         comment: "Initial testing setup - need to verify PDF download functionality with handlePrintToPDF function"
+      - working: false
+        agent: "testing"
+        comment: "CRITICAL ISSUE: PDF download functionality is inconsistent and unreliable. Button changes to 'Δημιουργία PDF...' with spinner initially but quickly reverts to 'Εκτύπωση' without completing PDF generation. Success toast notification appears inconsistently (sometimes yes, sometimes no). The handlePrintToPDF function in BusinessCardGenerator.jsx starts execution but fails silently. SimplePrintCard component is properly handled. No JavaScript errors detected but PDF generation process is not completing reliably. This indicates a potential issue with html2canvas or jsPDF library integration, timing issues, or canvas rendering problems."
 
 metadata:
   created_by: "testing_agent"
