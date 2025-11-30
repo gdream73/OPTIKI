@@ -45,7 +45,39 @@ input[type='number'] {
   -moz-appearance: textfield;
 }
 
-/* Print styles handled by PrintableCard component */
+/* Simple Print styles - just print the business card */
+@media print {
+  /* Hide everything except business card */
+  body * {
+    visibility: hidden;
+  }
+  
+  #business-card,
+  #business-card * {
+    visibility: visible;
+  }
+  
+  #business-card {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: none !important;
+    page-break-inside: avoid;
+  }
+  
+  /* Hide buttons and header */
+  button,
+  header,
+  nav {
+    display: none !important;
+  }
+  
+  @page {
+    size: A4;
+    margin: 20mm;
+  }
+}
 
 /* Intro Animation Keyframes */
 @keyframes shine {
