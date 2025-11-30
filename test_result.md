@@ -135,3 +135,5 @@ test_plan:
 agent_communication:
   - agent: "testing"
     message: "Starting PDF download functionality test for Optiki Business Card application. Will test the 'Εκτύπωση' button functionality including state changes, PDF generation, and download verification."
+  - agent: "testing"
+    message: "TESTING COMPLETED - CRITICAL ISSUE FOUND: PDF download functionality is unreliable and inconsistent. The 'Εκτύπωση' button starts the PDF generation process (shows 'Δημιουργία PDF...' with spinner) but fails to complete consistently. Success toast notifications appear sporadically. The handlePrintToPDF function in BusinessCardGenerator.jsx appears to have issues with html2canvas or jsPDF integration. Recommend investigating: 1) Canvas rendering timing issues, 2) html2canvas configuration problems, 3) jsPDF library compatibility, 4) Error handling in the PDF generation process. The SimplePrintCard component is correctly implemented and managed."
