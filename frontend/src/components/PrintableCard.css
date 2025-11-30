@@ -146,7 +146,8 @@
   }
   
   .print-main-content {
-    gap: 20px !important;
+    gap: 18px !important;
+    max-height: 200mm !important;
   }
   
   .print-contact-section,
