@@ -6,12 +6,14 @@ const SimplePrintCard = ({ data }) => {
     <div id="simple-print-card" style={{
       display: 'none',
       width: '210mm',
-      height: '297mm',
+      height: '280mm',
+      maxHeight: '280mm',
       background: 'linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #60a5fa 100%)',
-      padding: '30px',
+      padding: '20px',
       boxSizing: 'border-box',
       position: 'relative',
-      fontFamily: 'Arial, sans-serif'
+      fontFamily: 'Arial, sans-serif',
+      overflow: 'hidden'
     }}>
       {/* Logo */}
       <div style={{
