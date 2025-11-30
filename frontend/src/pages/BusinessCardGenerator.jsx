@@ -177,11 +177,21 @@ const BusinessCardGenerator = () => {
               <div className="space-y-4">
                 <div className="flex justify-center">
                   <Button
-                    onClick={() => window.print()}
+                    onClick={handlePrintToPDF}
+                    disabled={isGenerating}
                     className="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-semibold px-8 py-6 text-lg shadow-lg hover:shadow-xl transition-all duration-200"
                   >
-                    <Printer className="mr-2 h-6 w-6" />
-                    Εκτύπωση
+                    {isGenerating ? (
+                      <>
+                        <div className="animate-spin rounded-full h-5 w-5 border-2 border-white border-t-transparent mr-3" />
+                        Δημιουργία PDF...
+                      </>
+                    ) : (
+                      <>
+                        <Printer className="mr-2 h-6 w-6" />
+                        Εκτύπωση
+                      </>
+                    )}
                   </Button>
                 </div>
 
