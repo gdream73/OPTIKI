@@ -102,15 +102,35 @@ const BusinessCardGenerator = () => {
       printCard.style.display = 'block';
       printCard.style.position = 'relative';
       
-      // Wait a bit for rendering
-      await new Promise(resolve => setTimeout(resolve, 500));
+      // Wait for all images and QR code to load
+      const waitForImages = (element) => {
+        const images = element.querySelectorAll('img');
+        const canvases = element.querySelectorAll('canvas');
+        const allElements = [...images, ...canvases];
+        
+        const promises = Array.from(images).map(img => {
+          if (img.complete) return Promise.resolve();
+          return new Promise(resolve => {
+            img.onload = resolve;
+            img.onerror = resolve;
+          });
+        });
+        
+        return Promise.all(promises);
+      };
       
-      // Convert to canvas
+      // Wait for all content to be ready
+      await waitForImages(printCard);
+      
+      // Additional wait for React rendering and QR code generation
+      await new Promise(resolve => setTimeout(resolve, 1000));
+      
+      // Convert to canvas with higher scale for better quality
       const canvas = await html2canvas(printCard, {
-        scale: 2,
+        scale: 3,
         useCORS: true,
         allowTaint: true,
-        backgroundColor: null,
+        backgroundColor: '#ffffff',
         logging: false,
         width: 794,  // A4 width in pixels at 96 DPI
         height: 1123  // A4 height in pixels
@@ -140,7 +160,7 @@ const BusinessCardGenerator = () => {
       console.error('Error generating PDF:', error);
       toast({
         title: 'Σφάλμα',
-        description: 'Παρουσιάστηκε πρόβλημα',
+        description: 'Παρουσιάστηκε πρόβλημα κατά τη δημιουργία του PDF',
         variant: 'destructive',
       });
     } finally {
