@@ -36,8 +36,8 @@ const ProjectsGallery = () => {
     setLoading(true);
     try {
       const url = category === 'all' 
-        ? `${API_URL}/api/projects` 
-        : `${API_URL}/api/projects?category=${encodeURIComponent(category)}`;
+        ? `${API_URL}/api/projects/` 
+        : `${API_URL}/api/projects/?category=${encodeURIComponent(category)}`;
       
       const response = await fetch(url);
       const data = await response.json();
