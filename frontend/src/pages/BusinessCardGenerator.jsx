@@ -147,7 +147,7 @@ const BusinessCardGenerator = () => {
                 <div className="flex justify-center mt-6">
                   <Button
                     onClick={() => navigate('/projects')}
-                    className="bg-gradient-to-r from-amber-600 to-orange-600 hover:from-amber-700 hover:to-orange-700 text-white font-semibold px-8 py-4 text-lg shadow-lg hover:shadow-xl transition-all duration-200"
+                    className="bg-gradient-to-r from-teal-600 to-cyan-600 hover:from-teal-700 hover:to-cyan-700 text-white font-semibold px-8 py-4 text-lg shadow-lg hover:shadow-xl transition-all duration-200"
                   >
                     ➡️ Γνωρίστε τη δουλειά μας
                   </Button>
