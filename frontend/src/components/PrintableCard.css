@@ -71,7 +71,9 @@
   
   /* Reduce content size for print - FIT ON ONE PAGE */
   .print-content {
-    padding: 15px !important;
+    padding: 12px !important;
+    max-height: 297mm !important;
+    overflow: hidden !important;
   }
   
   .print-logo-text {
