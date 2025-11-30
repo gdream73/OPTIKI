@@ -9,10 +9,13 @@ router = APIRouter(tags=["auth"])
 
 security = HTTPBearer()
 
-# Simple admin credentials (in production, use hashed passwords)
-ADMIN_USERNAME = os.getenv("ADMIN_USERNAME", "admin")
-ADMIN_PASSWORD = os.getenv("ADMIN_PASSWORD", "optiki2025")
-SECRET_KEY = os.getenv("JWT_SECRET", "your-secret-key-change-in-production")
+# Admin credentials from environment
+ADMIN_USERNAME = os.getenv("ADMIN_USERNAME")
+ADMIN_PASSWORD = os.getenv("ADMIN_PASSWORD")
+SECRET_KEY = os.getenv("JWT_SECRET")
+
+if not ADMIN_USERNAME or not ADMIN_PASSWORD or not SECRET_KEY:
+    raise RuntimeError("ADMIN_USERNAME, ADMIN_PASSWORD, and JWT_SECRET must be set in environment")
 
 @router.post("/login", response_model=AdminToken)
 async def login(credentials: AdminLogin):
