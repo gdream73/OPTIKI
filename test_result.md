@@ -128,7 +128,8 @@ metadata:
 test_plan:
   current_focus:
     - "PDF Download Functionality"
-  stuck_tasks: []
+  stuck_tasks:
+    - "PDF Download Functionality"
   test_all: false
   test_priority: "high_first"
 
