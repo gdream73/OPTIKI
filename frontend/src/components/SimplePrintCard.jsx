@@ -56,29 +56,29 @@ const SimplePrintCard = ({ data }) => {
         {/* Contact */}
         <div style={{
           background: 'rgba(255,255,255,0.95)',
-          padding: '30px',
-          borderRadius: '15px',
-          boxShadow: '0 10px 25px rgba(0,0,0,0.15)'
+          padding: '20px',
+          borderRadius: '12px',
+          boxShadow: '0 8px 20px rgba(0,0,0,0.15)'
         }}>
           <h3 style={{
             color: '#1e40af',
-            fontSize: '20px',
-            marginBottom: '20px',
+            fontSize: '16px',
+            marginBottom: '15px',
             fontWeight: '700'
           }}>
             📞 ΕΠΙΚΟΙΝΩΝΙΑ
           </h3>
-          <div style={{ marginBottom: '15px' }}>
-            <div style={{ fontSize: '11px', color: '#64748b', marginBottom: '3px' }}>EMAIL</div>
-            <div style={{ fontSize: '14px', fontWeight: '700', color: '#0f172a' }}>{data.email}</div>
+          <div style={{ marginBottom: '12px' }}>
+            <div style={{ fontSize: '10px', color: '#64748b', marginBottom: '2px' }}>EMAIL</div>
+            <div style={{ fontSize: '12px', fontWeight: '700', color: '#0f172a' }}>{data.email}</div>
           </div>
-          <div style={{ marginBottom: '15px' }}>
-            <div style={{ fontSize: '11px', color: '#64748b', marginBottom: '3px' }}>ΤΗΛΕΦΩΝΟ</div>
-            <div style={{ fontSize: '14px', fontWeight: '700', color: '#0f172a' }}>{data.phone}</div>
+          <div style={{ marginBottom: '12px' }}>
+            <div style={{ fontSize: '10px', color: '#64748b', marginBottom: '2px' }}>ΤΗΛΕΦΩΝΟ</div>
+            <div style={{ fontSize: '12px', fontWeight: '700', color: '#0f172a' }}>{data.phone}</div>
           </div>
           <div>
-            <div style={{ fontSize: '11px', color: '#64748b', marginBottom: '3px' }}>WEBSITE</div>
-            <div style={{ fontSize: '14px', fontWeight: '700', color: '#0f172a' }}>{data.website}</div>
+            <div style={{ fontSize: '10px', color: '#64748b', marginBottom: '2px' }}>WEBSITE</div>
+            <div style={{ fontSize: '12px', fontWeight: '700', color: '#0f172a' }}>{data.website}</div>
           </div>
         </div>
 
