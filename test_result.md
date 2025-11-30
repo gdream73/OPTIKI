@@ -101,3 +101,34 @@
 #====================================================================================================
 # Testing Data - Main Agent and testing sub agent both should log testing data below this section
 #====================================================================================================
+
+user_problem_statement: "Δοκιμή λειτουργίας 'Εκτύπωση' (PDF Download) για την εφαρμογή Optiki Business Card"
+
+frontend:
+  - task: "PDF Download Functionality"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/BusinessCardGenerator.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Initial testing setup - need to verify PDF download functionality with handlePrintToPDF function"
+
+metadata:
+  created_by: "testing_agent"
+  version: "1.0"
+  test_sequence: 1
+
+test_plan:
+  current_focus:
+    - "PDF Download Functionality"
+  stuck_tasks: []
+  test_all: false
+  test_priority: "high_first"
+
+agent_communication:
+  - agent: "testing"
+    message: "Starting PDF download functionality test for Optiki Business Card application. Will test the 'Εκτύπωση' button functionality including state changes, PDF generation, and download verification."
