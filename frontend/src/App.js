@@ -5,6 +5,7 @@ import BusinessCardGenerator from './pages/BusinessCardGenerator';
 import ProductsShowcase from './pages/ProductsShowcase';
 import ProjectsGallery from './pages/ProjectsGallery';
 import AdminPanel from './pages/AdminPanel';
+import MaintenanceService from './pages/MaintenanceService';
 import Header from './components/Header';
 
 function App() {
@@ -17,6 +18,7 @@ function App() {
           <Route path="/products" element={<ProductsShowcase />} />
           <Route path="/projects" element={<ProjectsGallery />} />
           <Route path="/admin" element={<AdminPanel />} />
+          <Route path="/maintenance" element={<MaintenanceService />} />
         </Routes>
       </BrowserRouter>
     </div>
