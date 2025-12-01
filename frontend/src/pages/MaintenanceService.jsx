@@ -83,7 +83,7 @@ const MaintenanceService = () => {
               <div className="relative group">
                 <div className="aspect-square overflow-hidden bg-slate-100">
                   <img 
-                    src="https://images.unsplash.com/photo-1742035615197-3b47efe199a5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwxfHx2YW5kYWxpemVkJTIwc3RvcCUyMHNpZ258ZW58MHx8fHwxNzY0NTY0MjkwfDA&ixlib=rb-4.1.0&q=85"
+                    src="https://customer-assets.emergentagent.com/job_optiki-card/artifacts/6vuqrwmw_%CE%B2%CE%B1%CE%BD%CE%B4%CE%B1%CE%BB%CE%B9%CF%83%CE%BC%CE%BF%CF%82%202.jpg"
                     alt="STOP σήμα πριν - βανδαλισμένο"
                     className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                   />
@@ -107,7 +107,7 @@ const MaintenanceService = () => {
               <div className="relative group">
                 <div className="aspect-square overflow-hidden bg-slate-100">
                   <img 
-                    src="https://images.unsplash.com/photo-1706543082273-4d74f8adeddc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwyfHxjbGVhbiUyMHN0b3AlMjBzaWdufGVufDB8fHx8MTc2NDU2NDI5Nnww&ixlib=rb-4.1.0&q=85"
+                    src="https://images.pexels.com/photos/39080/stop-shield-traffic-sign-road-sign-39080.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
                     alt="STOP σήμα μετά - αποκατεστημένο"
                     className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                   />
