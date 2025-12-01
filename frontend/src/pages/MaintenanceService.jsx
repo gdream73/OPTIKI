@@ -107,7 +107,7 @@ const MaintenanceService = () => {
               <div className="relative group">
                 <div className="aspect-square overflow-hidden bg-slate-100">
                   <img 
-                    src="https://images.pexels.com/photos/39080/stop-shield-traffic-sign-road-sign-39080.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+                    src="https://customer-assets.emergentagent.com/job_optiki-card/artifacts/sdo0xvxk_%CE%BC%CE%B5%CF%84%CE%B12.png"
                     alt="STOP σήμα μετά - αποκατεστημένο"
                     className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                   />
