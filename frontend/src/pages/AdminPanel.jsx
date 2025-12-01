@@ -5,7 +5,7 @@ import { Button } from '../components/ui/button';
 import { Input } from '../components/ui/input';
 import { Textarea } from '../components/ui/textarea';
 import { Badge } from '../components/ui/badge';
-import { Trash2, Edit, Plus, LogOut, Upload } from 'lucide-react';
+import { Trash2, Edit, Plus, LogOut, Upload, Download } from 'lucide-react';
 import { useToast } from '../hooks/use-toast';
 import { Toaster } from '../components/ui/toaster';
 
@@ -73,6 +73,33 @@ const AdminPanel = () => {
       setProjects(data);
     } catch (error) {
       console.error('Error fetching projects:', error);
+    }
+  };
+
+  const handleExportData = () => {
+    try {
+      const dataStr = JSON.stringify(projects, null, 2);
+      const dataBlob = new Blob([dataStr], { type: 'application/json' });
+      const url = URL.createObjectURL(dataBlob);
+      const link = document.createElement('a');
+      link.href = url;
+      const timestamp = new Date().toISOString().split('T')[0];
+      link.download = `optiki_projects_backup_${timestamp}.json`;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+      
+      toast({
+        title: 'Επιτυχία!',
+        description: `Εξαγωγή ${projects.length} έργων ολοκληρώθηκε`,
+      });
+    } catch (error) {
+      toast({
+        title: 'Σφάλμα',
+        description: 'Πρόβλημα κατά την εξαγωγή δεδομένων',
+        variant: 'destructive',
+      });
     }
   };
 
@@ -229,15 +256,25 @@ const AdminPanel = () => {
       </header>
 
       <main className="container mx-auto px-4 py-12">
-        {/* Add Project Button */}
+        {/* Action Buttons */}
         {!showForm && (
-          <Button
-            onClick={() => setShowForm(true)}
-            className="mb-8 bg-green-600 hover:bg-green-700"
-          >
-            <Plus className="mr-2 h-5 w-5" />
-            Νέο Έργο
-          </Button>
+          <div className="flex gap-4 mb-8">
+            <Button
+              onClick={() => setShowForm(true)}
+              className="bg-green-600 hover:bg-green-700"
+            >
+              <Plus className="mr-2 h-5 w-5" />
+              Νέο Έργο
+            </Button>
+            <Button
+              onClick={handleExportData}
+              variant="outline"
+              className="border-blue-500 text-blue-700 hover:bg-blue-50"
+            >
+              <Download className="mr-2 h-5 w-5" />
+              Backup Δεδομένων ({projects.length} έργα)
+            </Button>
+          </div>
         )}
 
         {/* Project Form */}
