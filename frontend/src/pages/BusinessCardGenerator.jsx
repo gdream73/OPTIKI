@@ -34,7 +34,7 @@ const BusinessCardGenerator = () => {
     email: 'georgiosdrimalas@hotmail.gr',
     phone: '6938750171',
     website: 'www.optiki.eu',
-    qrCodeUrl: 'https://optiki-card.preview.emergentagent.com/', // QR code οδηγεί στην επαγγελματική κάρτα!
+    qrCodeUrl: 'https://scan-n-share.emergent.host/',
     logo: '/optiki_logo.png'
   };
 
