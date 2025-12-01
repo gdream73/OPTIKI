@@ -159,13 +159,19 @@ const BusinessCardGenerator = () => {
                   </Button>
                 </div>
 
-                {/* Projects Gallery Link */}
-                <div className="flex justify-center mt-6">
+                {/* Navigation Buttons */}
+                <div className="flex flex-col sm:flex-row gap-4 justify-center mt-6">
                   <Button
                     onClick={() => navigate('/projects')}
                     className="bg-[#FFC107] hover:bg-[#FFB300] text-gray-900 font-semibold px-8 py-4 text-lg shadow-lg hover:shadow-xl transition-all duration-200"
                   >
                     ➡️ Γνωρίστε τη δουλειά μας
+                  </Button>
+                  <Button
+                    onClick={() => navigate('/maintenance')}
+                    className="bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-semibold px-8 py-4 text-lg shadow-lg hover:shadow-xl transition-all duration-200"
+                  >
+                    🆕 Νέα Υπηρεσία Συντήρησης
                   </Button>
                 </div>
               </div>
