@@ -65,39 +65,75 @@ const MaintenanceService = () => {
             </p>
           </div>
 
-          {/* Video Section */}
+          {/* Before & After Comparison */}
           <Card className="mb-12 overflow-hidden shadow-2xl">
-            <div className="relative bg-slate-900" style={{ paddingBottom: '56.25%' }}>
-              {/* Video Placeholder - Replace this with actual video when ready */}
-              <div className="absolute inset-0 flex items-center justify-center">
-                <div className="text-center">
-                  <PlayCircle className="h-24 w-24 text-white mx-auto mb-4 opacity-70" />
-                  <p className="text-white text-lg font-semibold">
-                    Το βίντεο θα προστεθεί σύντομα
-                  </p>
-                  <p className="text-slate-300 text-sm mt-2">
-                    16:9 Aspect Ratio • MP4 Format
-                  </p>
-                </div>
-              </div>
-              
-              {/* When you have the video, replace the above div with: */}
-              {/* <video 
-                controls
-                className="absolute inset-0 w-full h-full"
-                poster="/video-thumbnail.jpg"
-              >
-                <source src="/maintenance-service-video.mp4" type="video/mp4" />
-                Ο browser σας δεν υποστηρίζει video.
-              </video> */}
-            </div>
-            
-            {/* Video Caption */}
-            <div className="bg-gradient-to-r from-blue-600 to-blue-700 p-6 text-white">
-              <h3 className="text-2xl font-bold mb-2">
-                ΝΕΑ ΥΠΗΡΕΣΙΑ: ΠΙΣΤΟΠΟΙΗΜΕΝΕΣ ΜΕΜΒΡΑΝΕΣ ANTI-GRAFFITI
+            {/* Header Banner */}
+            <div className="bg-gradient-to-r from-blue-600 to-blue-700 p-6 text-white text-center">
+              <h3 className="text-2xl md:text-3xl font-bold mb-2">
+                ΠΡΙΝ & ΜΕΤΑ
               </h3>
               <p className="text-blue-100 text-lg">
+                Επαγγελματική Αποκατάσταση Σημάτων
+              </p>
+            </div>
+
+            {/* Images Comparison */}
+            <div className="grid md:grid-cols-2 gap-0">
+              {/* BEFORE */}
+              <div className="relative group">
+                <div className="aspect-square overflow-hidden bg-slate-100">
+                  <img 
+                    src="https://images.unsplash.com/photo-1742035615197-3b47efe199a5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwxfHx2YW5kYWxpemVkJTIwc3RvcCUyMHNpZ258ZW58MHx8fHwxNzY0NTY0MjkwfDA&ixlib=rb-4.1.0&q=85"
+                    alt="STOP σήμα πριν - βανδαλισμένο"
+                    className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-10 transition-opacity" />
+                </div>
+                <div className="absolute top-4 left-4 bg-red-600 text-white px-6 py-3 rounded-lg shadow-lg font-bold text-xl">
+                  ❌ ΠΡΙΝ
+                </div>
+                <div className="p-6 bg-red-50 border-t-4 border-red-600">
+                  <h4 className="font-bold text-lg text-red-900 mb-2">Βανδαλισμένο Σήμα</h4>
+                  <ul className="text-sm text-red-800 space-y-1">
+                    <li>• Graffiti & spray</li>
+                    <li>• Αυτοκόλλητα</li>
+                    <li>• Μειωμένη ορατότητα</li>
+                    <li>• Μη συμμόρφωση</li>
+                  </ul>
+                </div>
+              </div>
+
+              {/* AFTER */}
+              <div className="relative group">
+                <div className="aspect-square overflow-hidden bg-slate-100">
+                  <img 
+                    src="https://images.unsplash.com/photo-1706543082273-4d74f8adeddc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwyfHxjbGVhbiUyMHN0b3AlMjBzaWdufGVufDB8fHx8MTc2NDU2NDI5Nnww&ixlib=rb-4.1.0&q=85"
+                    alt="STOP σήμα μετά - αποκατεστημένο"
+                    className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-10 transition-opacity" />
+                </div>
+                <div className="absolute top-4 right-4 bg-green-600 text-white px-6 py-3 rounded-lg shadow-lg font-bold text-xl">
+                  ✅ ΜΕΤΑ
+                </div>
+                <div className="p-6 bg-green-50 border-t-4 border-green-600">
+                  <h4 className="font-bold text-lg text-green-900 mb-2">Αποκατεστημένο Σήμα</h4>
+                  <ul className="text-sm text-green-800 space-y-1">
+                    <li>• Νέα πιστοποιημένη μεμβράνη</li>
+                    <li>• Anti-graffiti προστασία</li>
+                    <li>• Αυτοκόλλητο Optiki</li>
+                    <li>• Ημερομηνία συντήρησης</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* Bottom Banner */}
+            <div className="bg-gradient-to-r from-green-600 to-green-700 p-6 text-white text-center">
+              <p className="text-xl md:text-2xl font-bold">
+                ΝΕΑ ΥΠΗΡΕΣΙΑ: ΠΙΣΤΟΠΟΙΗΜΕΝΕΣ ΜΕΜΒΡΑΝΕΣ ANTI-GRAFFITI
+              </p>
+              <p className="text-green-100 text-lg mt-2">
                 ΣΥΝΤΗΡΗΣΗ ΣΗΜΑΤΩΝ ΚΟΚ
               </p>
             </div>
