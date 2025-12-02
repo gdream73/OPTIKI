@@ -26,25 +26,24 @@ const BusinessCardPreview = ({ data }) => {
           <div className="absolute top-0 right-0 w-64 h-64 bg-blue-500 rounded-full opacity-10 -mr-32 -mt-32" />
           <div className="absolute bottom-0 left-0 w-48 h-48 bg-blue-900 rounded-full opacity-10 -ml-24 -mb-24" />
           
+          {/* QR Code - Top Right, Small */}
+          <div className="absolute top-4 right-4 z-20 bg-white rounded-lg p-2 shadow-lg">
+            <QRCodeCanvas 
+              value={data.qrCodeUrl}
+              size={80}
+              level="M"
+              includeMargin={false}
+            />
+          </div>
+          
           <div className="relative z-10">
-            {/* Logo */}
-            <div className="bg-white rounded-lg p-4 inline-block shadow-lg mb-4">
-              <img 
-                src={data.logo || '/optiki_logo.png'} 
-                alt="Optiki Logo" 
-                className="h-12 w-auto"
-                onError={(e) => {
-                  e.target.style.display = 'none';
-                  e.target.nextSibling.style.display = 'block';
-                }}
-              />
-              <div className="text-blue-600 font-bold text-2xl px-2" style={{ display: 'none' }}>
-                optiki
-              </div>
-            </div>
+            {/* Name */}
+            <h1 className="text-white text-3xl md:text-4xl font-bold mb-2 drop-shadow-lg">
+              ΔΡΙΜΑΛΑΣ ΗΛ. ΓΕΩΡΓΙΟΣ
+            </h1>
             
-            <p className="text-blue-100 text-xl font-semibold">
-              {data.description}
+            <p className="text-blue-100 text-xl font-semibold drop-shadow-md">
+              Optiki.eu
             </p>
           </div>
         </div>
