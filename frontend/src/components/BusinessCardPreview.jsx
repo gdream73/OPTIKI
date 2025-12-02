@@ -13,8 +13,16 @@ const BusinessCardPreview = ({ data }) => {
         id="business-card"
         className="overflow-hidden shadow-2xl border-2 border-slate-200 bg-white"
       >
-        {/* Header with gradient */}
-        <div className="relative bg-gradient-to-r from-blue-600 via-blue-700 to-blue-800 p-8 pb-12">
+        {/* Header with gradient and background image */}
+        <div 
+          className="relative p-8 pb-12"
+          style={{
+            backgroundImage: 'linear-gradient(135deg, rgba(37, 99, 235, 0.92) 0%, rgba(29, 78, 216, 0.92) 50%, rgba(30, 64, 175, 0.92) 100%), url(https://customer-assets.emergentagent.com/job_optiki-card/artifacts/q66bukq7_%CE%95%CE%98%CE%9D%CE%99%CE%9A%CE%9F%CE%A3%20%CE%9A%CE%97%CE%A0%CE%9F%CE%A3.png)',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            backgroundBlendMode: 'overlay'
+          }}
+        >
           <div className="absolute top-0 right-0 w-64 h-64 bg-blue-500 rounded-full opacity-10 -mr-32 -mt-32" />
           <div className="absolute bottom-0 left-0 w-48 h-48 bg-blue-900 rounded-full opacity-10 -ml-24 -mb-24" />
           
@@ -51,14 +59,6 @@ const BusinessCardPreview = ({ data }) => {
                   Στοιχεία Επικοινωνίας
                 </h3>
                 <div className="space-y-3">
-                  <div className="flex items-start space-x-3">
-                    <Mail className="h-5 w-5 text-blue-600 mt-0.5" />
-                    <div>
-                      <p className="text-xs text-slate-500">Email</p>
-                      <p className="text-sm font-medium text-slate-900">{data.email}</p>
-                    </div>
-                  </div>
-                  
                   <div className="flex items-start space-x-3">
                     <Phone className="h-5 w-5 text-blue-600 mt-0.5" />
                     <div>
