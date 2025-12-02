@@ -361,12 +361,12 @@ const BusinessCardGenerator = () => {
                 </Button>
 
                 <p className="text-center text-sm text-slate-500">
-                  Ή στείλτε μας email στο:{' '}
+                  Ή καλέστε μας στο:{' '}
                   <a
-                    href="mailto:georgiosdrimalas@hotmail.gr"
+                    href="tel:6938750171"
                     className="text-blue-600 hover:text-blue-700 font-semibold"
                   >
-                    georgiosdrimalas@hotmail.gr
+                    6938750171
                   </a>
                 </p>
               </form>
