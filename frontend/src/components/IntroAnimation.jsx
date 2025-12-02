@@ -33,7 +33,7 @@ const IntroAnimation = ({ onComplete }) => {
         phase === 'fadeout' ? 'opacity-0' : 'opacity-100'
       }`}
       style={{
-        background: 'linear-gradient(135deg, #1e40af 0%, #2563eb 50%, #3b82f6 100%)',
+        background: 'linear-gradient(135deg, #0f766e 0%, #0891b2 50%, #06b6d4 100%)',
       }}
     >
       {/* Background Image Overlay */}
