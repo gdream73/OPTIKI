@@ -159,21 +159,21 @@ const ProjectsCarousel = () => {
             )}
           </div>
 
-          {/* Navigation Buttons */}
+          {/* Navigation Buttons - Improved visibility */}
           <button
             onClick={goToPrevious}
-            className="absolute left-4 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-teal-700 rounded-full p-3 shadow-lg transition-all duration-200 hover:scale-110"
+            className="absolute left-4 top-1/2 -translate-y-1/2 bg-white hover:bg-teal-600 text-teal-700 hover:text-white rounded-full p-4 shadow-2xl transition-all duration-200 hover:scale-110 border-2 border-white z-20"
             aria-label="Previous slide"
           >
-            <ChevronLeft className="h-6 w-6" />
+            <ChevronLeft className="h-7 w-7 stroke-[3]" />
           </button>
           
           <button
             onClick={goToNext}
-            className="absolute right-4 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-teal-700 rounded-full p-3 shadow-lg transition-all duration-200 hover:scale-110"
+            className="absolute right-4 top-1/2 -translate-y-1/2 bg-white hover:bg-teal-600 text-teal-700 hover:text-white rounded-full p-4 shadow-2xl transition-all duration-200 hover:scale-110 border-2 border-white z-20"
             aria-label="Next slide"
           >
-            <ChevronRight className="h-6 w-6" />
+            <ChevronRight className="h-7 w-7 stroke-[3]" />
           </button>
         </div>
 
