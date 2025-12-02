@@ -177,24 +177,24 @@ const ProjectsCarousel = () => {
           </button>
         </div>
 
-        {/* Dots Indicator */}
-        <div className="absolute bottom-20 left-1/2 -translate-x-1/2 flex gap-2 bg-black/30 backdrop-blur-sm px-4 py-2 rounded-full">
+        {/* Dots Indicator - Enhanced visibility */}
+        <div className="absolute bottom-24 left-1/2 -translate-x-1/2 flex gap-3 bg-black/60 backdrop-blur-md px-5 py-3 rounded-full shadow-2xl border-2 border-white/20 z-10">
           {projects.map((_, index) => (
             <button
               key={index}
               onClick={() => goToSlide(index)}
               className={`transition-all duration-300 rounded-full ${
                 index === currentIndex
-                  ? 'w-8 h-3 bg-white'
-                  : 'w-3 h-3 bg-white/50 hover:bg-white/75'
+                  ? 'w-10 h-4 bg-white shadow-lg'
+                  : 'w-4 h-4 bg-white/60 hover:bg-white/90 hover:scale-110'
               }`}
               aria-label={`Go to slide ${index + 1}`}
             />
           ))}
         </div>
 
-        {/* Project Counter */}
-        <div className="absolute top-4 right-4 bg-teal-600/90 backdrop-blur-sm text-white px-4 py-2 rounded-full font-semibold text-sm" style={{ fontFamily: "'Poppins', sans-serif" }}>
+        {/* Project Counter - Enhanced visibility */}
+        <div className="absolute top-4 right-4 bg-teal-600 backdrop-blur-sm text-white px-5 py-2.5 rounded-full font-bold text-base shadow-2xl border-2 border-white/30 z-10" style={{ fontFamily: "'Poppins', sans-serif" }}>
           {currentIndex + 1} / {projects.length}
         </div>
       </div>
