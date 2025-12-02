@@ -167,8 +167,8 @@ const BusinessCardGenerator = () => {
                     ✓
                   </div>
                   <div>
-                    <h3 className="font-bold text-teal-900 mb-1">Ανακυκλώσιμα Υλικά</h3>
-                    <p className="text-sm text-slate-700">Υψηλή αντοχή με μειωμένο περιβαλλοντικό αποτύπωμα</p>
+                    <h3 className="font-bold text-teal-900 mb-1" style={{ fontFamily: "'Poppins', sans-serif" }}>Ανακυκλώσιμα Υλικά</h3>
+                    <p className="text-sm text-slate-700" style={{ fontFamily: "'Poppins', sans-serif" }}>Υψηλή αντοχή με μειωμένο περιβαλλοντικό αποτύπωμα</p>
                   </div>
                 </div>
 
