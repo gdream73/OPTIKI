@@ -92,7 +92,22 @@ const BusinessCardGenerator = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-slate-100">
+    <div className="min-h-screen relative">
+      {/* Background Image */}
+      <div 
+        className="fixed inset-0 z-0"
+        style={{
+          backgroundImage: 'url(https://customer-assets.emergentagent.com/job_optiki-card/artifacts/q66bukq7_%CE%95%CE%98%CE%9D%CE%99%CE%9A%CE%9F%CE%A3%20%CE%9A%CE%97%CE%A0%CE%9F%CE%A3.png)',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          backgroundAttachment: 'fixed',
+          opacity: '0.15'
+        }}
+      />
+      {/* Overlay */}
+      <div className="fixed inset-0 z-0 bg-gradient-to-br from-white/95 via-blue-50/90 to-slate-100/95" />
+      
+      <div className="relative z-10">
       <Toaster />
       
       {/* Simple Print Card for printing */}
@@ -139,23 +154,14 @@ const BusinessCardGenerator = () => {
                 </div>
 
                 {/* QR Code Actions */}
-                <div className="flex flex-col sm:flex-row gap-3 justify-center">
+                <div className="flex justify-center">
                   <Button
                     onClick={handleDownloadQR}
                     variant="outline"
-                    className="border-2 border-green-300 text-green-700 hover:bg-green-50 font-semibold px-6 py-3 text-base transition-all duration-200"
+                    className="border-2 border-green-500 text-green-700 hover:bg-green-50 hover:border-green-600 font-semibold px-8 py-4 text-base transition-all duration-200 shadow-md hover:shadow-lg"
                   >
                     <Download className="mr-2 h-5 w-5" />
                     Κατέβασμα QR Code
-                  </Button>
-                  
-                  <Button
-                    onClick={handleEmailQR}
-                    variant="outline"
-                    className="border-2 border-purple-300 text-purple-700 hover:bg-purple-50 font-semibold px-6 py-3 text-base transition-all duration-200"
-                  >
-                    <Mail className="mr-2 h-5 w-5" />
-                    Αποστολή QR με Email
                   </Button>
                 </div>
 
@@ -163,15 +169,17 @@ const BusinessCardGenerator = () => {
                 <div className="flex flex-col sm:flex-row gap-4 justify-center mt-6">
                   <Button
                     onClick={() => navigate('/projects')}
-                    className="bg-[#FFC107] hover:bg-[#FFB300] text-gray-900 font-semibold px-8 py-4 text-lg shadow-lg hover:shadow-xl transition-all duration-200"
+                    className="bg-[#FFC107] hover:bg-[#FFB300] text-gray-900 font-bold px-10 py-5 text-lg shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 border-2 border-[#FFB300]"
                   >
-                    ➡️ Γνωρίστε τη δουλειά μας
+                    <span className="mr-2">📋</span>
+                    Γνωρίστε τη δουλειά μας
                   </Button>
                   <Button
                     onClick={() => navigate('/maintenance')}
-                    className="bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-semibold px-8 py-4 text-lg shadow-lg hover:shadow-xl transition-all duration-200"
+                    className="bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-bold px-10 py-5 text-lg shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 border-2 border-red-800"
                   >
-                    🆕 Νέα Υπηρεσία Συντήρησης
+                    <span className="mr-2">🆕</span>
+                    Νέα Υπηρεσία Συντήρησης
                   </Button>
                 </div>
               </div>
@@ -375,6 +383,7 @@ const BusinessCardGenerator = () => {
           </p>
         </div>
       </footer>
+      </div>
     </div>
   );
 };
