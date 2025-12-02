@@ -299,23 +299,14 @@ const MaintenanceService = () => {
             </form>
 
             <div className="mt-8 pt-8 border-t border-slate-200 text-center">
-              <p className="text-slate-600 mb-4">Ή επικοινωνήστε απευθείας:</p>
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <a 
-                  href="tel:6938750171"
-                  className="flex items-center justify-center gap-2 text-blue-600 hover:text-blue-700 font-semibold"
-                >
-                  <Phone className="h-5 w-5" />
-                  6938750171
-                </a>
-                <a 
-                  href="mailto:georgiosdrimalas@hotmail.gr"
-                  className="flex items-center justify-center gap-2 text-blue-600 hover:text-blue-700 font-semibold"
-                >
-                  <Mail className="h-5 w-5" />
-                  georgiosdrimalas@hotmail.gr
-                </a>
-              </div>
+              <p className="text-slate-600 mb-4">Ή καλέστε μας απευθείας:</p>
+              <a 
+                href="tel:6938750171"
+                className="inline-flex items-center justify-center gap-2 text-blue-700 hover:text-blue-800 font-bold text-xl bg-blue-50 hover:bg-blue-100 px-8 py-4 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg"
+              >
+                <Phone className="h-6 w-6" />
+                6938750171
+              </a>
             </div>
           </Card>
 
