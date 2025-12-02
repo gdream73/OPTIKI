@@ -102,7 +102,7 @@ const IntroAnimation = ({ onComplete }) => {
               phase === 'logo' ? 'translate-y-10 opacity-0' : 'translate-y-0 opacity-100'
             }`}
           >
-            <p className="text-2xl text-blue-100 font-light tracking-wider" style={{ fontFamily: "'Montserrat', 'Arial', sans-serif" }}>
+            <p className="text-2xl text-cyan-100 font-light tracking-wider" style={{ fontFamily: "'Montserrat', 'Arial', sans-serif" }}>
               Εφαρμογές Πληροφοριακών Πινακίδων
             </p>
           </div>
