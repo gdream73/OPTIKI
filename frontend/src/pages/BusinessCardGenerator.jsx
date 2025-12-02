@@ -142,13 +142,13 @@ const BusinessCardGenerator = () => {
               </p>
 
               <div className="grid md:grid-cols-2 gap-6">
-                <div className="flex gap-4 items-start bg-gradient-to-br from-blue-50 to-blue-100 p-5 rounded-xl border border-blue-200">
-                  <div className="flex-shrink-0 bg-blue-600 text-white rounded-full w-10 h-10 flex items-center justify-center font-bold text-lg">
+                <div className="flex gap-4 items-start bg-gradient-to-br from-cyan-50 to-cyan-100 p-5 rounded-xl border border-cyan-200">
+                  <div className="flex-shrink-0 bg-cyan-600 text-white rounded-full w-10 h-10 flex items-center justify-center font-bold text-lg">
                     ✓
                   </div>
                   <div>
-                    <h3 className="font-bold text-blue-900 mb-1">Πιστοποιημένα Σήματα</h3>
-                    <p className="text-sm text-slate-700">Με επίσημη έγκριση από το Υπουργείο Μεταφορών</p>
+                    <h3 className="font-bold text-cyan-900 mb-1" style={{ fontFamily: "'Poppins', sans-serif" }}>Πιστοποιημένα Σήματα</h3>
+                    <p className="text-sm text-slate-700" style={{ fontFamily: "'Poppins', sans-serif" }}>Με επίσημη έγκριση από το Υπουργείο Μεταφορών</p>
                   </div>
                 </div>
 
