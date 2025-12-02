@@ -130,11 +130,11 @@ const BusinessCardGenerator = () => {
           {/* Company Introduction Section */}
           <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12 border-2 border-cyan-100 mb-12">
             <div className="max-w-4xl mx-auto">
-              <h2 className="text-3xl md:text-4xl font-bold text-teal-900 mb-6 text-center">
+              <h2 className="text-3xl md:text-4xl font-bold text-teal-900 mb-6 text-center" style={{ fontFamily: "'Poppins', sans-serif" }}>
                 Ολοκληρωμένες Λύσεις Πληροφοριακών Πινακίδων
               </h2>
               
-              <p className="text-lg text-slate-700 leading-relaxed mb-8 text-center">
+              <p className="text-lg text-slate-700 leading-relaxed mb-8 text-center" style={{ fontFamily: "'Poppins', sans-serif" }}>
                 Η Optiki προσφέρει ολοκληρωμένες λύσεις στις εφαρμογές πληροφοριακών πινακίδων, 
                 με εξειδίκευση στη μελέτη, τον σχεδιασμό και την κατασκευή υψηλής ποιότητας επιγραφών 
                 για κτιριακές και αστικές εφαρμογές. Με έμφαση στην ασφάλεια, την ποιότητα και το περιβάλλον, 
