@@ -130,7 +130,7 @@ const BusinessCardGenerator = () => {
           {/* Company Introduction Section */}
           <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12 border-2 border-blue-100 mb-12">
             <div className="max-w-4xl mx-auto">
-              <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-6 text-center">
+              <h2 className="text-3xl md:text-4xl font-bold text-teal-900 mb-6 text-center">
                 Ολοκληρωμένες Λύσεις Πληροφοριακών Πινακίδων
               </h2>
               
