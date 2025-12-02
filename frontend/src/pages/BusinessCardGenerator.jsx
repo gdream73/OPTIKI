@@ -10,6 +10,7 @@ import { generatePDF } from '../utils/pdfGenerator';
 import { useToast } from '../hooks/use-toast';
 import { Toaster } from '../components/ui/toaster';
 import IntroAnimation from '../components/IntroAnimation';
+import ProjectsCarousel from '../components/ProjectsCarousel';
 import html2canvas from 'html2canvas';
 import { jsPDF } from 'jspdf';
 
