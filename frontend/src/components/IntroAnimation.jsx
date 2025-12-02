@@ -77,7 +77,7 @@ const IntroAnimation = ({ onComplete }) => {
                 e.target.nextElementSibling.style.display = 'block';
               }}
             />
-            <div style={{ display: 'none' }} className="text-blue-600 font-black text-6xl">
+            <div style={{ display: 'none' }} className="text-teal-700 font-black text-6xl">
               optiki
             </div>
           </div>
