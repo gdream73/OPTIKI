@@ -201,16 +201,17 @@ const BusinessCardGenerator = () => {
                   <Button
                     onClick={handlePrintToPDF}
                     disabled={isGenerating}
-                    className="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-semibold px-8 py-6 text-lg shadow-lg hover:shadow-xl transition-all duration-200"
+                    variant="outline"
+                    className="border-2 border-slate-300 text-slate-700 hover:bg-slate-50 hover:border-slate-400 font-semibold px-8 py-4 text-base shadow-md hover:shadow-lg transition-all duration-200 rounded-lg"
                   >
                     {isGenerating ? (
                       <>
-                        <div className="animate-spin rounded-full h-5 w-5 border-2 border-white border-t-transparent mr-3" />
-                        Δημιουργία PDF...
+                        <div className="animate-spin rounded-full h-5 w-5 border-2 border-slate-600 border-t-transparent mr-3" />
+                        Εκτύπωση...
                       </>
                     ) : (
                       <>
-                        <Printer className="mr-2 h-6 w-6" />
+                        <Printer className="mr-2 h-5 w-5" />
                         Εκτύπωση
                       </>
                     )}
@@ -222,37 +223,31 @@ const BusinessCardGenerator = () => {
                   <Button
                     onClick={handleDownloadQR}
                     variant="outline"
-                    className="border-2 border-green-500 text-green-700 hover:bg-green-50 hover:border-green-600 font-semibold px-8 py-4 text-base transition-all duration-200 shadow-md hover:shadow-lg"
+                    className="border-2 border-slate-300 text-slate-700 hover:bg-slate-50 hover:border-slate-400 font-semibold px-8 py-4 text-base transition-all duration-200 shadow-md hover:shadow-lg rounded-lg"
                   >
                     <Download className="mr-2 h-5 w-5" />
                     Κατέβασμα QR Code
                   </Button>
                 </div>
 
-                {/* Navigation Buttons - Grid Style */}
-                <div className="grid md:grid-cols-3 gap-4 max-w-3xl mx-auto mt-8">
+                {/* Navigation Buttons - Simple Style */}
+                <div className="flex flex-col sm:flex-row gap-4 justify-center max-w-3xl mx-auto mt-8">
                   <Button
                     onClick={() => navigate('/projects')}
-                    className="bg-gradient-to-br from-amber-500 to-amber-700 hover:from-amber-600 hover:to-amber-800 text-white font-bold px-6 py-8 shadow-2xl hover:shadow-3xl transition-all duration-300 border-2 border-amber-800 rounded-xl group"
+                    variant="outline"
+                    className="border-2 border-slate-300 text-slate-700 hover:bg-slate-50 hover:border-slate-400 font-semibold px-8 py-4 text-base shadow-md hover:shadow-lg transition-all duration-200 rounded-lg"
                   >
-                    <div className="flex flex-col items-center gap-2">
-                      <FileText className="h-8 w-8 group-hover:scale-110 transition-transform" />
-                      <span className="text-sm font-semibold">Τα Έργα μας</span>
-                    </div>
+                    <FileText className="mr-2 h-5 w-5" />
+                    Τα Έργα μας
                   </Button>
-                </div>
-
-                {/* Maintenance - Full Width */}
-                <div className="max-w-2xl mx-auto mt-6">
+                  
                   <Button
                     onClick={() => navigate('/maintenance')}
-                    className="w-full bg-gradient-to-r from-red-600 via-red-700 to-red-800 hover:from-red-700 hover:via-red-800 hover:to-red-900 text-white font-bold px-8 py-6 text-lg shadow-2xl hover:shadow-3xl transition-all duration-300 border-2 border-red-900 rounded-xl group"
+                    variant="outline"
+                    className="border-2 border-slate-300 text-slate-700 hover:bg-slate-50 hover:border-slate-400 font-semibold px-8 py-4 text-base shadow-md hover:shadow-lg transition-all duration-200 rounded-lg"
                   >
-                    <div className="flex items-center justify-center gap-3">
-                      <span className="text-2xl">🆕</span>
-                      <span>Νέα Υπηρεσία Συντήρησης Σημάτων</span>
-                      <span className="text-2xl group-hover:translate-x-2 transition-transform">→</span>
-                    </div>
+                    <span className="mr-2">🆕</span>
+                    Υπηρεσία Συντήρησης
                   </Button>
                 </div>
               </div>
