@@ -1,7 +1,7 @@
 import React, { useRef } from 'react';
 import { Card } from './ui/card';
 import { QRCodeCanvas } from 'qrcode.react';
-import { Mail, Phone, Globe } from 'lucide-react';
+import { Phone, Globe } from 'lucide-react';
 
 const BusinessCardPreview = ({ data }) => {
   const cardRef = useRef(null);
@@ -83,34 +83,11 @@ const BusinessCardPreview = ({ data }) => {
                   </div>
                 </div>
               </div>
-
-              <div className="pt-4 border-t border-slate-200">
-                <h3 className="text-sm font-semibold text-slate-500 uppercase tracking-wider mb-3">
-                  Υπηρεσίες
-                </h3>
-                <p className="text-sm text-slate-700 leading-relaxed">
-                  {data.fullDescription}
-                </p>
-              </div>
             </div>
 
-            {/* Right side - Company Description */}
-            <div className="flex flex-col justify-center bg-slate-50 p-6 rounded-xl border border-slate-200">
-              <h3 className="text-sm font-semibold text-slate-500 uppercase tracking-wider mb-3">
-                Εφαρμογές Πληροφοριακών Πινακίδων
-              </h3>
-              <p className="text-sm text-slate-700 leading-relaxed">
-                {data.fullDescription}
-              </p>
-            </div>
+            {/* Right side - Empty for balance */}
+            <div></div>
           </div>
-        </div>
-
-        {/* Footer */}
-        <div className="bg-slate-50 px-8 py-4 border-t border-slate-200">
-          <p className="text-xs text-slate-600 text-center">
-            Κτηριακές & Αστικές Εφαρμογές Πληροφοριακών Πινακίδων
-          </p>
         </div>
       </Card>
     </div>

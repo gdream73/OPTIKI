@@ -229,21 +229,30 @@ const BusinessCardGenerator = () => {
                   </Button>
                 </div>
 
-                {/* Navigation Buttons */}
-                <div className="flex flex-col sm:flex-row gap-4 justify-center mt-6">
+                {/* Navigation Buttons - Grid Style */}
+                <div className="grid md:grid-cols-3 gap-4 max-w-3xl mx-auto mt-8">
                   <Button
                     onClick={() => navigate('/projects')}
-                    className="bg-[#FFC107] hover:bg-[#FFB300] text-gray-900 font-bold px-10 py-5 text-lg shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 border-2 border-[#FFB300]"
+                    className="bg-gradient-to-br from-amber-500 to-amber-700 hover:from-amber-600 hover:to-amber-800 text-white font-bold px-6 py-8 shadow-2xl hover:shadow-3xl transition-all duration-300 border-2 border-amber-800 rounded-xl group"
                   >
-                    <span className="mr-2">📋</span>
-                    Γνωρίστε τη δουλειά μας
+                    <div className="flex flex-col items-center gap-2">
+                      <FileText className="h-8 w-8 group-hover:scale-110 transition-transform" />
+                      <span className="text-sm font-semibold">Τα Έργα μας</span>
+                    </div>
                   </Button>
+                </div>
+
+                {/* Maintenance - Full Width */}
+                <div className="max-w-2xl mx-auto mt-6">
                   <Button
                     onClick={() => navigate('/maintenance')}
-                    className="bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-bold px-10 py-5 text-lg shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 border-2 border-red-800"
+                    className="w-full bg-gradient-to-r from-red-600 via-red-700 to-red-800 hover:from-red-700 hover:via-red-800 hover:to-red-900 text-white font-bold px-8 py-6 text-lg shadow-2xl hover:shadow-3xl transition-all duration-300 border-2 border-red-900 rounded-xl group"
                   >
-                    <span className="mr-2">🆕</span>
-                    Νέα Υπηρεσία Συντήρησης
+                    <div className="flex items-center justify-center gap-3">
+                      <span className="text-2xl">🆕</span>
+                      <span>Νέα Υπηρεσία Συντήρησης Σημάτων</span>
+                      <span className="text-2xl group-hover:translate-x-2 transition-transform">→</span>
+                    </div>
                   </Button>
                 </div>
               </div>
