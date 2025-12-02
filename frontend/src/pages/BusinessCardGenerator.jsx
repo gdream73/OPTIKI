@@ -191,6 +191,11 @@ const BusinessCardGenerator = () => {
             </div>
           </div>
 
+          {/* Projects Carousel Section */}
+          <div className="mb-16">
+            <ProjectsCarousel />
+          </div>
+
           <div className="max-w-4xl mx-auto">
             {/* Business Card Preview with Actions */}
             <div className="space-y-6 mb-16">
