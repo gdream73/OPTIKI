@@ -122,7 +122,7 @@ const IntroAnimation = ({ onComplete }) => {
               phase === 'logo' ? 'translate-y-10 opacity-0' : 'translate-y-0 opacity-100'
             }`}
           >
-            <p className="text-xl text-blue-200 font-light tracking-widest" style={{ fontFamily: "'Lato', 'Helvetica', sans-serif" }}>
+            <p className="text-xl text-cyan-200 font-light tracking-widest" style={{ fontFamily: "'Lato', 'Helvetica', sans-serif" }}>
               Μελέτη • Σχεδιασμός • Κατασκευή
             </p>
           </div>
