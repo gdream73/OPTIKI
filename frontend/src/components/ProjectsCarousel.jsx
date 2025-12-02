@@ -132,28 +132,28 @@ const ProjectsCarousel = () => {
             </div>
           </div>
 
-          {/* Gradient Overlay for text readability */}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
+          {/* Enhanced Gradient Overlay for better text readability */}
+          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
 
-          {/* Project Info Overlay */}
-          <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8 text-white">
-            <div className="flex items-center gap-3 mb-2">
+          {/* Project Info Overlay - Enhanced visibility */}
+          <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8 text-white z-10">
+            <div className="flex items-center gap-3 mb-3">
               {currentProject.category && (
-                <span className="bg-teal-600/90 backdrop-blur-sm px-4 py-1.5 rounded-full text-sm font-semibold" style={{ fontFamily: "'Poppins', sans-serif" }}>
+                <span className="bg-teal-600 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-bold shadow-lg border-2 border-white/30" style={{ fontFamily: "'Poppins', sans-serif" }}>
                   {currentProject.category}
                 </span>
               )}
-              {currentProject.project_code && (
-                <span className="bg-cyan-600/90 backdrop-blur-sm px-4 py-1.5 rounded-full text-sm font-semibold" style={{ fontFamily: "'Poppins', sans-serif" }}>
-                  {currentProject.project_code}
+              {currentProject.code && (
+                <span className="bg-cyan-600 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-bold shadow-lg border-2 border-white/30" style={{ fontFamily: "'Poppins', sans-serif" }}>
+                  {currentProject.code}
                 </span>
               )}
             </div>
-            <h3 className="text-2xl md:text-3xl font-bold mb-2" style={{ fontFamily: "'Poppins', sans-serif" }}>
+            <h3 className="text-3xl md:text-4xl font-black mb-3 drop-shadow-lg" style={{ fontFamily: "'Poppins', sans-serif" }}>
               {currentProject.title}
             </h3>
             {currentProject.description && (
-              <p className="text-white/90 text-sm md:text-base line-clamp-2" style={{ fontFamily: "'Poppins', sans-serif" }}>
+              <p className="text-white text-base md:text-lg line-clamp-2 drop-shadow-md font-medium" style={{ fontFamily: "'Poppins', sans-serif" }}>
                 {currentProject.description}
               </p>
             )}
