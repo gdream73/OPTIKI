@@ -13,15 +13,9 @@ const BusinessCardPreview = ({ data }) => {
         id="business-card"
         className="overflow-hidden shadow-2xl border-2 border-slate-200 bg-white"
       >
-        {/* Header with gradient and background image */}
+        {/* Header with clean gradient */}
         <div 
-          className="relative p-8 pb-12"
-          style={{
-            backgroundImage: 'linear-gradient(135deg, rgba(37, 99, 235, 0.92) 0%, rgba(29, 78, 216, 0.92) 50%, rgba(30, 64, 175, 0.92) 100%), url(https://customer-assets.emergentagent.com/job_optiki-card/artifacts/q66bukq7_%CE%95%CE%98%CE%9D%CE%99%CE%9A%CE%9F%CE%A3%20%CE%9A%CE%97%CE%A0%CE%9F%CE%A3.png)',
-            backgroundSize: 'cover',
-            backgroundPosition: 'center',
-            backgroundBlendMode: 'overlay'
-          }}
+          className="relative p-8 pb-12 bg-gradient-to-br from-blue-600 via-blue-700 to-blue-800"
         >
           <div className="absolute top-0 right-0 w-64 h-64 bg-blue-500 rounded-full opacity-10 -mr-32 -mt-32" />
           <div className="absolute bottom-0 left-0 w-48 h-48 bg-blue-900 rounded-full opacity-10 -ml-24 -mb-24" />
@@ -37,20 +31,11 @@ const BusinessCardPreview = ({ data }) => {
           </div>
           
           <div className="relative z-10">
-            {/* Logo */}
-            <div className="bg-white rounded-lg p-4 inline-block shadow-lg mb-4">
-              <img 
-                src="/optiki_logo.png" 
-                alt="Optiki" 
-                className="h-16 w-auto"
-              />
-            </div>
-            
-            <h1 className="text-white text-2xl font-bold mb-1 drop-shadow-lg">
+            <h1 className="text-white text-3xl font-bold mb-2 drop-shadow-lg">
               ΔΡΙΜΑΛΑΣ ΗΛ. ΓΕΩΡΓΙΟΣ
             </h1>
             
-            <p className="text-blue-100 text-base font-medium drop-shadow-md">
+            <p className="text-blue-100 text-lg font-semibold drop-shadow-md">
               Εφαρμογές Πληροφοριακών Πινακίδων
             </p>
           </div>
