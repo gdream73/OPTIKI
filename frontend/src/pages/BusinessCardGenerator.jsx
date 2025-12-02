@@ -126,9 +126,76 @@ const BusinessCardGenerator = () => {
       {/* Main Content */}
       <main className="container mx-auto px-4 py-12">
         <div className="max-w-6xl mx-auto">
+          
+          {/* Company Introduction Section */}
+          <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12 border-2 border-blue-100 mb-12">
+            <div className="max-w-4xl mx-auto">
+              <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-6 text-center">
+                Η Optiki - Ολοκληρωμένες Λύσεις Πληροφοριακών Πινακίδων
+              </h2>
+              
+              <p className="text-lg text-slate-700 leading-relaxed mb-8 text-center">
+                Η Optiki προσφέρει ολοκληρωμένες λύσεις στις εφαρμογές πληροφοριακών πινακίδων, 
+                με εξειδίκευση στη μελέτη, τον σχεδιασμό και την κατασκευή υψηλής ποιότητας επιγραφών 
+                για κτιριακές και αστικές εφαρμογές. Με έμφαση στην ασφάλεια, την ποιότητα και το περιβάλλον, 
+                διασφαλίζουμε αξιόπιστα και άρτια αποτελέσματα.
+              </p>
+
+              <div className="grid md:grid-cols-2 gap-6">
+                <div className="flex gap-4 items-start bg-gradient-to-br from-blue-50 to-blue-100 p-5 rounded-xl border border-blue-200">
+                  <div className="flex-shrink-0 bg-blue-600 text-white rounded-full w-10 h-10 flex items-center justify-center font-bold text-lg">
+                    ✓
+                  </div>
+                  <div>
+                    <h3 className="font-bold text-blue-900 mb-1">Πιστοποιημένα Σήματα</h3>
+                    <p className="text-sm text-slate-700">Με επίσημη έγκριση από το Υπουργείο Μεταφορών</p>
+                  </div>
+                </div>
+
+                <div className="flex gap-4 items-start bg-gradient-to-br from-green-50 to-green-100 p-5 rounded-xl border border-green-200">
+                  <div className="flex-shrink-0 bg-green-600 text-white rounded-full w-10 h-10 flex items-center justify-center font-bold text-lg">
+                    ✓
+                  </div>
+                  <div>
+                    <h3 className="font-bold text-green-900 mb-1">Οικολογικά Υλικά</h3>
+                    <p className="text-sm text-slate-700">Χρώματα ασφαλή και φιλικά προς το περιβάλλον</p>
+                  </div>
+                </div>
+
+                <div className="flex gap-4 items-start bg-gradient-to-br from-teal-50 to-teal-100 p-5 rounded-xl border border-teal-200">
+                  <div className="flex-shrink-0 bg-teal-600 text-white rounded-full w-10 h-10 flex items-center justify-center font-bold text-lg">
+                    ✓
+                  </div>
+                  <div>
+                    <h3 className="font-bold text-teal-900 mb-1">Ανακυκλώσιμα Υλικά</h3>
+                    <p className="text-sm text-slate-700">Υψηλή αντοχή με μειωμένο περιβαλλοντικό αποτύπωμα</p>
+                  </div>
+                </div>
+
+                <div className="flex gap-4 items-start bg-gradient-to-br from-amber-50 to-amber-100 p-5 rounded-xl border border-amber-200">
+                  <div className="flex-shrink-0 bg-amber-600 text-white rounded-full w-10 h-10 flex items-center justify-center font-bold text-lg">
+                    ✓
+                  </div>
+                  <div>
+                    <h3 className="font-bold text-amber-900 mb-1">Κορυφαία Ποιότητα</h3>
+                    <p className="text-sm text-slate-700">Ανθεκτικότητα και άριστη αισθητική κατασκευή</p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="mt-6 bg-gradient-to-r from-blue-600 to-blue-700 text-white p-6 rounded-xl text-center shadow-lg">
+                <h3 className="font-bold text-xl mb-2">Πλήρης Μελέτη & Υλοποίηση</h3>
+                <p className="text-blue-100">Σχεδιασμός προσαρμοσμένος στις ανάγκες κάθε έργου</p>
+              </div>
+            </div>
+          </div>
+
           <div className="max-w-4xl mx-auto">
             {/* Business Card Preview with Actions */}
             <div className="space-y-6 mb-16">
+              <h2 className="text-3xl font-bold text-center text-slate-800 mb-8">
+                Ψηφιακή Επαγγελματική Κάρτα
+              </h2>
               <BusinessCardPreview data={companyData} />
               
               {/* Action Buttons */}
