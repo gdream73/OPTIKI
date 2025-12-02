@@ -37,13 +37,21 @@ const BusinessCardPreview = ({ data }) => {
           </div>
           
           <div className="relative z-10">
-            {/* Name */}
-            <h1 className="text-white text-3xl md:text-4xl font-bold mb-2 drop-shadow-lg">
+            {/* Logo */}
+            <div className="bg-white rounded-lg p-4 inline-block shadow-lg mb-4">
+              <img 
+                src="/optiki_logo.png" 
+                alt="Optiki" 
+                className="h-16 w-auto"
+              />
+            </div>
+            
+            <h1 className="text-white text-2xl font-bold mb-1 drop-shadow-lg">
               ΔΡΙΜΑΛΑΣ ΗΛ. ΓΕΩΡΓΙΟΣ
             </h1>
             
-            <p className="text-blue-100 text-xl font-semibold drop-shadow-md">
-              Optiki.eu
+            <p className="text-blue-100 text-base font-medium drop-shadow-md">
+              Εφαρμογές Πληροφοριακών Πινακίδων
             </p>
           </div>
         </div>
