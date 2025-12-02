@@ -184,8 +184,8 @@ const BusinessCardGenerator = () => {
               </div>
 
               <div className="mt-6 bg-gradient-to-r from-teal-600 via-cyan-600 to-teal-700 text-white p-6 rounded-xl text-center shadow-lg">
-                <h3 className="font-bold text-xl mb-2">Πλήρης Μελέτη & Υλοποίηση</h3>
-                <p className="text-cyan-100">Σχεδιασμός προσαρμοσμένος στις ανάγκες κάθε έργου</p>
+                <h3 className="font-bold text-xl mb-2" style={{ fontFamily: "'Poppins', sans-serif" }}>Πλήρης Μελέτη & Υλοποίηση</h3>
+                <p className="text-cyan-100" style={{ fontFamily: "'Poppins', sans-serif" }}>Σχεδιασμός προσαρμοσμένος στις ανάγκες κάθε έργου</p>
               </div>
             </div>
           </div>
