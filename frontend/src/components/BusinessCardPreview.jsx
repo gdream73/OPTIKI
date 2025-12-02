@@ -86,19 +86,13 @@ const BusinessCardPreview = ({ data }) => {
               </div>
             </div>
 
-            {/* Right side - QR Code */}
-            <div className="flex flex-col items-center justify-center">
-              <div className="bg-white p-6 rounded-xl shadow-lg border-2 border-slate-100">
-                <QRCodeCanvas 
-                  value={data.qrCodeUrl || `https://${data.website}`}
-                  size={180}
-                  level="H"
-                  includeMargin={true}
-                  style={{ height: 'auto', maxWidth: '100%', width: '100%' }}
-                />
-              </div>
-              <p className="text-xs text-slate-500 mt-4 text-center font-semibold">
-                Σαρώστε για στοιχεία επικοινωνίας,<br />κατάλογο προϊόντων & περισσότερα
+            {/* Right side - Company Description */}
+            <div className="flex flex-col justify-center bg-slate-50 p-6 rounded-xl border border-slate-200">
+              <h3 className="text-sm font-semibold text-slate-500 uppercase tracking-wider mb-3">
+                Εφαρμογές Πληροφοριακών Πινακίδων
+              </h3>
+              <p className="text-sm text-slate-700 leading-relaxed">
+                {data.fullDescription}
               </p>
             </div>
           </div>
