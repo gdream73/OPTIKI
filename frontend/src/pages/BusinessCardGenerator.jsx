@@ -201,12 +201,11 @@ const BusinessCardGenerator = () => {
                   <Button
                     onClick={handlePrintToPDF}
                     disabled={isGenerating}
-                    variant="outline"
-                    className="border-2 border-slate-300 text-slate-700 hover:bg-slate-50 hover:border-slate-400 font-semibold px-8 py-4 text-base shadow-md hover:shadow-lg transition-all duration-200 rounded-lg"
+                    className="bg-gradient-to-r from-teal-600 to-cyan-700 hover:from-cyan-500 hover:to-teal-600 text-white font-semibold px-8 py-4 text-base shadow-md hover:shadow-xl transition-all duration-300 rounded-lg border-2 border-cyan-600"
                   >
                     {isGenerating ? (
                       <>
-                        <div className="animate-spin rounded-full h-5 w-5 border-2 border-slate-600 border-t-transparent mr-3" />
+                        <div className="animate-spin rounded-full h-5 w-5 border-2 border-white border-t-transparent mr-3" />
                         Εκτύπωση...
                       </>
                     ) : (
@@ -222,20 +221,18 @@ const BusinessCardGenerator = () => {
                 <div className="flex justify-center">
                   <Button
                     onClick={handleDownloadQR}
-                    variant="outline"
-                    className="border-2 border-slate-300 text-slate-700 hover:bg-slate-50 hover:border-slate-400 font-semibold px-8 py-4 text-base transition-all duration-200 shadow-md hover:shadow-lg rounded-lg"
+                    className="bg-gradient-to-r from-teal-600 to-cyan-700 hover:from-cyan-500 hover:to-teal-600 text-white font-semibold px-8 py-4 text-base shadow-md hover:shadow-xl transition-all duration-300 rounded-lg border-2 border-cyan-600"
                   >
                     <Download className="mr-2 h-5 w-5" />
                     Κατέβασμα QR Code
                   </Button>
                 </div>
 
-                {/* Navigation Buttons - Simple Style */}
+                {/* Navigation Buttons - Petrol Style */}
                 <div className="flex flex-col sm:flex-row gap-4 justify-center max-w-3xl mx-auto mt-8">
                   <Button
                     onClick={() => navigate('/projects')}
-                    variant="outline"
-                    className="border-2 border-slate-300 text-slate-700 hover:bg-slate-50 hover:border-slate-400 font-semibold px-8 py-4 text-base shadow-md hover:shadow-lg transition-all duration-200 rounded-lg"
+                    className="bg-gradient-to-r from-teal-600 to-cyan-700 hover:from-cyan-500 hover:to-teal-600 text-white font-semibold px-8 py-4 text-base shadow-md hover:shadow-xl transition-all duration-300 rounded-lg border-2 border-cyan-600"
                   >
                     <FileText className="mr-2 h-5 w-5" />
                     Τα Έργα μας
@@ -243,8 +240,7 @@ const BusinessCardGenerator = () => {
                   
                   <Button
                     onClick={() => navigate('/maintenance')}
-                    variant="outline"
-                    className="border-2 border-slate-300 text-slate-700 hover:bg-slate-50 hover:border-slate-400 font-semibold px-8 py-4 text-base shadow-md hover:shadow-lg transition-all duration-200 rounded-lg"
+                    className="bg-gradient-to-r from-teal-600 to-cyan-700 hover:from-cyan-500 hover:to-teal-600 text-white font-semibold px-8 py-4 text-base shadow-md hover:shadow-xl transition-all duration-300 rounded-lg border-2 border-cyan-600"
                   >
                     <span className="mr-2">🆕</span>
                     Υπηρεσία Συντήρησης
