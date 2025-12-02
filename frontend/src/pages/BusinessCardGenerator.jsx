@@ -422,7 +422,7 @@ const BusinessCardGenerator = () => {
                     e.preventDefault();
                     window.location.href = 'mailto:georgiosdrimalas@hotmail.gr';
                   }}
-                  className="w-full bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-semibold py-4 text-lg shadow-lg hover:shadow-xl transition-all duration-200"
+                  className="w-full bg-gradient-to-r from-teal-600 to-cyan-700 hover:from-teal-700 hover:to-cyan-800 text-white font-semibold py-4 text-lg shadow-lg hover:shadow-xl transition-all duration-200"
                 >
                   <Mail className="mr-2 h-5 w-5" />
                   Αποστολή Μηνύματος
