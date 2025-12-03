@@ -127,11 +127,6 @@ const ProjectsCarousel = () => {
           </div>
 
         </div>
-
-        {/* Project Counter - Enhanced visibility */}
-        <div className="absolute top-4 right-4 bg-teal-600 backdrop-blur-sm text-white px-5 py-2.5 rounded-full font-bold text-base shadow-2xl border-2 border-white/30 z-10" style={{ fontFamily: "'Poppins', sans-serif" }}>
-          {currentIndex + 1} / {projects.length}
-        </div>
       </div>
 
       {/* View All Projects Button */}
