@@ -13,7 +13,7 @@ const ProjectsCarousel = () => {
     fetchProjects();
   }, []);
 
-  // Auto-play functionality
+  // Auto-play functionality - slower transition
   useEffect(() => {
     if (!isAutoPlaying || projects.length === 0) return;
 
@@ -21,7 +21,7 @@ const ProjectsCarousel = () => {
       setCurrentIndex((prevIndex) => 
         prevIndex === projects.length - 1 ? 0 : prevIndex + 1
       );
-    }, 4000); // Change slide every 4 seconds
+    }, 7000); // Change slide every 7 seconds
 
     return () => clearInterval(interval);
   }, [isAutoPlaying, projects.length, currentIndex]);
