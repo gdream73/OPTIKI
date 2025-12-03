@@ -84,30 +84,20 @@ const ProjectsCarousel = () => {
         <div className="relative h-96 md:h-[500px] bg-gradient-to-br from-teal-50 to-cyan-50">
           {currentProject.images && currentProject.images.length > 0 ? (
             <img
+              key={currentIndex}
               src={currentProject.images[0]}
               alt={currentProject.title}
-              className="w-full h-full object-cover transition-opacity duration-500"
+              className="w-full h-full object-cover transition-opacity duration-1000 opacity-0 animate-fadeIn"
+              style={{ animation: 'fadeIn 1s ease-in forwards' }}
               onError={(e) => {
                 e.target.style.display = 'none';
                 e.target.nextElementSibling.style.display = 'flex';
               }}
             />
-          ) : null}
-          
-          {/* Fallback if no image */}
-          <div 
-            className="absolute inset-0 bg-gradient-to-br from-teal-600 to-cyan-700 hidden items-center justify-center"
-            style={{ display: !currentProject.images || currentProject.images.length === 0 ? 'flex' : 'none' }}
-          >
-            <div className="text-center text-white p-8">
-              <h3 className="text-3xl font-bold mb-2" style={{ fontFamily: "'Poppins', sans-serif" }}>
-                {currentProject.title}
-              </h3>
-              <p className="text-cyan-100" style={{ fontFamily: "'Poppins', sans-serif" }}>
-                {currentProject.project_code}
-              </p>
-            </div>
-          </div>
+          ) : (
+            /* Fallback if no image - clean background only */
+            <div className="absolute inset-0 bg-gradient-to-br from-teal-600 to-cyan-700" />
+          )}
 
           {/* Enhanced Gradient Overlay for better text readability */}
           <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
