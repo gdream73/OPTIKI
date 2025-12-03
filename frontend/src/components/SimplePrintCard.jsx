@@ -68,83 +68,89 @@ const SimplePrintCard = ({ data }) => {
           </div>
         </div>
 
-      {/* Content */}
-      <div style={{
-        display: 'grid',
-        gridTemplateColumns: '1fr 1fr',
-        gap: '20px',
-        marginTop: '30px'
-      }}>
-        {/* Contact */}
+        {/* Content */}
         <div style={{
-          background: 'rgba(255,255,255,0.95)',
-          padding: '20px',
-          borderRadius: '12px',
-          boxShadow: '0 8px 20px rgba(0,0,0,0.15)'
+          display: 'grid',
+          gridTemplateColumns: '1fr 1fr',
+          gap: '25px',
+          flex: 1
         }}>
-          <h3 style={{
-            color: '#1e40af',
-            fontSize: '16px',
-            marginBottom: '15px',
-            fontWeight: '700'
+          {/* Contact Info */}
+          <div style={{
+            background: 'rgba(255,255,255,0.95)',
+            padding: '30px',
+            borderRadius: '15px',
+            boxShadow: '0 10px 30px rgba(0,0,0,0.15)',
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: 'center'
           }}>
-            📞 ΕΠΙΚΟΙΝΩΝΙΑ
-          </h3>
-          <div style={{ marginBottom: '12px' }}>
-            <div style={{ fontSize: '10px', color: '#64748b', marginBottom: '2px' }}>EMAIL</div>
-            <div style={{ fontSize: '12px', fontWeight: '700', color: '#0f172a' }}>{data.email}</div>
+            <h3 style={{
+              color: '#0f766e',
+              fontSize: '22px',
+              marginBottom: '25px',
+              fontWeight: '700',
+              borderBottom: '3px solid #0891b2',
+              paddingBottom: '10px'
+            }}>
+              📞 ΕΠΙΚΟΙΝΩΝΙΑ
+            </h3>
+            <div style={{ marginBottom: '20px' }}>
+              <div style={{ fontSize: '12px', color: '#64748b', marginBottom: '5px', fontWeight: '600' }}>ΤΗΛΕΦΩΝΟ</div>
+              <div style={{ fontSize: '18px', fontWeight: '700', color: '#0f766e' }}>{data.phone}</div>
+            </div>
+            <div>
+              <div style={{ fontSize: '12px', color: '#64748b', marginBottom: '5px', fontWeight: '600' }}>WEBSITE</div>
+              <div style={{ fontSize: '18px', fontWeight: '700', color: '#0f766e' }}>{data.website}</div>
+            </div>
           </div>
-          <div style={{ marginBottom: '12px' }}>
-            <div style={{ fontSize: '10px', color: '#64748b', marginBottom: '2px' }}>ΤΗΛΕΦΩΝΟ</div>
-            <div style={{ fontSize: '12px', fontWeight: '700', color: '#0f172a' }}>{data.phone}</div>
-          </div>
-          <div>
-            <div style={{ fontSize: '10px', color: '#64748b', marginBottom: '2px' }}>WEBSITE</div>
-            <div style={{ fontSize: '12px', fontWeight: '700', color: '#0f172a' }}>{data.website}</div>
-          </div>
-        </div>
 
-        {/* QR */}
-        <div style={{
-          background: 'rgba(255,255,255,0.95)',
-          padding: '20px',
-          borderRadius: '12px',
-          textAlign: 'center',
-          boxShadow: '0 8px 20px rgba(0,0,0,0.15)'
-        }}>
+          {/* QR Code */}
           <div style={{
-            background: 'white',
-            padding: '15px',
-            borderRadius: '10px',
-            display: 'inline-block',
-            marginBottom: '10px'
+            background: 'rgba(255,255,255,0.95)',
+            padding: '30px',
+            borderRadius: '15px',
+            textAlign: 'center',
+            boxShadow: '0 10px 30px rgba(0,0,0,0.15)',
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: 'center',
+            alignItems: 'center'
           }}>
-            <QRCodeCanvas 
-              value={data.qrCodeUrl}
-              size={120}
-              level="H"
-            />
-          </div>
-          <div style={{
-            color: '#1e40af',
-            fontSize: '14px',
-            fontWeight: '700',
-            marginTop: '8px'
-          }}>
-            Σκανάρετε εδώ!
-          </div>
-          <div style={{
-            color: '#64748b',
-            fontSize: '11px',
-            marginTop: '6px',
-            lineHeight: '1.4'
-          }}>
-            Στοιχεία επικοινωνίας,<br/>
-            κατάλογο προϊόντων<br/>
-            & περισσότερα
+            <div style={{
+              background: 'white',
+              padding: '20px',
+              borderRadius: '15px',
+              display: 'inline-block',
+              marginBottom: '15px',
+              boxShadow: '0 5px 15px rgba(0,0,0,0.1)'
+            }}>
+              <QRCodeCanvas 
+                value={data.qrCodeUrl}
+                size={150}
+                level="H"
+              />
+            </div>
+            <div style={{
+              color: '#0f766e',
+              fontSize: '18px',
+              fontWeight: '700',
+              marginTop: '10px'
+            }}>
+              Σκανάρετε εδώ!
+            </div>
+            <div style={{
+              color: '#64748b',
+              fontSize: '13px',
+              marginTop: '8px',
+              lineHeight: '1.5'
+            }}>
+              Ψηφιακή κάρτα,<br/>
+              κατάλογο προϊόντων<br/>
+              & περισσότερα
+            </div>
           </div>
         </div>
-      </div>
 
       {/* Footer */}
       <div style={{
