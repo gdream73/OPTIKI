@@ -8,13 +8,37 @@ const SimplePrintCard = ({ data }) => {
       width: '210mm',
       height: '280mm',
       maxHeight: '280mm',
-      background: 'linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #60a5fa 100%)',
-      padding: '20px',
+      background: '#ffffff',
+      padding: '0',
       boxSizing: 'border-box',
       position: 'relative',
-      fontFamily: 'Arial, sans-serif',
+      fontFamily: "'Poppins', Arial, sans-serif",
       overflow: 'hidden'
     }}>
+      {/* Background Image - Grayscale */}
+      <div style={{
+        position: 'absolute',
+        top: 0,
+        left: 0,
+        width: '100%',
+        height: '100%',
+        backgroundImage: 'url(https://customer-assets.emergentagent.com/job_optiki-mgmt/artifacts/laaerlhy_1234.jpg)',
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+        filter: 'grayscale(100%) brightness(1.1)',
+        opacity: '0.15',
+        zIndex: 0
+      }}></div>
+      
+      {/* Content Overlay */}
+      <div style={{
+        position: 'relative',
+        zIndex: 1,
+        padding: '30px',
+        height: '100%',
+        display: 'flex',
+        flexDirection: 'column'
+      }}>
       {/* Logo */}
       <div style={{
         textAlign: 'center',
