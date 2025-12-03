@@ -46,28 +46,6 @@ const ProjectsCarousel = () => {
     }
   };
 
-  const goToPrevious = () => {
-    setIsAutoPlaying(false);
-    setCurrentIndex((prevIndex) => 
-      prevIndex === 0 ? projects.length - 1 : prevIndex - 1
-    );
-    setTimeout(() => setIsAutoPlaying(true), 5000);
-  };
-
-  const goToNext = () => {
-    setIsAutoPlaying(false);
-    setCurrentIndex((prevIndex) => 
-      prevIndex === projects.length - 1 ? 0 : prevIndex + 1
-    );
-    setTimeout(() => setIsAutoPlaying(true), 5000);
-  };
-
-  const goToSlide = (index) => {
-    setIsAutoPlaying(false);
-    setCurrentIndex(index);
-    setTimeout(() => setIsAutoPlaying(true), 5000);
-  };
-
   if (loading) {
     return (
       <div className="w-full h-96 bg-gradient-to-r from-teal-100 to-cyan-100 rounded-2xl flex items-center justify-center">
