@@ -39,37 +39,34 @@ const SimplePrintCard = ({ data }) => {
         display: 'flex',
         flexDirection: 'column'
       }}>
-      {/* Logo */}
-      <div style={{
-        textAlign: 'center',
-        marginBottom: '25px'
-      }}>
+        {/* Logo & Header */}
         <div style={{
-          background: 'white',
-          display: 'inline-block',
-          padding: '15px 30px',
-          borderRadius: '12px',
-          boxShadow: '0 8px 20px rgba(0,0,0,0.2)'
+          textAlign: 'center',
+          marginBottom: '35px',
+          background: 'rgba(255, 255, 255, 0.95)',
+          padding: '25px',
+          borderRadius: '15px',
+          boxShadow: '0 10px 30px rgba(0,0,0,0.15)'
         }}>
           <img 
             src="/optiki_logo.png" 
             alt="Optiki Logo" 
             style={{
-              width: '200px',
+              width: '220px',
               height: 'auto',
-              display: 'block'
+              display: 'block',
+              margin: '0 auto 15px auto'
             }}
           />
+          <div style={{
+            color: '#0f766e',
+            fontSize: '20px',
+            fontWeight: '700',
+            marginTop: '10px'
+          }}>
+            {data.description}
+          </div>
         </div>
-        <div style={{
-          color: 'white',
-          fontSize: '18px',
-          marginTop: '12px',
-          fontWeight: '600'
-        }}>
-          {data.description}
-        </div>
-      </div>
 
       {/* Content */}
       <div style={{
