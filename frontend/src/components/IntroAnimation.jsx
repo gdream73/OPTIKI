@@ -84,27 +84,27 @@ const IntroAnimation = ({ onComplete }) => {
         </div>
 
         {/* Text animations */}
-        <div className="space-y-4">
-          {/* Company name */}
+        <div className="space-y-6 max-w-4xl mx-auto px-8">
+          {/* Name */}
           <div
             className={`transform transition-all duration-700 delay-300 ${
               phase === 'logo' ? 'translate-y-10 opacity-0' : 'translate-y-0 opacity-100'
             }`}
           >
-            <h1 className="text-7xl font-black text-white mb-2 tracking-tight" style={{ fontFamily: "'Playfair Display', 'Georgia', serif" }}>
-              Optiki.eu
+            <h1 className="text-5xl md:text-6xl font-bold text-white mb-2 tracking-wide" style={{ fontFamily: "'Playfair Display', 'Georgia', serif", letterSpacing: '2px' }}>
+              ΔΡΙΜΑΛΑΣ ΗΛ. ΓΕΩΡΓΙΟΣ
             </h1>
           </div>
 
-          {/* Description */}
+          {/* Company name */}
           <div
             className={`transform transition-all duration-700 delay-500 ${
               phase === 'logo' ? 'translate-y-10 opacity-0' : 'translate-y-0 opacity-100'
             }`}
           >
-            <p className="text-2xl text-cyan-100 font-light tracking-wider" style={{ fontFamily: "'Montserrat', 'Arial', sans-serif" }}>
-              Εφαρμογές Πληροφοριακών Πινακίδων
-            </p>
+            <h2 className="text-3xl font-semibold text-cyan-100 mb-4" style={{ fontFamily: "'Poppins', sans-serif" }}>
+              Optiki.eu
+            </h2>
           </div>
 
           {/* Decorative line */}
@@ -113,17 +113,28 @@ const IntroAnimation = ({ onComplete }) => {
               phase === 'logo' ? 'scale-x-0 opacity-0' : 'scale-x-100 opacity-100'
             }`}
           >
-            <div className="h-1 w-40 bg-gradient-to-r from-transparent via-white to-transparent mx-auto rounded-full shadow-lg" />
+            <div className="h-1 w-48 bg-gradient-to-r from-transparent via-white to-transparent mx-auto rounded-full shadow-lg" />
           </div>
 
-          {/* Tagline */}
+          {/* Personal Description */}
           <div
             className={`transform transition-all duration-700 delay-900 ${
               phase === 'logo' ? 'translate-y-10 opacity-0' : 'translate-y-0 opacity-100'
             }`}
           >
-            <p className="text-xl text-cyan-200 font-light tracking-widest" style={{ fontFamily: "'Lato', 'Helvetica', sans-serif" }}>
-              Μελέτη • Σχεδιασμός • Κατασκευή
+            <p className="text-lg md:text-xl text-white leading-relaxed font-light max-w-3xl mx-auto" style={{ fontFamily: "'Georgia', 'Times New Roman', serif", lineHeight: '1.8' }}>
+              Ασχολούμαι επαγγελματικά με τη μελέτη, τον σχεδιασμό και την κατασκευή πληροφοριακών πινακίδων και επιγραφών για κτιριακές εγκαταστάσεις και αστικές εφαρμογές, με έμφαση σε δήμους, δημόσιους φορείς και οργανωμένους χώρους.
+            </p>
+          </div>
+
+          {/* Mission Statement */}
+          <div
+            className={`transform transition-all duration-700 delay-1100 ${
+              phase === 'logo' ? 'translate-y-10 opacity-0' : 'translate-y-0 opacity-100'
+            }`}
+          >
+            <p className="text-base md:text-lg text-cyan-100 leading-relaxed font-normal max-w-3xl mx-auto" style={{ fontFamily: "'Georgia', 'Times New Roman', serif", lineHeight: '1.8', fontStyle: 'italic' }}>
+              Στόχος της δουλειάς μου είναι οι πόλεις να γίνονται πιο ασφαλείς, πιο λειτουργικές και πιο κατανοητές για τον πολίτη και τον επισκέπτη, μέσα από σύγχρονη, ευανάγνωστη και αισθητικά προσεγμένη σήμανση.
             </p>
           </div>
         </div>
