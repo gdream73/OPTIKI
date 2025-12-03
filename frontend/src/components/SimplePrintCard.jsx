@@ -152,28 +152,30 @@ const SimplePrintCard = ({ data }) => {
           </div>
         </div>
 
-      {/* Footer */}
-      <div style={{
-        background: 'rgba(255,255,255,0.95)',
-        padding: '15px',
-        borderRadius: '12px',
-        textAlign: 'center',
-        marginTop: '25px',
-        boxShadow: '0 8px 20px rgba(0,0,0,0.15)'
-      }}>
+        {/* Footer */}
         <div style={{
-          color: '#1e40af',
-          fontSize: '12px',
-          fontWeight: '600'
+          background: 'rgba(255,255,255,0.95)',
+          padding: '20px',
+          borderRadius: '15px',
+          textAlign: 'center',
+          marginTop: '25px',
+          boxShadow: '0 10px 30px rgba(0,0,0,0.15)'
         }}>
-          🏛️ Κτηριακές & Αστικές Εφαρμογές • Μελέτη • Σχεδιασμός • Κατασκευή
-        </div>
-        <div style={{
-          color: '#64748b',
-          fontSize: '10px',
-          marginTop: '4px'
-        }}>
-          © 2025 Optiki.eu
+          <div style={{
+            color: '#0f766e',
+            fontSize: '14px',
+            fontWeight: '700'
+          }}>
+            🏛️ Κτηριακές & Αστικές Εφαρμογές • Μελέτη • Σχεδιασμός • Κατασκευή
+          </div>
+          <div style={{
+            color: '#64748b',
+            fontSize: '12px',
+            marginTop: '6px',
+            fontWeight: '600'
+          }}>
+            © 2025 Optiki.eu
+          </div>
         </div>
       </div>
     </div>
