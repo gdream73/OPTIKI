@@ -159,38 +159,6 @@ const ProjectsCarousel = () => {
             )}
           </div>
 
-          {/* Navigation Buttons - Improved visibility */}
-          <button
-            onClick={goToPrevious}
-            className="absolute left-4 top-1/2 -translate-y-1/2 bg-white hover:bg-teal-600 text-teal-700 hover:text-white rounded-full p-4 shadow-2xl transition-all duration-200 hover:scale-110 border-2 border-white z-20"
-            aria-label="Previous slide"
-          >
-            <ChevronLeft className="h-7 w-7 stroke-[3]" />
-          </button>
-          
-          <button
-            onClick={goToNext}
-            className="absolute right-4 top-1/2 -translate-y-1/2 bg-white hover:bg-teal-600 text-teal-700 hover:text-white rounded-full p-4 shadow-2xl transition-all duration-200 hover:scale-110 border-2 border-white z-20"
-            aria-label="Next slide"
-          >
-            <ChevronRight className="h-7 w-7 stroke-[3]" />
-          </button>
-        </div>
-
-        {/* Dots Indicator - Enhanced visibility */}
-        <div className="absolute bottom-24 left-1/2 -translate-x-1/2 flex gap-3 bg-black/60 backdrop-blur-md px-5 py-3 rounded-full shadow-2xl border-2 border-white/20 z-10">
-          {projects.map((_, index) => (
-            <button
-              key={index}
-              onClick={() => goToSlide(index)}
-              className={`transition-all duration-300 rounded-full ${
-                index === currentIndex
-                  ? 'w-10 h-4 bg-white shadow-lg'
-                  : 'w-4 h-4 bg-white/60 hover:bg-white/90 hover:scale-110'
-              }`}
-              aria-label={`Go to slide ${index + 1}`}
-            />
-          ))}
         </div>
 
         {/* Project Counter - Enhanced visibility */}
