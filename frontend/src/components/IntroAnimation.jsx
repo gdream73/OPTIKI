@@ -8,17 +8,17 @@ const IntroAnimation = ({ onComplete }) => {
     // Logo animation phase - πιο αργά
     const logoTimer = setTimeout(() => {
       setPhase('text');
-    }, 2500);
+    }, 3000);
 
-    // Text animation phase - περισσότερο χρόνο για ανάγνωση
+    // Text animation phase - περισσότερο χρόνο για ανάγνωση (15 δευτερόλεπτα)
     const textTimer = setTimeout(() => {
       setPhase('fadeout');
-    }, 9000);
+    }, 14000);
 
-    // Complete animation - περισσότερος χρόνος συνολικά (10 δευτερόλεπτα)
+    // Complete animation - 15 δευτερόλεπτα συνολικά
     const completeTimer = setTimeout(() => {
       onComplete();
-    }, 10000);
+    }, 15000);
 
     return () => {
       clearTimeout(logoTimer);
