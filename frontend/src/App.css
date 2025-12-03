@@ -130,3 +130,17 @@ input[type='number'] {
 .animate-shine {
   animation: shine 3s ease-in-out infinite;
 }
+
+/* Carousel Fade Animation */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 1s ease-in forwards;
+}
