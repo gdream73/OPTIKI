@@ -23,6 +23,7 @@ class ProjectCreate(BaseModel):
     category: str
     images: List[str] = []
     order: int = 0
+    featured: bool = False
 
 class ProjectUpdate(BaseModel):
     title: Optional[str] = None
