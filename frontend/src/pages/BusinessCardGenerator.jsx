@@ -450,7 +450,7 @@ const BusinessCardGenerator = () => {
                   <input
                     type="email"
                     required
-                    className="w-full px-4 py-3 border-2 border-slate-200 rounded-lg focus:border-blue-500 focus:outline-none transition-colors"
+                    className="w-full px-4 py-3 border-2 border-slate-200 rounded-lg focus:border-teal-600 focus:outline-none transition-colors"
                     placeholder="email@example.com"
                   />
                 </div>
