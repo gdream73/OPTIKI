@@ -291,7 +291,7 @@ const MaintenanceService = () => {
 
               <Button
                 type="submit"
-                className="w-full bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-semibold py-6 text-lg shadow-lg hover:shadow-xl transition-all duration-200"
+                className="w-full bg-gradient-to-r from-teal-600 to-cyan-700 hover:from-teal-700 hover:to-cyan-800 text-white font-semibold py-6 text-lg shadow-lg hover:shadow-xl transition-all duration-200"
               >
                 <Mail className="mr-2 h-5 w-5" />
                 Αποστολή Αιτήματος
@@ -302,7 +302,7 @@ const MaintenanceService = () => {
               <p className="text-slate-600 mb-4">Ή καλέστε μας απευθείας:</p>
               <a 
                 href="tel:6938750171"
-                className="inline-flex items-center justify-center gap-2 text-blue-700 hover:text-blue-800 font-bold text-xl bg-blue-50 hover:bg-blue-100 px-8 py-4 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg"
+                className="inline-flex items-center justify-center gap-2 text-teal-700 hover:text-teal-800 font-bold text-xl bg-teal-50 hover:bg-teal-100 px-8 py-4 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg"
               >
                 <Phone className="h-6 w-6" />
                 6938750171
