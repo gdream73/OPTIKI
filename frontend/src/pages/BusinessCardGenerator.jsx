@@ -132,7 +132,7 @@ const BusinessCardGenerator = () => {
           <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12 border-2 border-cyan-100 mb-12">
             <div className="max-w-5xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-bold text-teal-900 mb-3 text-center" style={{ fontFamily: "'Georgia', 'Times New Roman', serif" }}>
-                Ολοκληρωμένες Λύσεις Πληροφοριακών Πινακίδων – Optiki
+                Ολοκληρωμένες Λύσεις Πληροφοριακών Πινακίδων Optiki
               </h2>
               
               <div className="h-1 w-24 bg-gradient-to-r from-teal-600 to-cyan-600 mx-auto mb-10 rounded-full"></div>
