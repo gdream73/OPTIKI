@@ -166,7 +166,8 @@ const AdminPanel = () => {
       code: project.code || '',
       category: project.category,
       images: project.images || [],
-      order: project.order || 0
+      order: project.order || 0,
+      featured: project.featured || false
     });
     setShowForm(true);
   };
