@@ -14,6 +14,7 @@ class Project(BaseModel):
     images: List[str] = []  # URLs or base64 strings
     date_created: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
     order: int = 0
+    featured: bool = False  # Show in carousel on homepage
     
 class ProjectCreate(BaseModel):
     title: str
