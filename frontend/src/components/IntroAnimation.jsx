@@ -121,25 +121,25 @@ const IntroAnimation = ({ onComplete }) => {
             <div className="h-1 w-48 bg-gradient-to-r from-transparent via-white to-transparent mx-auto rounded-full shadow-lg" />
           </div>
 
-          {/* Personal Description */}
+          {/* Mission Statement - Only text */}
           <div
             className={`transform transition-all duration-700 delay-900 ${
               phase === 'logo' ? 'translate-y-10 opacity-0' : 'translate-y-0 opacity-100'
             }`}
           >
-            <p className="text-lg md:text-xl text-white leading-relaxed font-light max-w-3xl mx-auto" style={{ fontFamily: "'Georgia', 'Times New Roman', serif", lineHeight: '1.8' }}>
-              Ασχολούμαι επαγγελματικά με τη μελέτη, τον σχεδιασμό και την κατασκευή πληροφοριακών πινακίδων και επιγραφών για κτιριακές εγκαταστάσεις και αστικές εφαρμογές, με έμφαση σε δήμους, δημόσιους φορείς και οργανωμένους χώρους.
+            <p className="text-lg md:text-xl text-white leading-relaxed font-normal max-w-3xl mx-auto" style={{ fontFamily: "'Georgia', 'Times New Roman', serif", lineHeight: '1.9' }}>
+              Στόχος της δουλειάς μου είναι οι πόλεις να γίνονται πιο ασφαλείς, πιο λειτουργικές και πιο κατανοητές για τον πολίτη και τον επισκέπτη, μέσα από σύγχρονη, ευανάγνωστη και αισθητικά προσεγμένη σήμανση.
             </p>
           </div>
 
-          {/* Mission Statement */}
+          {/* Skip hint */}
           <div
             className={`transform transition-all duration-700 delay-1100 ${
               phase === 'logo' ? 'translate-y-10 opacity-0' : 'translate-y-0 opacity-100'
             }`}
           >
-            <p className="text-base md:text-lg text-cyan-100 leading-relaxed font-normal max-w-3xl mx-auto" style={{ fontFamily: "'Georgia', 'Times New Roman', serif", lineHeight: '1.8', fontStyle: 'italic' }}>
-              Στόχος της δουλειάς μου είναι οι πόλεις να γίνονται πιο ασφαλείς, πιο λειτουργικές και πιο κατανοητές για τον πολίτη και τον επισκέπτη, μέσα από σύγχρονη, ευανάγνωστη και αισθητικά προσεγμένη σήμανση.
+            <p className="text-sm text-cyan-200/70 font-light mt-8" style={{ fontFamily: "'Poppins', sans-serif" }}>
+              Πατήστε οπουδήποτε για να συνεχίσετε
             </p>
           </div>
         </div>
