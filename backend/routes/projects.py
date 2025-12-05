@@ -41,6 +41,13 @@ async def get_categories():
     categories = list(set([p["category"] for p in projects if "category" in p]))
     return {"categories": sorted(categories)}
 
+# Get featured projects for carousel (public)
+@router.get("/featured/list", response_model=List[Project])
+async def get_featured_projects():
+    db = get_db()
+    projects = await db.projects.find({"featured": True}, {"_id": 0}).sort("order", 1).to_list(100)
+    return projects
+
 # Create project (admin only - will add auth later)
 @router.post("/", response_model=Project)
 async def create_project(project_data: ProjectCreate):
