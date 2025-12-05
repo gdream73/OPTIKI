@@ -29,18 +29,12 @@ const ProjectsCarousel = () => {
   const fetchProjects = async () => {
     setLoading(true);
     try {
-      const response = await fetch(`${API_URL}/api/projects/`);
+      const response = await fetch(`${API_URL}/api/projects/featured/list`);
       const data = await response.json();
-      // Sort by order if available, otherwise by date
-      const sortedProjects = data.sort((a, b) => {
-        if (a.order !== undefined && b.order !== undefined) {
-          return a.order - b.order;
-        }
-        return new Date(b.date_created) - new Date(a.date_created);
-      });
-      setProjects(sortedProjects);
+      // Already sorted by order from backend
+      setProjects(data);
     } catch (error) {
-      console.error('Error fetching projects:', error);
+      console.error('Error fetching featured projects:', error);
     } finally {
       setLoading(false);
     }
