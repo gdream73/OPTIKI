@@ -81,10 +81,10 @@ const ProjectsGallery = () => {
         <div className="mb-8 flex flex-wrap gap-3 justify-center">
           <Badge
             onClick={() => setSelectedCategory('all')}
-            className={`cursor-pointer px-6 py-2 text-base ${
+            className={`cursor-pointer px-6 py-2 text-base transition-all duration-200 ${
               selectedCategory === 'all'
-                ? 'bg-blue-600 text-white'
-                : 'bg-white text-slate-700 hover:bg-slate-100'
+                ? 'bg-teal-600 text-white shadow-md'
+                : 'bg-white text-slate-700 hover:bg-slate-100 border border-slate-200'
             }`}
           >
             Όλα
@@ -93,10 +93,10 @@ const ProjectsGallery = () => {
             <Badge
               key={category}
               onClick={() => setSelectedCategory(category)}
-              className={`cursor-pointer px-6 py-2 text-base ${
+              className={`cursor-pointer px-6 py-2 text-base transition-all duration-200 ${
                 selectedCategory === category
-                  ? 'bg-blue-600 text-white'
-                  : 'bg-white text-slate-700 hover:bg-slate-100'
+                  ? 'bg-teal-600 text-white shadow-md'
+                  : 'bg-white text-slate-700 hover:bg-slate-100 border border-slate-200'
               }`}
             >
               {category}
