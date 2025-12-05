@@ -462,7 +462,7 @@ const BusinessCardGenerator = () => {
                   <textarea
                     required
                     rows="5"
-                    className="w-full px-4 py-3 border-2 border-slate-200 rounded-lg focus:border-blue-500 focus:outline-none transition-colors resize-none"
+                    className="w-full px-4 py-3 border-2 border-slate-200 rounded-lg focus:border-teal-600 focus:outline-none transition-colors resize-none"
                     placeholder="Πείτε μας πώς μπορούμε να σας βοηθήσουμε..."
                   ></textarea>
                 </div>
