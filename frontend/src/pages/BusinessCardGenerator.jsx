@@ -128,65 +128,133 @@ const BusinessCardGenerator = () => {
       <main className="container mx-auto px-4 py-12">
         <div className="max-w-6xl mx-auto">
           
-          {/* Company Introduction Section */}
+          {/* Services Section */}
           <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12 border-2 border-cyan-100 mb-12">
-            <div className="max-w-4xl mx-auto">
-              <h2 className="text-3xl md:text-4xl font-bold text-teal-900 mb-6 text-center" style={{ fontFamily: "'Poppins', sans-serif" }}>
-                Ολοκληρωμένες Λύσεις Πληροφοριακών Πινακίδων
+            <div className="max-w-5xl mx-auto">
+              <h2 className="text-3xl md:text-4xl font-bold text-teal-900 mb-3 text-center" style={{ fontFamily: "'Poppins', sans-serif" }}>
+                Ολοκληρωμένες Λύσεις Πληροφοριακών Πινακίδων – Optiki
               </h2>
               
-              <p className="text-lg text-slate-700 leading-relaxed mb-8 text-center" style={{ fontFamily: "'Poppins', sans-serif" }}>
-                Η Optiki προσφέρει ολοκληρωμένες λύσεις στις εφαρμογές πληροφοριακών πινακίδων, 
-                με εξειδίκευση στη μελέτη, τον σχεδιασμό και την κατασκευή υψηλής ποιότητας επιγραφών 
-                για κτιριακές και αστικές εφαρμογές. Με έμφαση στην ασφάλεια, την ποιότητα και το περιβάλλον, 
-                διασφαλίζουμε αξιόπιστα και άρτια αποτελέσματα.
-              </p>
+              <div className="h-1 w-24 bg-gradient-to-r from-teal-600 to-cyan-600 mx-auto mb-10 rounded-full"></div>
 
-              <div className="grid md:grid-cols-2 gap-6">
-                <div className="flex gap-4 items-start bg-gradient-to-br from-cyan-50 to-cyan-100 p-5 rounded-xl border border-cyan-200">
-                  <div className="flex-shrink-0 bg-cyan-600 text-white rounded-full w-10 h-10 flex items-center justify-center font-bold text-lg">
-                    ✓
-                  </div>
-                  <div>
-                    <h3 className="font-bold text-cyan-900 mb-1" style={{ fontFamily: "'Poppins', sans-serif" }}>Πιστοποιημένα Σήματα</h3>
-                    <p className="text-sm text-slate-700" style={{ fontFamily: "'Poppins', sans-serif" }}>Με επίσημη έγκριση από το Υπουργείο Μεταφορών</p>
+              <div className="space-y-6">
+                {/* Service 1 */}
+                <div className="bg-gradient-to-br from-teal-50 to-cyan-50 p-6 rounded-xl border-2 border-teal-200 hover:shadow-lg transition-all duration-300">
+                  <div className="flex gap-4 items-start">
+                    <div className="flex-shrink-0 text-4xl">🛣️</div>
+                    <div className="flex-1">
+                      <h3 className="font-bold text-xl text-teal-900 mb-3" style={{ fontFamily: "'Poppins', sans-serif" }}>
+                        Πινακίδες & Σήμανση Πόλης
+                      </h3>
+                      <ul className="space-y-2 text-slate-700" style={{ fontFamily: "'Poppins', sans-serif" }}>
+                        <li className="flex items-start gap-2">
+                          <span className="text-teal-600 mt-1">•</span>
+                          <span>Νέες ή αντικατάσταση παλιών</span>
+                        </li>
+                        <li className="flex items-start gap-2">
+                          <span className="text-teal-600 mt-1">•</span>
+                          <span>Δρόμοι, πλατείες, σχολεία, πάρκα</span>
+                        </li>
+                      </ul>
+                    </div>
                   </div>
                 </div>
 
-                <div className="flex gap-4 items-start bg-gradient-to-br from-green-50 to-green-100 p-5 rounded-xl border border-green-200">
-                  <div className="flex-shrink-0 bg-green-600 text-white rounded-full w-10 h-10 flex items-center justify-center font-bold text-lg">
-                    ✓
-                  </div>
-                  <div>
-                    <h3 className="font-bold text-green-900 mb-1" style={{ fontFamily: "'Poppins', sans-serif" }}>Οικολογικά Υλικά</h3>
-                    <p className="text-sm text-slate-700" style={{ fontFamily: "'Poppins', sans-serif" }}>Χρώματα ασφαλή και φιλικά προς το περιβάλλον</p>
+                {/* Service 2 */}
+                <div className="bg-gradient-to-br from-emerald-50 to-green-50 p-6 rounded-xl border-2 border-emerald-200 hover:shadow-lg transition-all duration-300">
+                  <div className="flex gap-4 items-start">
+                    <div className="flex-shrink-0 text-4xl">✅</div>
+                    <div className="flex-1">
+                      <h3 className="font-bold text-xl text-emerald-900 mb-3" style={{ fontFamily: "'Poppins', sans-serif" }}>
+                        Πιστοποιημένες Πινακίδες ΚΟΚ
+                      </h3>
+                      <ul className="space-y-2 text-slate-700" style={{ fontFamily: "'Poppins', sans-serif" }}>
+                        <li className="flex items-start gap-2">
+                          <span className="text-emerald-600 mt-1">•</span>
+                          <span>Επίσημη έγκριση</span>
+                        </li>
+                        <li className="flex items-start gap-2">
+                          <span className="text-emerald-600 mt-1">•</span>
+                          <span>Ανθεκτικές & ασφαλείς</span>
+                        </li>
+                      </ul>
+                    </div>
                   </div>
                 </div>
 
-                <div className="flex gap-4 items-start bg-gradient-to-br from-teal-50 to-teal-100 p-5 rounded-xl border border-teal-200">
-                  <div className="flex-shrink-0 bg-teal-600 text-white rounded-full w-10 h-10 flex items-center justify-center font-bold text-lg">
-                    ✓
-                  </div>
-                  <div>
-                    <h3 className="font-bold text-teal-900 mb-1" style={{ fontFamily: "'Poppins', sans-serif" }}>Ανακυκλώσιμα Υλικά</h3>
-                    <p className="text-sm text-slate-700" style={{ fontFamily: "'Poppins', sans-serif" }}>Υψηλή αντοχή με μειωμένο περιβαλλοντικό αποτύπωμα</p>
+                {/* Service 3 */}
+                <div className="bg-gradient-to-br from-blue-50 to-cyan-50 p-6 rounded-xl border-2 border-blue-200 hover:shadow-lg transition-all duration-300">
+                  <div className="flex gap-4 items-start">
+                    <div className="flex-shrink-0 text-4xl">🛡️</div>
+                    <div className="flex-1">
+                      <h3 className="font-bold text-xl text-blue-900 mb-3" style={{ fontFamily: "'Poppins', sans-serif" }}>
+                        Ειδικές Μεμβράνες Επαναφοράς
+                      </h3>
+                      <ul className="space-y-2 text-slate-700" style={{ fontFamily: "'Poppins', sans-serif" }}>
+                        <li className="flex items-start gap-2">
+                          <span className="text-blue-600 mt-1">•</span>
+                          <span>Ανακαίνιση βανδαλισμένων / ξεθωριασμένων πινακίδων</span>
+                        </li>
+                        <li className="flex items-start gap-2">
+                          <span className="text-blue-600 mt-1">•</span>
+                          <span>Εξοικονόμηση κόστους για τον Δήμο</span>
+                        </li>
+                      </ul>
+                    </div>
                   </div>
                 </div>
 
-                <div className="flex gap-4 items-start bg-gradient-to-br from-amber-50 to-amber-100 p-5 rounded-xl border border-amber-200">
-                  <div className="flex-shrink-0 bg-amber-600 text-white rounded-full w-10 h-10 flex items-center justify-center font-bold text-lg">
-                    ✓
-                  </div>
-                  <div>
-                    <h3 className="font-bold text-amber-900 mb-1" style={{ fontFamily: "'Poppins', sans-serif" }}>Κορυφαία Ποιότητα</h3>
-                    <p className="text-sm text-slate-700" style={{ fontFamily: "'Poppins', sans-serif" }}>Ανθεκτικότητα και άριστη αισθητική κατασκευή</p>
+                {/* Service 4 */}
+                <div className="bg-gradient-to-br from-amber-50 to-orange-50 p-6 rounded-xl border-2 border-amber-200 hover:shadow-lg transition-all duration-300">
+                  <div className="flex gap-4 items-start">
+                    <div className="flex-shrink-0 text-4xl">🏛️</div>
+                    <div className="flex-1">
+                      <h3 className="font-bold text-xl text-amber-900 mb-3" style={{ fontFamily: "'Poppins', sans-serif" }}>
+                        Επιγραφές Κτιρίων & Υπηρεσιών
+                      </h3>
+                      <ul className="space-y-2 text-slate-700" style={{ fontFamily: "'Poppins', sans-serif" }}>
+                        <li className="flex items-start gap-2">
+                          <span className="text-amber-600 mt-1">•</span>
+                          <span>Σχολεία, ΚΕΠ, παιδικοί σταθμοί, δημοτικά κτίρια</span>
+                        </li>
+                        <li className="flex items-start gap-2">
+                          <span className="text-amber-600 mt-1">•</span>
+                          <span>Καθαρή, μοντέρνα εικόνα</span>
+                        </li>
+                      </ul>
+                    </div>
                   </div>
                 </div>
-              </div>
 
-              <div className="mt-6 bg-gradient-to-r from-teal-600 via-cyan-600 to-teal-700 text-white p-6 rounded-xl text-center shadow-lg">
-                <h3 className="font-bold text-xl mb-2" style={{ fontFamily: "'Poppins', sans-serif" }}>Πλήρης Μελέτη & Υλοποίηση</h3>
-                <p className="text-cyan-100" style={{ fontFamily: "'Poppins', sans-serif" }}>Σχεδιασμός προσαρμοσμένος στις ανάγκες κάθε έργου</p>
+                {/* Service 5 */}
+                <div className="bg-gradient-to-br from-purple-50 to-indigo-50 p-6 rounded-xl border-2 border-purple-200 hover:shadow-lg transition-all duration-300">
+                  <div className="flex gap-4 items-start">
+                    <div className="flex-shrink-0 text-4xl">📋</div>
+                    <div className="flex-1">
+                      <h3 className="font-bold text-xl text-purple-900 mb-3" style={{ fontFamily: "'Poppins', sans-serif" }}>
+                        Μελέτη & Προτάσεις για Δημόσιους Φορείς και Ιδρύματα
+                      </h3>
+                      <ul className="space-y-2 text-slate-700" style={{ fontFamily: "'Poppins', sans-serif" }}>
+                        <li className="flex items-start gap-2">
+                          <span className="text-purple-600 mt-1">•</span>
+                          <span>Καταγραφή αναγκών σε Δήμους, Νοσοκομεία, Σχολεία, Εκπαιδευτικά Ιδρύματα και άλλους δημόσιους χώρους</span>
+                        </li>
+                        <li className="flex items-start gap-2">
+                          <span className="text-purple-600 mt-1">•</span>
+                          <span>Προτάσεις λύσεων προσαρμοσμένες στις ιδιαίτερες απαιτήσεις κάθε φορέα</span>
+                        </li>
+                        <li className="flex items-start gap-2">
+                          <span className="text-purple-600 mt-1">•</span>
+                          <span>Παράδοση έτοιμων φακέλων με δείγματα και μελέτες</span>
+                        </li>
+                        <li className="flex items-start gap-2">
+                          <span className="text-purple-600 mt-1">•</span>
+                          <span>Υποστήριξη στην υλοποίηση και εφαρμογή, ώστε να εξοικονομείται χρόνος και πόροι</span>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
