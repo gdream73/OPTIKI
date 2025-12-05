@@ -32,6 +32,7 @@ class ProjectUpdate(BaseModel):
     category: Optional[str] = None
     images: Optional[List[str]] = None
     order: Optional[int] = None
+    featured: Optional[bool] = None
 
 class AdminLogin(BaseModel):
     username: str
