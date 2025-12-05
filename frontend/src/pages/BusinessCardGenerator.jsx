@@ -233,25 +233,6 @@ const BusinessCardGenerator = () => {
                     Κατέβασμα QR Code
                   </Button>
                 </div>
-
-                {/* Navigation Buttons - Petrol Style */}
-                <div className="flex flex-col sm:flex-row gap-4 justify-center max-w-3xl mx-auto mt-8">
-                  <Button
-                    onClick={() => navigate('/projects')}
-                    className="bg-gradient-to-r from-teal-600 to-cyan-700 hover:from-cyan-500 hover:to-teal-600 text-white font-semibold px-8 py-4 text-base shadow-md hover:shadow-xl transition-all duration-300 rounded-lg border-2 border-cyan-600"
-                  >
-                    <FileText className="mr-2 h-5 w-5" />
-                    Τα Έργα μας
-                  </Button>
-                  
-                  <Button
-                    onClick={() => navigate('/maintenance')}
-                    className="bg-gradient-to-r from-teal-600 to-cyan-700 hover:from-cyan-500 hover:to-teal-600 text-white font-semibold px-8 py-4 text-base shadow-md hover:shadow-xl transition-all duration-300 rounded-lg border-2 border-cyan-600"
-                  >
-                    <span className="mr-2">🆕</span>
-                    Υπηρεσία Συντήρησης
-                  </Button>
-                </div>
               </div>
             </div>
 
