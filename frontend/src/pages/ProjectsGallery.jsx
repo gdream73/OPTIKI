@@ -122,20 +122,25 @@ const ProjectsGallery = () => {
                 className="group cursor-pointer overflow-hidden hover:shadow-2xl transition-all duration-300"
                 onClick={() => openLightbox(project)}
               >
-                <div className="relative h-64 bg-slate-200 overflow-hidden">
+                <div className="relative h-64 bg-gradient-to-br from-slate-100 to-slate-200 overflow-hidden">
                   {project.images && project.images.length > 0 ? (
                     <img
                       src={project.images[0]}
                       alt={project.title}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                      onError={(e) => {
+                        e.target.style.display = 'none';
+                        e.target.nextElementSibling.style.display = 'flex';
+                      }}
                     />
-                  ) : (
-                    <div className="w-full h-full flex items-center justify-center text-slate-400 text-6xl">
-                      📸
-                    </div>
-                  )}
-                  <div className="absolute top-4 right-4">
-                    <Badge className="bg-blue-600 text-white">
+                  ) : null}
+                  <div className="w-full h-full flex items-center justify-center text-slate-400 text-6xl" style={{ display: project.images && project.images.length > 0 ? 'none' : 'flex' }}>
+                    📸
+                  </div>
+                  <div className="absolute top-4 right-4 z-10">
+                    <Badge className="bg-teal-600 text-white">
                       {project.category}
                     </Badge>
                   </div>
