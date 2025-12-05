@@ -402,13 +402,13 @@ const BusinessCardGenerator = () => {
       </main>
 
       {/* Contact Section */}
-      <section className="py-20 bg-gradient-to-br from-slate-50 to-blue-50">
+      <section className="py-20 bg-gradient-to-br from-slate-50 to-cyan-50">
         <div className="container mx-auto px-4">
           <div className="max-w-2xl mx-auto">
-            <Card className="p-8 shadow-2xl border-2 border-slate-200">
+            <Card className="p-8 shadow-2xl border-2 border-cyan-100">
               <div className="text-center mb-8">
-                <div className="inline-flex p-4 bg-blue-100 rounded-full mb-4">
-                  <Mail className="h-8 w-8 text-blue-600" />
+                <div className="inline-flex p-4 bg-teal-100 rounded-full mb-4">
+                  <Mail className="h-8 w-8 text-teal-600" />
                 </div>
                 <h2 className="text-3xl font-bold text-slate-900 mb-2">
                   Επικοινωνήστε μαζί μας
