@@ -154,8 +154,8 @@ const MaintenanceService = () => {
             </Card>
 
             <Card className="p-6 hover:shadow-xl transition-shadow">
-              <div className="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
-                <CheckCircle className="h-6 w-6 text-blue-600" />
+              <div className="bg-cyan-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                <CheckCircle className="h-6 w-6 text-cyan-600" />
               </div>
               <h3 className="text-xl font-bold text-slate-900 mb-2">
                 Anti-Graffiti Προστασία
@@ -166,8 +166,8 @@ const MaintenanceService = () => {
             </Card>
 
             <Card className="p-6 hover:shadow-xl transition-shadow">
-              <div className="bg-purple-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
-                <CheckCircle className="h-6 w-6 text-purple-600" />
+              <div className="bg-teal-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                <CheckCircle className="h-6 w-6 text-teal-600" />
               </div>
               <h3 className="text-xl font-bold text-slate-900 mb-2">
                 Πλήρης Τεκμηρίωση
