@@ -195,6 +195,10 @@ const BusinessCardGenerator = () => {
                           <span className="text-blue-600 mt-1">•</span>
                           <span>Ανακαίνιση βανδαλισμένων / ξεθωριασμένων πινακίδων</span>
                         </li>
+                        <li className="flex items-start gap-2">
+                          <span className="text-blue-600 mt-1">•</span>
+                          <span>Εξοικονόμηση κόστους</span>
+                        </li>
                       </ul>
                     </div>
                   </div>
