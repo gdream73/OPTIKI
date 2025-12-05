@@ -131,7 +131,7 @@ const BusinessCardGenerator = () => {
           {/* Services Section */}
           <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12 border-2 border-cyan-100 mb-12">
             <div className="max-w-5xl mx-auto">
-              <h2 className="text-3xl md:text-4xl font-bold text-teal-900 mb-3 text-center" style={{ fontFamily: "'Poppins', sans-serif" }}>
+              <h2 className="text-3xl md:text-4xl font-bold text-teal-900 mb-3 text-center" style={{ fontFamily: "'Georgia', 'Times New Roman', serif" }}>
                 Ολοκληρωμένες Λύσεις Πληροφοριακών Πινακίδων – Optiki
               </h2>
               
