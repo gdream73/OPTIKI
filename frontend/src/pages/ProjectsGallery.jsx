@@ -106,9 +106,17 @@ const ProjectsGallery = () => {
 
         {/* Projects Grid */}
         {loading ? (
-          <div className="text-center py-20">
-            <div className="animate-spin rounded-full h-16 w-16 border-4 border-blue-600 border-t-transparent mx-auto"></div>
-            <p className="text-slate-600 mt-4">Φόρτωση έργων...</p>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {[1, 2, 3, 4, 5, 6].map((i) => (
+              <Card key={i} className="overflow-hidden animate-pulse">
+                <div className="h-64 bg-gradient-to-br from-slate-200 to-slate-300"></div>
+                <div className="p-6">
+                  <div className="h-6 bg-slate-200 rounded mb-3 w-3/4"></div>
+                  <div className="h-4 bg-slate-200 rounded mb-2 w-1/2"></div>
+                  <div className="h-4 bg-slate-200 rounded w-full"></div>
+                </div>
+              </Card>
+            ))}
           </div>
         ) : projects.length === 0 ? (
           <div className="text-center py-20">
