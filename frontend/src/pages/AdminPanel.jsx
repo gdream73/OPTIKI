@@ -325,6 +325,23 @@ const AdminPanel = () => {
               </div>
 
               <div>
+                <label className="flex items-center gap-3 cursor-pointer">
+                  <input
+                    type="checkbox"
+                    checked={formData.featured}
+                    onChange={(e) => setFormData({ ...formData, featured: e.target.checked })}
+                    className="w-5 h-5 text-teal-600 border-gray-300 rounded focus:ring-teal-500"
+                  />
+                  <span className="text-sm font-medium">
+                    ⭐ Εμφάνιση στο Carousel της Αρχικής Σελίδας
+                  </span>
+                </label>
+                <p className="text-xs text-slate-500 mt-1 ml-8">
+                  Τα επιλεγμένα έργα θα εμφανίζονται στο carousel. Όλα τα έργα θα είναι ορατά στη σελίδα "Τα Έργα μας".
+                </p>
+              </div>
+
+              <div>
                 <label className="block text-sm font-medium mb-2">Περιγραφή *</label>
                 <Textarea
                   value={formData.description}
