@@ -68,11 +68,11 @@ const MaintenanceService = () => {
           {/* Before & After Comparison */}
           <Card className="mb-12 overflow-hidden shadow-2xl">
             {/* Header Banner */}
-            <div className="bg-gradient-to-r from-blue-600 to-blue-700 p-6 text-white text-center">
+            <div className="bg-gradient-to-r from-teal-600 to-cyan-700 p-6 text-white text-center">
               <h3 className="text-2xl md:text-3xl font-bold mb-2">
                 ΠΡΙΝ & ΜΕΤΑ
               </h3>
-              <p className="text-blue-100 text-lg">
+              <p className="text-cyan-100 text-lg">
                 Επαγγελματική Αποκατάσταση Σημάτων
               </p>
             </div>
