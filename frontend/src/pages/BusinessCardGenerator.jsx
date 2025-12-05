@@ -205,10 +205,10 @@ const BusinessCardGenerator = () => {
                   <div className="flex gap-4 items-start">
                     <div className="flex-shrink-0 text-4xl">🏛️</div>
                     <div className="flex-1">
-                      <h3 className="font-bold text-xl text-amber-900 mb-3" style={{ fontFamily: "'Poppins', sans-serif" }}>
+                      <h3 className="font-bold text-xl text-amber-900 mb-3" style={{ fontFamily: "'Georgia', 'Times New Roman', serif" }}>
                         Επιγραφές Κτιρίων & Υπηρεσιών
                       </h3>
-                      <ul className="space-y-2 text-slate-700" style={{ fontFamily: "'Poppins', sans-serif" }}>
+                      <ul className="space-y-2 text-slate-700" style={{ fontFamily: "'Georgia', 'Times New Roman', serif" }}>
                         <li className="flex items-start gap-2">
                           <span className="text-amber-600 mt-1">•</span>
                           <span>Σχολεία, ΚΕΠ, παιδικοί σταθμοί, δημοτικά κτίρια</span>
@@ -227,10 +227,10 @@ const BusinessCardGenerator = () => {
                   <div className="flex gap-4 items-start">
                     <div className="flex-shrink-0 text-4xl">📋</div>
                     <div className="flex-1">
-                      <h3 className="font-bold text-xl text-purple-900 mb-3" style={{ fontFamily: "'Poppins', sans-serif" }}>
+                      <h3 className="font-bold text-xl text-purple-900 mb-3" style={{ fontFamily: "'Georgia', 'Times New Roman', serif" }}>
                         Μελέτη & Προτάσεις για Δημόσιους Φορείς και Ιδρύματα
                       </h3>
-                      <ul className="space-y-2 text-slate-700" style={{ fontFamily: "'Poppins', sans-serif" }}>
+                      <ul className="space-y-2 text-slate-700" style={{ fontFamily: "'Georgia', 'Times New Roman', serif" }}>
                         <li className="flex items-start gap-2">
                           <span className="text-purple-600 mt-1">•</span>
                           <span>Καταγραφή αναγκών σε Δήμους, Νοσοκομεία, Σχολεία, Εκπαιδευτικά Ιδρύματα και άλλους δημόσιους χώρους</span>
