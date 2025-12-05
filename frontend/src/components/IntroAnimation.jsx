@@ -5,20 +5,20 @@ const IntroAnimation = ({ onComplete }) => {
   const [imageLoaded, setImageLoaded] = useState(false);
 
   useEffect(() => {
-    // Logo animation phase - πιο αργά
+    // Logo animation phase
     const logoTimer = setTimeout(() => {
       setPhase('text');
-    }, 3000);
+    }, 2500);
 
-    // Text animation phase - περισσότερο χρόνο για ανάγνωση (15 δευτερόλεπτα)
+    // Text animation phase - 10 δευτερόλεπτα
     const textTimer = setTimeout(() => {
       setPhase('fadeout');
-    }, 14000);
+    }, 9000);
 
-    // Complete animation - 15 δευτερόλεπτα συνολικά
+    // Complete animation - 10 δευτερόλεπτα συνολικά
     const completeTimer = setTimeout(() => {
       onComplete();
-    }, 15000);
+    }, 10000);
 
     return () => {
       clearTimeout(logoTimer);
