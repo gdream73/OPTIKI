@@ -196,7 +196,8 @@ const AdminPanel = () => {
       code: '',
       category: '',
       images: [],
-      order: 0
+      order: 0,
+      featured: false
     });
     setEditingProject(null);
     setShowForm(false);
