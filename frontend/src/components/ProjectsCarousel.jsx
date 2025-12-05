@@ -117,15 +117,29 @@ const ProjectsCarousel = () => {
         </div>
       </div>
 
-      {/* View All Projects Button */}
-      <div className="text-center mt-8">
-        <Button
-          onClick={() => window.location.href = '/projects'}
-          className="bg-gradient-to-r from-teal-600 to-cyan-700 hover:from-cyan-500 hover:to-teal-600 text-white font-semibold px-8 py-4 text-base shadow-md hover:shadow-xl transition-all duration-300 rounded-lg border-2 border-cyan-600"
-          style={{ fontFamily: "'Poppins', sans-serif" }}
-        >
-          Δείτε όλα τα Έργα μας →
-        </Button>
+      {/* Action Buttons */}
+      <div className="text-center mt-8 space-y-4">
+        {/* View All Projects Button */}
+        <div>
+          <Button
+            onClick={() => window.location.href = '/projects'}
+            className="bg-gradient-to-r from-teal-600 to-cyan-700 hover:from-cyan-500 hover:to-teal-600 text-white font-semibold px-8 py-4 text-base shadow-md hover:shadow-xl transition-all duration-300 rounded-lg border-2 border-cyan-600"
+            style={{ fontFamily: "'Poppins', sans-serif" }}
+          >
+            Δείτε όλα τα Έργα μας →
+          </Button>
+        </div>
+        
+        {/* Maintenance Service Button - Soft Yellow */}
+        <div>
+          <Button
+            onClick={() => window.location.href = '/maintenance'}
+            className="bg-gradient-to-r from-amber-300 to-yellow-300 hover:from-yellow-300 hover:to-amber-400 text-amber-900 font-semibold px-8 py-4 text-base shadow-md hover:shadow-xl transition-all duration-300 rounded-lg border-2 border-amber-400"
+            style={{ fontFamily: "'Poppins', sans-serif" }}
+          >
+            🆕 Υπηρεσία Συντήρησης
+          </Button>
+        </div>
       </div>
     </div>
   );
