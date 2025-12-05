@@ -27,9 +27,14 @@ const IntroAnimation = ({ onComplete }) => {
     };
   }, [onComplete]);
 
+  const handleSkip = () => {
+    onComplete();
+  };
+
   return (
     <div
-      className={`fixed inset-0 z-50 flex items-center justify-center transition-opacity duration-700 ${
+      onClick={handleSkip}
+      className={`fixed inset-0 z-50 flex items-center justify-center transition-opacity duration-700 cursor-pointer ${
         phase === 'fadeout' ? 'opacity-0' : 'opacity-100'
       }`}
       style={{
